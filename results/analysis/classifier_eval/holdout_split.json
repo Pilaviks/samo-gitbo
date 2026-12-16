@@ -1,0 +1,25 @@
+{
+ "train_runs": [
+  "adult#001_s0",
+  "adult#001_s2",
+  "adult#001_s3",
+  "adult#001_s4",
+  "adult#002_s0",
+  "adult#002_s2",
+  "adult#002_s4",
+  "adult#003_s0",
+  "adult#003_s1",
+  "adult#003_s2",
+  "adult#003_s3",
+  "adult#003_s4"
+ ],
+ "test_runs": [
+  "adult#001_s1",
+  "adult#002_s1",
+  "adult#002_s3"
+ ],
+ "n_train": 15457,
+ "n_test": 4014,
+ "unsafe_train": 0.07996377045998576,
+ "unsafe_test": 0.05680119581464873
+}

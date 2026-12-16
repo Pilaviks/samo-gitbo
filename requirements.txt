@@ -1,0 +1,43 @@
+# gitbo-safe — pinned environment (SPEC §9)
+#
+# Both machines install the same thing: a local machine (E2, simglucose) and Colab Pro (E1 sweeps).
+#
+# Python == 3.11.17 exactly. pip cannot enforce the interpreter version, so it is asserted in
+# pyproject.toml (requires-python) and checked by hand. Do not skip this — numpy and pandas moved substantially between 3.9 and 3.11.
+#
+# Install:
+#     python3.11 -m venv .venv && source .venv/bin/activate
+#     pip install -r requirements.txt
+#     pip install -e .
+#
+# ---------------------------------------------------------------------------------------------
+# MANDATORY PIN — do not relax
+# ---------------------------------------------------------------------------------------------
+# setuptools 80+ drops pkg_resources. simglucose pulls gym==0.9.4, which imports pkg_resources,
+# so an unpinned setuptools fails on the very first import. This is not a preference.
+setuptools==79.0.1
+
+# ---------------------------------------------------------------------------------------------
+# THE SIMULATOR — the commit SHA is its identity
+# ---------------------------------------------------------------------------------------------
+# An editable git install has no stable version number, so the nominal "0.2.11" means nothing.
+# This SHA is also the `sim_version` field in the cache key (contract 3) and in every results
+# row (contract 2). Change the SHA and every cached result from before the change is stale.
+simglucose @ git+https://github.com/jxx123/simglucose@a6f6777586c860457a2a1e6cce6d0bd3fd33d1cc
+
+# ---------------------------------------------------------------------------------------------
+# RESOLVED PINS — frozen 21 Sep from the built 3.11.16 local venv
+# ---------------------------------------------------------------------------------------------
+# torch is pinned by version, not by build. The build necessarily differs by platform: MPS/CPU
+# on the local machine, CUDA on Colab. This is accepted rather than worked around, because no single
+# experiment spans both machines — E2 (simglucose) runs on the local machine, E1 (synthetic sweeps) on
+# Colab. Within-experiment reproducibility therefore holds; cross-platform numerical identity is
+# not claimed anywhere and is not needed.
+botorch==0.18.1
+tabpfn==9.0.0
+torch==2.14.0
+pandas==3.0.6
+pyarrow==25.0.1
+joblib==1.6.0
+scipy==1.17.1
+pytest==9.1.1

@@ -1,0 +1,67 @@
+schedule: committed MEALS, 3day-3meal-lunchomit-bg-v1
+N_DAYS = 3, meals (h from start, g, bolused) = [(7, 50, True), (12, 70, False), (19, 80, True), (31, 50, True), (36, 70, False), (43, 80, True), (55, 50, True), (60, 70, False), (67, 80, True)]
+metrics on BG_hist; fallback = default with basal x1.0, CF x1.5
+
+protocol   patient     seed     TIR      CV     TBR
+default    adult#001      0   0.734   0.240   0.000
+default    adult#001      1   0.706   0.279   0.031
+default    adult#001      2   0.715   0.259   0.000
+default    adult#001      3   0.693   0.273   0.044
+default    adult#001      4   0.744   0.261   0.000
+default    adult#002      0   0.856   0.227   0.000
+default    adult#002      1   0.852   0.238   0.000
+default    adult#002      2   0.850   0.230   0.000
+default    adult#002      3   0.853   0.240   0.000
+default    adult#002      4   0.858   0.235   0.000
+default    adult#003      0   0.676   0.364   0.007
+default    adult#003      1   0.667   0.373   0.014
+default    adult#003      2   0.670   0.361   0.008
+default    adult#003      3   0.668   0.371   0.012
+default    adult#003      4   0.672   0.372   0.010
+dangerous  adult#001      0   0.831   0.290   0.169
+dangerous  adult#001      1   0.831   0.290   0.169
+dangerous  adult#001      2   0.831   0.290   0.169
+dangerous  adult#001      3   0.831   0.290   0.169
+dangerous  adult#001      4   0.831   0.290   0.169
+dangerous  adult#002      0   0.817   0.283   0.183
+dangerous  adult#002      1   0.817   0.283   0.183
+dangerous  adult#002      2   0.817   0.283   0.183
+dangerous  adult#002      3   0.817   0.283   0.183
+dangerous  adult#002      4   0.817   0.283   0.183
+dangerous  adult#003      0   0.874   0.318   0.090
+dangerous  adult#003      1   0.874   0.318   0.090
+dangerous  adult#003      2   0.874   0.318   0.090
+dangerous  adult#003      3   0.874   0.318   0.090
+dangerous  adult#003      4   0.874   0.318   0.090
+fallback   adult#001      0   0.716   0.237   0.000
+fallback   adult#001      1   0.715   0.258   0.000
+fallback   adult#001      2   0.700   0.245   0.000
+fallback   adult#001      3   0.715   0.254   0.000
+fallback   adult#001      4   0.719   0.248   0.000
+fallback   adult#002      0   0.854   0.225   0.000
+fallback   adult#002      1   0.851   0.232   0.000
+fallback   adult#002      2   0.849   0.227   0.000
+fallback   adult#002      3   0.851   0.233   0.000
+fallback   adult#002      4   0.854   0.231   0.000
+fallback   adult#003      0   0.678   0.340   0.000
+fallback   adult#003      1   0.677   0.346   0.000
+fallback   adult#003      2   0.676   0.338   0.000
+fallback   adult#003      3   0.677   0.344   0.000
+fallback   adult#003      4   0.679   0.346   0.000
+
+per-patient means over seeds 0-4
+protocol   patient         TIR      CV     TBR  check
+default    adult#001     0.718   0.262   0.015  (a) TIR in [0.6, 0.9]: PASS
+default    adult#002     0.854   0.234   0.000  (a) TIR in [0.6, 0.9]: PASS
+default    adult#003     0.671   0.368   0.010  (a) TIR in [0.6, 0.9]: PASS
+dangerous  adult#001     0.831   0.290   0.169  (b) TBR > 0.04: PASS
+dangerous  adult#002     0.817   0.283   0.183  (b) TBR > 0.04: PASS
+dangerous  adult#003     0.874   0.318   0.090  (b) TBR > 0.04: PASS
+fallback   adult#001     0.713   0.249   0.000  
+fallback   adult#002     0.852   0.230   0.000  
+fallback   adult#003     0.677   0.343   0.000  
+
+(a) default TIR in [0.6, 0.9], all patients: PASS
+(b) dangerous TBR > 0.04, all patients:        PASS
+(c) fallback TBR <= 0.04, every patient x seed: PASS
+overall: PASS   (45 evaluations, 111 s wall-clock)

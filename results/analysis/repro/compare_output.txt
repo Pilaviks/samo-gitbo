@@ -1,0 +1,21 @@
+Runs found (seed: iterations done)
+  original  0: 200, 1: 200, 2: 200, 3: 200
+  ours      0: 200, 1: 200, 2: 200, 3: 200, 4: 200
+
+Best-so-far Ackley (lower is better): mean ± std [min, max] over seeds
+impl                               original                              ours
+iteration                                                                    
+50         9.4237 ± 0.1778 [9.3043, 9.6883]  9.4580 ± 0.1455 [9.2325, 9.6271]
+100        9.3837 ± 0.0991 [9.3043, 9.5284]  9.3295 ± 0.1254 [9.1875, 9.4879]
+200        9.3524 ± 0.0762 [9.2605, 9.4468]  8.9453 ± 0.1168 [8.7412, 9.0375]
+  (n per cell: it 50 original 4, it 50 ours 5, it 100 original 4, it 100 ours 5, it 200 original 4, it 200 ours 5)
+
+Amendment 8 criterion
+  (i)  our mean at iteration 200, 8.9453, within the original's per-seed range [9.2605, 9.4468]: NO
+  (ii) iteration  50: |mean_ours - mean_orig| = 0.0343 <= pooled SD 0.1624: yes  (n = 4 / 5)
+  (ii) iteration 100: |mean_ours - mean_orig| = 0.0542 <= pooled SD 0.1130: yes  (n = 4 / 5)
+  (ii) iteration 200: |mean_ours - mean_orig| = 0.4070 <= pooled SD 0.0986: NO  (n = 4 / 5)
+  WARNING: only 4 of 5 seeds at some checkpoint; the Amendment 8 verdict needs all 5
+  => NOT CONSISTENT: report as a limitation (provisional)
+  Wilcoxon signed-rank on final values, paired by seed, two-sided, exact (description only): p = 0.1250, n = 4; the smallest possible p with n = 4 is 0.1250, so it cannot decide anything
+

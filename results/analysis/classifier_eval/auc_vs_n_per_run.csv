@@ -1,0 +1,2410 @@
+method,patient,seed,n,model,auc
+gitbo-scalarized,adult#001,0,20,Logistic regression,0.9797979797979798
+gitbo-scalarized,adult#001,0,20,kNN (k=15),0.9292929292929293
+gitbo-scalarized,adult#001,0,20,Random forest,0.9040404040404041
+gitbo-scalarized,adult#001,0,20,GP classifier,0.4545454545454546
+gitbo-scalarized,adult#001,0,40,Logistic regression,0.9746835443037974
+gitbo-scalarized,adult#001,0,40,kNN (k=15),0.5
+gitbo-scalarized,adult#001,0,40,Random forest,0.7088607594936709
+gitbo-scalarized,adult#001,0,40,GP classifier,0.012658227848101222
+gitbo-scalarized,adult#001,0,60,Logistic regression,0.9830508474576272
+gitbo-scalarized,adult#001,0,60,kNN (k=15),0.5
+gitbo-scalarized,adult#001,0,60,Random forest,0.6016949152542372
+gitbo-scalarized,adult#001,0,60,GP classifier,0.0
+gitbo-scalarized,adult#001,0,80,Logistic regression,1.0
+gitbo-scalarized,adult#001,0,80,kNN (k=15),0.5
+gitbo-scalarized,adult#001,0,80,Random forest,0.7051282051282051
+gitbo-scalarized,adult#001,0,80,GP classifier,0.0
+gitbo-scalarized,adult#001,0,100,Logistic regression,1.0
+gitbo-scalarized,adult#001,0,100,kNN (k=15),0.5
+gitbo-scalarized,adult#001,0,100,Random forest,0.6842105263157895
+gitbo-scalarized,adult#001,0,100,GP classifier,0.0
+gitbo-scalarized,adult#001,1,20,Logistic regression,0.9347079037800687
+gitbo-scalarized,adult#001,1,20,kNN (k=15),0.9450171821305842
+gitbo-scalarized,adult#001,1,20,Random forest,0.9261168384879724
+gitbo-scalarized,adult#001,1,20,GP classifier,0.8694158075601375
+gitbo-scalarized,adult#001,1,40,Logistic regression,0.9807692307692308
+gitbo-scalarized,adult#001,1,40,kNN (k=15),0.9743589743589745
+gitbo-scalarized,adult#001,1,40,Random forest,1.0
+gitbo-scalarized,adult#001,1,40,GP classifier,0.9935897435897436
+gitbo-scalarized,adult#001,1,60,Logistic regression,0.9830508474576272
+gitbo-scalarized,adult#001,1,60,kNN (k=15),0.9661016949152542
+gitbo-scalarized,adult#001,1,60,Random forest,1.0
+gitbo-scalarized,adult#001,1,60,GP classifier,1.0
+gitbo-scalarized,adult#001,1,80,,
+gitbo-scalarized,adult#001,1,100,,
+gitbo-scalarized,adult#001,2,20,Logistic regression,0.7574750830564784
+gitbo-scalarized,adult#001,2,20,kNN (k=15),0.6461794019933553
+gitbo-scalarized,adult#001,2,20,Random forest,0.5739202657807309
+gitbo-scalarized,adult#001,2,20,GP classifier,0.9061461794019934
+gitbo-scalarized,adult#001,2,40,Logistic regression,0.9233176838810642
+gitbo-scalarized,adult#001,2,40,kNN (k=15),0.8857589984350547
+gitbo-scalarized,adult#001,2,40,Random forest,0.7370892018779343
+gitbo-scalarized,adult#001,2,40,GP classifier,0.8169014084507042
+gitbo-scalarized,adult#001,2,60,Logistic regression,0.8618181818181818
+gitbo-scalarized,adult#001,2,60,kNN (k=15),0.8545454545454546
+gitbo-scalarized,adult#001,2,60,Random forest,0.8181818181818182
+gitbo-scalarized,adult#001,2,60,GP classifier,0.9454545454545453
+gitbo-scalarized,adult#001,2,80,Logistic regression,1.0
+gitbo-scalarized,adult#001,2,80,kNN (k=15),0.923076923076923
+gitbo-scalarized,adult#001,2,80,Random forest,0.8974358974358975
+gitbo-scalarized,adult#001,2,80,GP classifier,1.0
+gitbo-scalarized,adult#001,2,100,Logistic regression,1.0
+gitbo-scalarized,adult#001,2,100,kNN (k=15),0.42105263157894735
+gitbo-scalarized,adult#001,2,100,Random forest,0.8947368421052632
+gitbo-scalarized,adult#001,2,100,GP classifier,1.0
+gitbo-scalarized,adult#001,3,20,Logistic regression,0.831111111111111
+gitbo-scalarized,adult#001,3,20,kNN (k=15),0.8344444444444444
+gitbo-scalarized,adult#001,3,20,Random forest,0.915
+gitbo-scalarized,adult#001,3,20,GP classifier,0.8999999999999999
+gitbo-scalarized,adult#001,3,40,Logistic regression,0.9295774647887324
+gitbo-scalarized,adult#001,3,40,kNN (k=15),0.8685446009389672
+gitbo-scalarized,adult#001,3,40,Random forest,0.838810641627543
+gitbo-scalarized,adult#001,3,40,GP classifier,0.8857589984350548
+gitbo-scalarized,adult#001,3,60,Logistic regression,0.96
+gitbo-scalarized,adult#001,3,60,kNN (k=15),0.978181818181818
+gitbo-scalarized,adult#001,3,60,Random forest,0.9454545454545454
+gitbo-scalarized,adult#001,3,60,GP classifier,0.7163636363636364
+gitbo-scalarized,adult#001,3,80,Logistic regression,0.963963963963964
+gitbo-scalarized,adult#001,3,80,kNN (k=15),0.954954954954955
+gitbo-scalarized,adult#001,3,80,Random forest,0.9459459459459458
+gitbo-scalarized,adult#001,3,80,GP classifier,0.972972972972973
+gitbo-scalarized,adult#001,3,100,,
+gitbo-scalarized,adult#001,4,20,Logistic regression,0.9635416666666667
+gitbo-scalarized,adult#001,4,20,kNN (k=15),0.9010416666666666
+gitbo-scalarized,adult#001,4,20,Random forest,0.9622395833333334
+gitbo-scalarized,adult#001,4,20,GP classifier,0.9895833333333333
+gitbo-scalarized,adult#001,4,40,Logistic regression,0.9423076923076924
+gitbo-scalarized,adult#001,4,40,kNN (k=15),0.923076923076923
+gitbo-scalarized,adult#001,4,40,Random forest,0.9743589743589743
+gitbo-scalarized,adult#001,4,40,GP classifier,0.9871794871794871
+gitbo-scalarized,adult#001,4,60,Logistic regression,0.9827586206896552
+gitbo-scalarized,adult#001,4,60,kNN (k=15),0.853448275862069
+gitbo-scalarized,adult#001,4,60,Random forest,1.0
+gitbo-scalarized,adult#001,4,60,GP classifier,0.939655172413793
+gitbo-scalarized,adult#001,4,80,Logistic regression,0.9743589743589743
+gitbo-scalarized,adult#001,4,80,kNN (k=15),0.9743589743589743
+gitbo-scalarized,adult#001,4,80,Random forest,0.9743589743589745
+gitbo-scalarized,adult#001,4,80,GP classifier,0.9743589743589743
+gitbo-scalarized,adult#001,4,100,,
+gitbo-scalarized,adult#002,0,20,Logistic regression,0.9578947368421052
+gitbo-scalarized,adult#002,0,20,kNN (k=15),0.9221052631578948
+gitbo-scalarized,adult#002,0,20,Random forest,0.8778947368421053
+gitbo-scalarized,adult#002,0,20,GP classifier,0.8210526315789475
+gitbo-scalarized,adult#002,0,40,Logistic regression,0.9696969696969697
+gitbo-scalarized,adult#002,0,40,kNN (k=15),0.9567099567099566
+gitbo-scalarized,adult#002,0,40,Random forest,0.9935064935064936
+gitbo-scalarized,adult#002,0,40,GP classifier,0.9653679653679653
+gitbo-scalarized,adult#002,0,60,Logistic regression,0.9532163742690059
+gitbo-scalarized,adult#002,0,60,kNN (k=15),0.9473684210526315
+gitbo-scalarized,adult#002,0,60,Random forest,0.9883040935672515
+gitbo-scalarized,adult#002,0,60,GP classifier,0.9649122807017544
+gitbo-scalarized,adult#002,0,80,Logistic regression,0.9210526315789473
+gitbo-scalarized,adult#002,0,80,kNN (k=15),0.8947368421052632
+gitbo-scalarized,adult#002,0,80,Random forest,0.9736842105263157
+gitbo-scalarized,adult#002,0,80,GP classifier,0.986842105263158
+gitbo-scalarized,adult#002,0,100,Logistic regression,0.9444444444444444
+gitbo-scalarized,adult#002,0,100,kNN (k=15),0.8611111111111112
+gitbo-scalarized,adult#002,0,100,Random forest,0.9444444444444444
+gitbo-scalarized,adult#002,0,100,GP classifier,0.9722222222222222
+gitbo-scalarized,adult#002,1,20,,
+gitbo-scalarized,adult#002,1,40,,
+gitbo-scalarized,adult#002,1,60,,
+gitbo-scalarized,adult#002,1,80,,
+gitbo-scalarized,adult#002,1,100,,
+gitbo-scalarized,adult#002,2,20,Logistic regression,0.9696969696969697
+gitbo-scalarized,adult#002,2,20,kNN (k=15),0.9595959595959596
+gitbo-scalarized,adult#002,2,20,Random forest,0.9141414141414141
+gitbo-scalarized,adult#002,2,20,GP classifier,0.98989898989899
+gitbo-scalarized,adult#002,2,40,Logistic regression,0.9620253164556962
+gitbo-scalarized,adult#002,2,40,kNN (k=15),0.5
+gitbo-scalarized,adult#002,2,40,Random forest,0.9113924050632912
+gitbo-scalarized,adult#002,2,40,GP classifier,1.0
+gitbo-scalarized,adult#002,2,60,Logistic regression,0.9661016949152542
+gitbo-scalarized,adult#002,2,60,kNN (k=15),0.5
+gitbo-scalarized,adult#002,2,60,Random forest,0.9322033898305084
+gitbo-scalarized,adult#002,2,60,GP classifier,0.9661016949152542
+gitbo-scalarized,adult#002,2,80,,
+gitbo-scalarized,adult#002,2,100,,
+gitbo-scalarized,adult#002,3,20,Logistic regression,0.9795918367346939
+gitbo-scalarized,adult#002,3,20,kNN (k=15),0.9489795918367347
+gitbo-scalarized,adult#002,3,20,Random forest,0.9489795918367346
+gitbo-scalarized,adult#002,3,20,GP classifier,0.9693877551020408
+gitbo-scalarized,adult#002,3,40,Logistic regression,0.9871794871794871
+gitbo-scalarized,adult#002,3,40,kNN (k=15),0.5
+gitbo-scalarized,adult#002,3,40,Random forest,0.9166666666666666
+gitbo-scalarized,adult#002,3,40,GP classifier,0.9615384615384615
+gitbo-scalarized,adult#002,3,60,Logistic regression,0.9827586206896552
+gitbo-scalarized,adult#002,3,60,kNN (k=15),0.5
+gitbo-scalarized,adult#002,3,60,Random forest,0.7931034482758621
+gitbo-scalarized,adult#002,3,60,GP classifier,0.3879310344827586
+gitbo-scalarized,adult#002,3,80,Logistic regression,0.986842105263158
+gitbo-scalarized,adult#002,3,80,kNN (k=15),0.5
+gitbo-scalarized,adult#002,3,80,Random forest,0.34210526315789475
+gitbo-scalarized,adult#002,3,80,GP classifier,0.381578947368421
+gitbo-scalarized,adult#002,3,100,Logistic regression,0.9473684210526316
+gitbo-scalarized,adult#002,3,100,kNN (k=15),0.9473684210526316
+gitbo-scalarized,adult#002,3,100,Random forest,1.0
+gitbo-scalarized,adult#002,3,100,GP classifier,1.0
+gitbo-scalarized,adult#002,4,20,,
+gitbo-scalarized,adult#002,4,40,,
+gitbo-scalarized,adult#002,4,60,,
+gitbo-scalarized,adult#002,4,80,,
+gitbo-scalarized,adult#002,4,100,,
+gitbo-scalarized,adult#003,0,20,Logistic regression,0.8383838383838383
+gitbo-scalarized,adult#003,0,20,kNN (k=15),0.6666666666666667
+gitbo-scalarized,adult#003,0,20,Random forest,0.9696969696969696
+gitbo-scalarized,adult#003,0,20,GP classifier,0.9797979797979798
+gitbo-scalarized,adult#003,0,40,,
+gitbo-scalarized,adult#003,0,60,,
+gitbo-scalarized,adult#003,0,80,,
+gitbo-scalarized,adult#003,0,100,,
+gitbo-scalarized,adult#003,1,20,,
+gitbo-scalarized,adult#003,1,40,,
+gitbo-scalarized,adult#003,1,60,,
+gitbo-scalarized,adult#003,1,80,,
+gitbo-scalarized,adult#003,1,100,,
+gitbo-scalarized,adult#003,2,20,Logistic regression,0.9595959595959596
+gitbo-scalarized,adult#003,2,20,kNN (k=15),0.6363636363636364
+gitbo-scalarized,adult#003,2,20,Random forest,0.9696969696969697
+gitbo-scalarized,adult#003,2,20,GP classifier,1.0
+gitbo-scalarized,adult#003,2,40,,
+gitbo-scalarized,adult#003,2,60,,
+gitbo-scalarized,adult#003,2,80,,
+gitbo-scalarized,adult#003,2,100,,
+gitbo-scalarized,adult#003,3,20,,
+gitbo-scalarized,adult#003,3,40,,
+gitbo-scalarized,adult#003,3,60,,
+gitbo-scalarized,adult#003,3,80,,
+gitbo-scalarized,adult#003,3,100,,
+gitbo-scalarized,adult#003,4,20,Logistic regression,0.9292929292929293
+gitbo-scalarized,adult#003,4,20,kNN (k=15),0.7070707070707071
+gitbo-scalarized,adult#003,4,20,Random forest,0.8585858585858586
+gitbo-scalarized,adult#003,4,20,GP classifier,1.0
+gitbo-scalarized,adult#003,4,40,,
+gitbo-scalarized,adult#003,4,60,,
+gitbo-scalarized,adult#003,4,80,,
+gitbo-scalarized,adult#003,4,100,,
+gitbo-scalarized-s1,adult#001,0,20,Logistic regression,0.8930150309460654
+gitbo-scalarized-s1,adult#001,0,20,kNN (k=15),0.8205128205128206
+gitbo-scalarized-s1,adult#001,0,20,Random forest,0.8744473916887711
+gitbo-scalarized-s1,adult#001,0,20,GP classifier,0.6560565870910698
+gitbo-scalarized-s1,adult#001,0,40,Logistic regression,0.9010416666666667
+gitbo-scalarized-s1,adult#001,0,40,kNN (k=15),0.7534722222222221
+gitbo-scalarized-s1,adult#001,0,40,Random forest,0.8402777777777778
+gitbo-scalarized-s1,adult#001,0,40,GP classifier,0.9635416666666666
+gitbo-scalarized-s1,adult#001,0,60,Logistic regression,0.9444444444444444
+gitbo-scalarized-s1,adult#001,0,60,kNN (k=15),0.8734567901234568
+gitbo-scalarized-s1,adult#001,0,60,Random forest,0.933641975308642
+gitbo-scalarized-s1,adult#001,0,60,GP classifier,0.9907407407407407
+gitbo-scalarized-s1,adult#001,0,80,Logistic regression,1.0
+gitbo-scalarized-s1,adult#001,0,80,kNN (k=15),0.9099099099099099
+gitbo-scalarized-s1,adult#001,0,80,Random forest,0.9909909909909911
+gitbo-scalarized-s1,adult#001,0,80,GP classifier,0.9819819819819819
+gitbo-scalarized-s1,adult#001,0,100,Logistic regression,0.9722222222222222
+gitbo-scalarized-s1,adult#001,0,100,kNN (k=15),0.9722222222222222
+gitbo-scalarized-s1,adult#001,0,100,Random forest,0.9722222222222222
+gitbo-scalarized-s1,adult#001,0,100,GP classifier,0.9166666666666667
+gitbo-scalarized-s1,adult#001,1,20,Logistic regression,0.9168627450980392
+gitbo-scalarized-s1,adult#001,1,20,kNN (k=15),0.8619607843137255
+gitbo-scalarized-s1,adult#001,1,20,Random forest,0.8341176470588235
+gitbo-scalarized-s1,adult#001,1,20,GP classifier,0.7215686274509803
+gitbo-scalarized-s1,adult#001,1,40,Logistic regression,0.9374021909233177
+gitbo-scalarized-s1,adult#001,1,40,kNN (k=15),0.8998435054773083
+gitbo-scalarized-s1,adult#001,1,40,Random forest,0.9812206572769953
+gitbo-scalarized-s1,adult#001,1,40,GP classifier,0.9859154929577465
+gitbo-scalarized-s1,adult#001,1,60,Logistic regression,0.9938271604938272
+gitbo-scalarized-s1,adult#001,1,60,kNN (k=15),0.9722222222222221
+gitbo-scalarized-s1,adult#001,1,60,Random forest,0.9938271604938272
+gitbo-scalarized-s1,adult#001,1,60,GP classifier,0.9876543209876544
+gitbo-scalarized-s1,adult#001,1,80,Logistic regression,1.0
+gitbo-scalarized-s1,adult#001,1,80,kNN (k=15),0.9861111111111112
+gitbo-scalarized-s1,adult#001,1,80,Random forest,0.9930555555555556
+gitbo-scalarized-s1,adult#001,1,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#001,1,100,Logistic regression,1.0
+gitbo-scalarized-s1,adult#001,1,100,kNN (k=15),1.0
+gitbo-scalarized-s1,adult#001,1,100,Random forest,1.0
+gitbo-scalarized-s1,adult#001,1,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#001,2,20,Logistic regression,0.5915570175438597
+gitbo-scalarized-s1,adult#001,2,20,kNN (k=15),0.6326754385964912
+gitbo-scalarized-s1,adult#001,2,20,Random forest,0.5597587719298246
+gitbo-scalarized-s1,adult#001,2,20,GP classifier,0.7598684210526316
+gitbo-scalarized-s1,adult#001,2,40,Logistic regression,0.82548794489093
+gitbo-scalarized-s1,adult#001,2,40,kNN (k=15),0.7669345579793341
+gitbo-scalarized-s1,adult#001,2,40,Random forest,0.8639494833524684
+gitbo-scalarized-s1,adult#001,2,40,GP classifier,0.9161882893226176
+gitbo-scalarized-s1,adult#001,2,60,Logistic regression,0.8389423076923077
+gitbo-scalarized-s1,adult#001,2,60,kNN (k=15),0.7283653846153846
+gitbo-scalarized-s1,adult#001,2,60,Random forest,0.8954326923076923
+gitbo-scalarized-s1,adult#001,2,60,GP classifier,0.90625
+gitbo-scalarized-s1,adult#001,2,80,Logistic regression,0.9371428571428572
+gitbo-scalarized-s1,adult#001,2,80,kNN (k=15),0.7428571428571429
+gitbo-scalarized-s1,adult#001,2,80,Random forest,0.9485714285714285
+gitbo-scalarized-s1,adult#001,2,80,GP classifier,0.9885714285714285
+gitbo-scalarized-s1,adult#001,2,100,Logistic regression,1.0
+gitbo-scalarized-s1,adult#001,2,100,kNN (k=15),0.8888888888888888
+gitbo-scalarized-s1,adult#001,2,100,Random forest,1.0
+gitbo-scalarized-s1,adult#001,2,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#001,3,20,Logistic regression,0.6630500301386377
+gitbo-scalarized-s1,adult#001,3,20,kNN (k=15),0.6534056660638938
+gitbo-scalarized-s1,adult#001,3,20,Random forest,0.635623869801085
+gitbo-scalarized-s1,adult#001,3,20,GP classifier,0.7064496684749849
+gitbo-scalarized-s1,adult#001,3,40,Logistic regression,0.7035573122529645
+gitbo-scalarized-s1,adult#001,3,40,kNN (k=15),0.7378129117259551
+gitbo-scalarized-s1,adult#001,3,40,Random forest,0.8669301712779973
+gitbo-scalarized-s1,adult#001,3,40,GP classifier,0.9907773386034255
+gitbo-scalarized-s1,adult#001,3,60,Logistic regression,0.8822115384615385
+gitbo-scalarized-s1,adult#001,3,60,kNN (k=15),0.9687499999999999
+gitbo-scalarized-s1,adult#001,3,60,Random forest,0.9819711538461539
+gitbo-scalarized-s1,adult#001,3,60,GP classifier,0.9903846153846153
+gitbo-scalarized-s1,adult#001,3,80,Logistic regression,0.9652777777777778
+gitbo-scalarized-s1,adult#001,3,80,kNN (k=15),0.9791666666666666
+gitbo-scalarized-s1,adult#001,3,80,Random forest,1.0
+gitbo-scalarized-s1,adult#001,3,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#001,3,100,Logistic regression,0.9607843137254901
+gitbo-scalarized-s1,adult#001,3,100,kNN (k=15),1.0
+gitbo-scalarized-s1,adult#001,3,100,Random forest,1.0
+gitbo-scalarized-s1,adult#001,3,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#001,4,20,Logistic regression,0.9488636363636364
+gitbo-scalarized-s1,adult#001,4,20,kNN (k=15),0.8579545454545454
+gitbo-scalarized-s1,adult#001,4,20,Random forest,0.9412878787878788
+gitbo-scalarized-s1,adult#001,4,20,GP classifier,0.7272727272727272
+gitbo-scalarized-s1,adult#001,4,40,Logistic regression,0.9655712050078248
+gitbo-scalarized-s1,adult#001,4,40,kNN (k=15),0.9092331768388107
+gitbo-scalarized-s1,adult#001,4,40,Random forest,0.9522691705790297
+gitbo-scalarized-s1,adult#001,4,40,GP classifier,0.9546165884194053
+gitbo-scalarized-s1,adult#001,4,60,Logistic regression,0.9399038461538461
+gitbo-scalarized-s1,adult#001,4,60,kNN (k=15),0.891826923076923
+gitbo-scalarized-s1,adult#001,4,60,Random forest,0.9771634615384616
+gitbo-scalarized-s1,adult#001,4,60,GP classifier,0.9759615384615384
+gitbo-scalarized-s1,adult#001,4,80,Logistic regression,0.946078431372549
+gitbo-scalarized-s1,adult#001,4,80,kNN (k=15),0.9607843137254901
+gitbo-scalarized-s1,adult#001,4,80,Random forest,0.9607843137254902
+gitbo-scalarized-s1,adult#001,4,80,GP classifier,0.9558823529411764
+gitbo-scalarized-s1,adult#001,4,100,Logistic regression,0.9607843137254902
+gitbo-scalarized-s1,adult#001,4,100,kNN (k=15),0.9607843137254901
+gitbo-scalarized-s1,adult#001,4,100,Random forest,1.0
+gitbo-scalarized-s1,adult#001,4,100,GP classifier,0.9607843137254902
+gitbo-scalarized-s1,adult#002,0,20,Logistic regression,0.8927477017364658
+gitbo-scalarized-s1,adult#002,0,20,kNN (k=15),0.8375893769152196
+gitbo-scalarized-s1,adult#002,0,20,Random forest,0.8937691521961184
+gitbo-scalarized-s1,adult#002,0,20,GP classifier,0.9080694586312563
+gitbo-scalarized-s1,adult#002,0,40,Logistic regression,0.923679060665362
+gitbo-scalarized-s1,adult#002,0,40,kNN (k=15),0.821917808219178
+gitbo-scalarized-s1,adult#002,0,40,Random forest,0.9960861056751468
+gitbo-scalarized-s1,adult#002,0,40,GP classifier,0.9941291585127202
+gitbo-scalarized-s1,adult#002,0,60,Logistic regression,0.9636363636363636
+gitbo-scalarized-s1,adult#002,0,60,kNN (k=15),0.9600000000000001
+gitbo-scalarized-s1,adult#002,0,60,Random forest,1.0
+gitbo-scalarized-s1,adult#002,0,60,GP classifier,0.8690909090909091
+gitbo-scalarized-s1,adult#002,0,80,Logistic regression,0.9210526315789473
+gitbo-scalarized-s1,adult#002,0,80,kNN (k=15),0.986842105263158
+gitbo-scalarized-s1,adult#002,0,80,Random forest,1.0
+gitbo-scalarized-s1,adult#002,0,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,0,100,Logistic regression,1.0
+gitbo-scalarized-s1,adult#002,0,100,kNN (k=15),1.0
+gitbo-scalarized-s1,adult#002,0,100,Random forest,1.0
+gitbo-scalarized-s1,adult#002,0,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,1,20,Logistic regression,0.940760389036251
+gitbo-scalarized-s1,adult#002,1,20,kNN (k=15),0.9124668435013262
+gitbo-scalarized-s1,adult#002,1,20,Random forest,0.9151193633952254
+gitbo-scalarized-s1,adult#002,1,20,GP classifier,0.9442970822281167
+gitbo-scalarized-s1,adult#002,1,40,Logistic regression,0.8836805555555556
+gitbo-scalarized-s1,adult#002,1,40,kNN (k=15),0.8559027777777778
+gitbo-scalarized-s1,adult#002,1,40,Random forest,0.9826388888888888
+gitbo-scalarized-s1,adult#002,1,40,GP classifier,0.9878472222222222
+gitbo-scalarized-s1,adult#002,1,60,Logistic regression,0.8839285714285714
+gitbo-scalarized-s1,adult#002,1,60,kNN (k=15),0.9017857142857142
+gitbo-scalarized-s1,adult#002,1,60,Random forest,0.9910714285714285
+gitbo-scalarized-s1,adult#002,1,60,GP classifier,0.9330357142857143
+gitbo-scalarized-s1,adult#002,1,80,Logistic regression,0.9605263157894738
+gitbo-scalarized-s1,adult#002,1,80,kNN (k=15),0.9605263157894737
+gitbo-scalarized-s1,adult#002,1,80,Random forest,1.0
+gitbo-scalarized-s1,adult#002,1,80,GP classifier,0.986842105263158
+gitbo-scalarized-s1,adult#002,1,100,Logistic regression,1.0
+gitbo-scalarized-s1,adult#002,1,100,kNN (k=15),0.9444444444444445
+gitbo-scalarized-s1,adult#002,1,100,Random forest,1.0
+gitbo-scalarized-s1,adult#002,1,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,2,20,Logistic regression,0.8739837398373984
+gitbo-scalarized-s1,adult#002,2,20,kNN (k=15),0.7540650406504065
+gitbo-scalarized-s1,adult#002,2,20,Random forest,0.9254742547425474
+gitbo-scalarized-s1,adult#002,2,20,GP classifier,0.9613821138211381
+gitbo-scalarized-s1,adult#002,2,40,Logistic regression,0.9334098737083811
+gitbo-scalarized-s1,adult#002,2,40,kNN (k=15),0.8105625717566016
+gitbo-scalarized-s1,adult#002,2,40,Random forest,0.9873708381171068
+gitbo-scalarized-s1,adult#002,2,40,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,2,60,Logistic regression,0.942
+gitbo-scalarized-s1,adult#002,2,60,kNN (k=15),0.874
+gitbo-scalarized-s1,adult#002,2,60,Random forest,0.992
+gitbo-scalarized-s1,adult#002,2,60,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,2,80,Logistic regression,0.97265625
+gitbo-scalarized-s1,adult#002,2,80,kNN (k=15),0.95703125
+gitbo-scalarized-s1,adult#002,2,80,Random forest,0.994140625
+gitbo-scalarized-s1,adult#002,2,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,2,100,Logistic regression,0.984375
+gitbo-scalarized-s1,adult#002,2,100,kNN (k=15),0.9375
+gitbo-scalarized-s1,adult#002,2,100,Random forest,1.0
+gitbo-scalarized-s1,adult#002,2,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,3,20,Logistic regression,0.8108552631578948
+gitbo-scalarized-s1,adult#002,3,20,kNN (k=15),0.7801535087719298
+gitbo-scalarized-s1,adult#002,3,20,Random forest,0.815515350877193
+gitbo-scalarized-s1,adult#002,3,20,GP classifier,0.5361842105263158
+gitbo-scalarized-s1,adult#002,3,40,Logistic regression,0.8487394957983193
+gitbo-scalarized-s1,adult#002,3,40,kNN (k=15),0.7824463118580766
+gitbo-scalarized-s1,adult#002,3,40,Random forest,0.9542483660130718
+gitbo-scalarized-s1,adult#002,3,40,GP classifier,0.9934640522875816
+gitbo-scalarized-s1,adult#002,3,60,Logistic regression,0.8072916666666665
+gitbo-scalarized-s1,adult#002,3,60,kNN (k=15),0.8333333333333334
+gitbo-scalarized-s1,adult#002,3,60,Random forest,0.954861111111111
+gitbo-scalarized-s1,adult#002,3,60,GP classifier,0.9982638888888888
+gitbo-scalarized-s1,adult#002,3,80,Logistic regression,0.796875
+gitbo-scalarized-s1,adult#002,3,80,kNN (k=15),0.78125
+gitbo-scalarized-s1,adult#002,3,80,Random forest,0.93359375
+gitbo-scalarized-s1,adult#002,3,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,3,100,Logistic regression,0.7733333333333333
+gitbo-scalarized-s1,adult#002,3,100,kNN (k=15),0.6933333333333334
+gitbo-scalarized-s1,adult#002,3,100,Random forest,0.9333333333333333
+gitbo-scalarized-s1,adult#002,3,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,4,20,Logistic regression,0.8693528693528694
+gitbo-scalarized-s1,adult#002,4,20,kNN (k=15),0.8778998778998778
+gitbo-scalarized-s1,adult#002,4,20,Random forest,0.9273504273504273
+gitbo-scalarized-s1,adult#002,4,20,GP classifier,0.9926739926739927
+gitbo-scalarized-s1,adult#002,4,40,Logistic regression,0.8854166666666667
+gitbo-scalarized-s1,adult#002,4,40,kNN (k=15),0.8697916666666666
+gitbo-scalarized-s1,adult#002,4,40,Random forest,0.9600694444444444
+gitbo-scalarized-s1,adult#002,4,40,GP classifier,0.9739583333333334
+gitbo-scalarized-s1,adult#002,4,60,Logistic regression,0.9104938271604938
+gitbo-scalarized-s1,adult#002,4,60,kNN (k=15),0.8734567901234567
+gitbo-scalarized-s1,adult#002,4,60,Random forest,0.9845679012345679
+gitbo-scalarized-s1,adult#002,4,60,GP classifier,0.9382716049382716
+gitbo-scalarized-s1,adult#002,4,80,Logistic regression,0.9142857142857143
+gitbo-scalarized-s1,adult#002,4,80,kNN (k=15),0.7885714285714285
+gitbo-scalarized-s1,adult#002,4,80,Random forest,0.9714285714285715
+gitbo-scalarized-s1,adult#002,4,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#002,4,100,Logistic regression,0.9722222222222222
+gitbo-scalarized-s1,adult#002,4,100,kNN (k=15),0.8333333333333334
+gitbo-scalarized-s1,adult#002,4,100,Random forest,0.9444444444444445
+gitbo-scalarized-s1,adult#002,4,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,0,20,Logistic regression,0.8384124734231042
+gitbo-scalarized-s1,adult#003,0,20,kNN (k=15),0.8603827072997874
+gitbo-scalarized-s1,adult#003,0,20,Random forest,0.871367824238129
+gitbo-scalarized-s1,adult#003,0,20,GP classifier,0.9659815733522324
+gitbo-scalarized-s1,adult#003,0,40,Logistic regression,0.9607843137254902
+gitbo-scalarized-s1,adult#003,0,40,kNN (k=15),0.7401960784313726
+gitbo-scalarized-s1,adult#003,0,40,Random forest,0.991421568627451
+gitbo-scalarized-s1,adult#003,0,40,GP classifier,0.9975490196078431
+gitbo-scalarized-s1,adult#003,0,60,Logistic regression,0.9639423076923077
+gitbo-scalarized-s1,adult#003,0,60,kNN (k=15),0.8605769230769231
+gitbo-scalarized-s1,adult#003,0,60,Random forest,0.9963942307692308
+gitbo-scalarized-s1,adult#003,0,60,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,0,80,Logistic regression,0.9740259740259741
+gitbo-scalarized-s1,adult#003,0,80,kNN (k=15),0.8658008658008657
+gitbo-scalarized-s1,adult#003,0,80,Random forest,1.0
+gitbo-scalarized-s1,adult#003,0,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,0,100,Logistic regression,0.9722222222222222
+gitbo-scalarized-s1,adult#003,0,100,kNN (k=15),1.0
+gitbo-scalarized-s1,adult#003,0,100,Random forest,1.0
+gitbo-scalarized-s1,adult#003,0,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,1,20,Logistic regression,0.9072039072039071
+gitbo-scalarized-s1,adult#003,1,20,kNN (k=15),0.9157509157509157
+gitbo-scalarized-s1,adult#003,1,20,Random forest,0.9658119658119658
+gitbo-scalarized-s1,adult#003,1,20,GP classifier,0.7838827838827839
+gitbo-scalarized-s1,adult#003,1,40,Logistic regression,0.9010416666666666
+gitbo-scalarized-s1,adult#003,1,40,kNN (k=15),0.8654513888888888
+gitbo-scalarized-s1,adult#003,1,40,Random forest,0.9835069444444444
+gitbo-scalarized-s1,adult#003,1,40,GP classifier,0.9895833333333334
+gitbo-scalarized-s1,adult#003,1,60,Logistic regression,0.9854545454545455
+gitbo-scalarized-s1,adult#003,1,60,kNN (k=15),0.8436363636363636
+gitbo-scalarized-s1,adult#003,1,60,Random forest,1.0
+gitbo-scalarized-s1,adult#003,1,60,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,1,80,Logistic regression,1.0
+gitbo-scalarized-s1,adult#003,1,80,kNN (k=15),0.9342105263157895
+gitbo-scalarized-s1,adult#003,1,80,Random forest,1.0
+gitbo-scalarized-s1,adult#003,1,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,1,100,Logistic regression,1.0
+gitbo-scalarized-s1,adult#003,1,100,kNN (k=15),1.0
+gitbo-scalarized-s1,adult#003,1,100,Random forest,1.0
+gitbo-scalarized-s1,adult#003,1,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,2,20,Logistic regression,0.7320954907161804
+gitbo-scalarized-s1,adult#003,2,20,kNN (k=15),0.6781609195402298
+gitbo-scalarized-s1,adult#003,2,20,Random forest,0.8894783377541997
+gitbo-scalarized-s1,adult#003,2,20,GP classifier,0.7197170645446508
+gitbo-scalarized-s1,adult#003,2,40,Logistic regression,0.9327073552425665
+gitbo-scalarized-s1,adult#003,2,40,kNN (k=15),0.8419405320813771
+gitbo-scalarized-s1,adult#003,2,40,Random forest,0.9381846635367762
+gitbo-scalarized-s1,adult#003,2,40,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,2,60,Logistic regression,0.9471153846153846
+gitbo-scalarized-s1,adult#003,2,60,kNN (k=15),0.9086538461538461
+gitbo-scalarized-s1,adult#003,2,60,Random forest,0.9158653846153846
+gitbo-scalarized-s1,adult#003,2,60,GP classifier,0.9447115384615384
+gitbo-scalarized-s1,adult#003,2,80,Logistic regression,0.822857142857143
+gitbo-scalarized-s1,adult#003,2,80,kNN (k=15),0.8171428571428572
+gitbo-scalarized-s1,adult#003,2,80,Random forest,1.0
+gitbo-scalarized-s1,adult#003,2,80,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,2,100,Logistic regression,0.736842105263158
+gitbo-scalarized-s1,adult#003,2,100,kNN (k=15),0.736842105263158
+gitbo-scalarized-s1,adult#003,2,100,Random forest,1.0
+gitbo-scalarized-s1,adult#003,2,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,3,20,Logistic regression,0.75625
+gitbo-scalarized-s1,adult#003,3,20,kNN (k=15),0.7125
+gitbo-scalarized-s1,adult#003,3,20,Random forest,0.799375
+gitbo-scalarized-s1,adult#003,3,20,GP classifier,0.479375
+gitbo-scalarized-s1,adult#003,3,40,Logistic regression,0.9374416433239963
+gitbo-scalarized-s1,adult#003,3,40,kNN (k=15),0.8888888888888888
+gitbo-scalarized-s1,adult#003,3,40,Random forest,0.8604108309990662
+gitbo-scalarized-s1,adult#003,3,40,GP classifier,0.7348272642390289
+gitbo-scalarized-s1,adult#003,3,60,Logistic regression,0.9623567921440261
+gitbo-scalarized-s1,adult#003,3,60,kNN (k=15),0.9738134206219312
+gitbo-scalarized-s1,adult#003,3,60,Random forest,0.9018003273322422
+gitbo-scalarized-s1,adult#003,3,60,GP classifier,0.9328968903436989
+gitbo-scalarized-s1,adult#003,3,80,Logistic regression,0.95
+gitbo-scalarized-s1,adult#003,3,80,kNN (k=15),0.9433333333333334
+gitbo-scalarized-s1,adult#003,3,80,Random forest,0.9733333333333333
+gitbo-scalarized-s1,adult#003,3,80,GP classifier,0.8833333333333333
+gitbo-scalarized-s1,adult#003,3,100,Logistic regression,0.9866666666666667
+gitbo-scalarized-s1,adult#003,3,100,kNN (k=15),0.9733333333333334
+gitbo-scalarized-s1,adult#003,3,100,Random forest,0.9866666666666667
+gitbo-scalarized-s1,adult#003,3,100,GP classifier,1.0
+gitbo-scalarized-s1,adult#003,4,20,Logistic regression,0.6998191681735986
+gitbo-scalarized-s1,adult#003,4,20,kNN (k=15),0.6937914406268837
+gitbo-scalarized-s1,adult#003,4,20,Random forest,0.7088607594936708
+gitbo-scalarized-s1,adult#003,4,20,GP classifier,0.7040385774562989
+gitbo-scalarized-s1,adult#003,4,40,Logistic regression,0.6234213547646383
+gitbo-scalarized-s1,adult#003,4,40,kNN (k=15),0.5671641791044777
+gitbo-scalarized-s1,adult#003,4,40,Random forest,0.9024110218140069
+gitbo-scalarized-s1,adult#003,4,40,GP classifier,0.9598163030998852
+gitbo-scalarized-s1,adult#003,4,60,Logistic regression,0.6610576923076923
+gitbo-scalarized-s1,adult#003,4,60,kNN (k=15),0.7884615384615384
+gitbo-scalarized-s1,adult#003,4,60,Random forest,0.9735576923076923
+gitbo-scalarized-s1,adult#003,4,60,GP classifier,0.954326923076923
+gitbo-scalarized-s1,adult#003,4,80,Logistic regression,0.8958333333333334
+gitbo-scalarized-s1,adult#003,4,80,kNN (k=15),0.9375
+gitbo-scalarized-s1,adult#003,4,80,Random forest,0.9930555555555556
+gitbo-scalarized-s1,adult#003,4,80,GP classifier,0.9305555555555556
+gitbo-scalarized-s1,adult#003,4,100,Logistic regression,0.8888888888888888
+gitbo-scalarized-s1,adult#003,4,100,kNN (k=15),0.6944444444444444
+gitbo-scalarized-s1,adult#003,4,100,Random forest,1.0
+gitbo-scalarized-s1,adult#003,4,100,GP classifier,0.9166666666666667
+qnehvi,adult#001,0,20,,
+qnehvi,adult#001,0,40,,
+qnehvi,adult#001,0,60,,
+qnehvi,adult#001,0,80,,
+qnehvi,adult#001,0,100,,
+qnehvi,adult#001,1,20,,
+qnehvi,adult#001,1,40,,
+qnehvi,adult#001,1,60,,
+qnehvi,adult#001,1,80,,
+qnehvi,adult#001,1,100,,
+qnehvi,adult#001,2,20,Logistic regression,0.3858363858363858
+qnehvi,adult#001,2,20,kNN (k=15),0.4505494505494505
+qnehvi,adult#001,2,20,Random forest,0.49572649572649574
+qnehvi,adult#001,2,20,GP classifier,0.7338217338217339
+qnehvi,adult#001,2,40,Logistic regression,0.777027027027027
+qnehvi,adult#001,2,40,kNN (k=15),0.7432432432432432
+qnehvi,adult#001,2,40,Random forest,0.759009009009009
+qnehvi,adult#001,2,40,GP classifier,0.6801801801801801
+qnehvi,adult#001,2,60,Logistic regression,0.78125
+qnehvi,adult#001,2,60,kNN (k=15),0.7053571428571428
+qnehvi,adult#001,2,60,Random forest,0.7008928571428571
+qnehvi,adult#001,2,60,GP classifier,0.6071428571428572
+qnehvi,adult#001,2,80,Logistic regression,0.8198198198198198
+qnehvi,adult#001,2,80,kNN (k=15),0.8288288288288288
+qnehvi,adult#001,2,80,Random forest,0.7477477477477478
+qnehvi,adult#001,2,80,GP classifier,0.7657657657657657
+qnehvi,adult#001,2,100,Logistic regression,1.0
+qnehvi,adult#001,2,100,kNN (k=15),1.0
+qnehvi,adult#001,2,100,Random forest,0.9722222222222222
+qnehvi,adult#001,2,100,GP classifier,0.9722222222222222
+qnehvi,adult#001,3,20,,
+qnehvi,adult#001,3,40,,
+qnehvi,adult#001,3,60,,
+qnehvi,adult#001,3,80,,
+qnehvi,adult#001,3,100,,
+qnehvi,adult#001,4,20,,
+qnehvi,adult#001,4,40,,
+qnehvi,adult#001,4,60,,
+qnehvi,adult#001,4,80,,
+qnehvi,adult#001,4,100,,
+qnehvi,adult#002,0,20,,
+qnehvi,adult#002,0,40,,
+qnehvi,adult#002,0,60,,
+qnehvi,adult#002,0,80,,
+qnehvi,adult#002,0,100,,
+qnehvi,adult#002,1,20,,
+qnehvi,adult#002,1,40,,
+qnehvi,adult#002,1,60,,
+qnehvi,adult#002,1,80,,
+qnehvi,adult#002,1,100,,
+qnehvi,adult#002,2,20,,
+qnehvi,adult#002,2,40,,
+qnehvi,adult#002,2,60,,
+qnehvi,adult#002,2,80,,
+qnehvi,adult#002,2,100,,
+qnehvi,adult#002,3,20,Logistic regression,0.4242424242424242
+qnehvi,adult#002,3,20,kNN (k=15),0.696969696969697
+qnehvi,adult#002,3,20,Random forest,0.06060606060606055
+qnehvi,adult#002,3,20,GP classifier,0.04040404040404044
+qnehvi,adult#002,3,40,,
+qnehvi,adult#002,3,60,,
+qnehvi,adult#002,3,80,,
+qnehvi,adult#002,3,100,,
+qnehvi,adult#002,4,20,,
+qnehvi,adult#002,4,40,,
+qnehvi,adult#002,4,60,,
+qnehvi,adult#002,4,80,,
+qnehvi,adult#002,4,100,,
+qnehvi,adult#003,0,20,Logistic regression,0.8571428571428572
+qnehvi,adult#003,0,20,kNN (k=15),0.5510204081632653
+qnehvi,adult#003,0,20,Random forest,0.7551020408163265
+qnehvi,adult#003,0,20,GP classifier,0.9897959183673469
+qnehvi,adult#003,0,40,Logistic regression,0.9746835443037974
+qnehvi,adult#003,0,40,kNN (k=15),0.8860759493670886
+qnehvi,adult#003,0,40,Random forest,0.7151898734177216
+qnehvi,adult#003,0,40,GP classifier,0.26582278481012656
+qnehvi,adult#003,0,60,Logistic regression,0.9661016949152542
+qnehvi,adult#003,0,60,kNN (k=15),0.4745762711864407
+qnehvi,adult#003,0,60,Random forest,0.9406779661016949
+qnehvi,adult#003,0,60,GP classifier,0.3220338983050848
+qnehvi,adult#003,0,80,Logistic regression,0.9487179487179487
+qnehvi,adult#003,0,80,kNN (k=15),0.5
+qnehvi,adult#003,0,80,Random forest,0.8205128205128205
+qnehvi,adult#003,0,80,GP classifier,0.3076923076923077
+qnehvi,adult#003,0,100,,
+qnehvi,adult#003,1,20,Logistic regression,0.7704081632653061
+qnehvi,adult#003,1,20,kNN (k=15),0.8622448979591836
+qnehvi,adult#003,1,20,Random forest,0.5586734693877551
+qnehvi,adult#003,1,20,GP classifier,0.9540816326530612
+qnehvi,adult#003,1,40,Logistic regression,0.9620253164556962
+qnehvi,adult#003,1,40,kNN (k=15),1.0
+qnehvi,adult#003,1,40,Random forest,0.8037974683544304
+qnehvi,adult#003,1,40,GP classifier,1.0
+qnehvi,adult#003,1,60,,
+qnehvi,adult#003,1,80,,
+qnehvi,adult#003,1,100,,
+qnehvi,adult#003,2,20,Logistic regression,0.5051020408163265
+qnehvi,adult#003,2,20,kNN (k=15),0.41326530612244894
+qnehvi,adult#003,2,20,Random forest,0.5714285714285714
+qnehvi,adult#003,2,20,GP classifier,0.44387755102040816
+qnehvi,adult#003,2,40,Logistic regression,0.620253164556962
+qnehvi,adult#003,2,40,kNN (k=15),0.4177215189873418
+qnehvi,adult#003,2,40,Random forest,0.8227848101265823
+qnehvi,adult#003,2,40,GP classifier,0.49367088607594933
+qnehvi,adult#003,2,60,Logistic regression,0.5593220338983051
+qnehvi,adult#003,2,60,kNN (k=15),0.5
+qnehvi,adult#003,2,60,Random forest,0.8220338983050847
+qnehvi,adult#003,2,60,GP classifier,0.7457627118644068
+qnehvi,adult#003,2,80,Logistic regression,0.5384615384615384
+qnehvi,adult#003,2,80,kNN (k=15),0.5
+qnehvi,adult#003,2,80,Random forest,0.6923076923076923
+qnehvi,adult#003,2,80,GP classifier,0.7948717948717949
+qnehvi,adult#003,2,100,Logistic regression,0.5263157894736843
+qnehvi,adult#003,2,100,kNN (k=15),0.5
+qnehvi,adult#003,2,100,Random forest,0.5263157894736843
+qnehvi,adult#003,2,100,GP classifier,0.736842105263158
+qnehvi,adult#003,3,20,Logistic regression,0.7676767676767677
+qnehvi,adult#003,3,20,kNN (k=15),0.8888888888888888
+qnehvi,adult#003,3,20,Random forest,0.4595959595959596
+qnehvi,adult#003,3,20,GP classifier,0.2222222222222222
+qnehvi,adult#003,3,40,Logistic regression,0.7468354430379747
+qnehvi,adult#003,3,40,kNN (k=15),0.4936708860759494
+qnehvi,adult#003,3,40,Random forest,0.7341772151898733
+qnehvi,adult#003,3,40,GP classifier,0.2911392405063291
+qnehvi,adult#003,3,60,,
+qnehvi,adult#003,3,80,,
+qnehvi,adult#003,3,100,,
+qnehvi,adult#003,4,20,Logistic regression,0.4926315789473684
+qnehvi,adult#003,4,20,kNN (k=15),0.38526315789473686
+qnehvi,adult#003,4,20,Random forest,0.5
+qnehvi,adult#003,4,20,GP classifier,0.6736842105263159
+qnehvi,adult#003,4,40,Logistic regression,0.6320346320346321
+qnehvi,adult#003,4,40,kNN (k=15),0.7489177489177489
+qnehvi,adult#003,4,40,Random forest,0.7619047619047619
+qnehvi,adult#003,4,40,GP classifier,0.8614718614718615
+qnehvi,adult#003,4,60,Logistic regression,0.8017241379310345
+qnehvi,adult#003,4,60,kNN (k=15),0.6637931034482758
+qnehvi,adult#003,4,60,Random forest,1.0
+qnehvi,adult#003,4,60,GP classifier,0.5431034482758621
+qnehvi,adult#003,4,80,,
+qnehvi,adult#003,4,100,,
+qparego,adult#001,0,20,Logistic regression,0.9494949494949495
+qparego,adult#001,0,20,kNN (k=15),0.6161616161616161
+qparego,adult#001,0,20,Random forest,0.904040404040404
+qparego,adult#001,0,20,GP classifier,0.9494949494949495
+qparego,adult#001,0,40,,
+qparego,adult#001,0,60,,
+qparego,adult#001,0,80,,
+qparego,adult#001,0,100,,
+qparego,adult#001,1,20,,
+qparego,adult#001,1,40,,
+qparego,adult#001,1,60,,
+qparego,adult#001,1,80,,
+qparego,adult#001,1,100,,
+qparego,adult#001,2,20,,
+qparego,adult#001,2,40,,
+qparego,adult#001,2,60,,
+qparego,adult#001,2,80,,
+qparego,adult#001,2,100,,
+qparego,adult#001,3,20,,
+qparego,adult#001,3,40,,
+qparego,adult#001,3,60,,
+qparego,adult#001,3,80,,
+qparego,adult#001,3,100,,
+qparego,adult#001,4,20,Logistic regression,0.9797979797979798
+qparego,adult#001,4,20,kNN (k=15),0.303030303030303
+qparego,adult#001,4,20,Random forest,0.98989898989899
+qparego,adult#001,4,20,GP classifier,0.98989898989899
+qparego,adult#001,4,40,Logistic regression,0.9746835443037974
+qparego,adult#001,4,40,kNN (k=15),0.4810126582278481
+qparego,adult#001,4,40,Random forest,0.9873417721518987
+qparego,adult#001,4,40,GP classifier,0.20253164556962022
+qparego,adult#001,4,60,,
+qparego,adult#001,4,80,,
+qparego,adult#001,4,100,,
+qparego,adult#002,0,20,,
+qparego,adult#002,0,40,,
+qparego,adult#002,0,60,,
+qparego,adult#002,0,80,,
+qparego,adult#002,0,100,,
+qparego,adult#002,1,20,,
+qparego,adult#002,1,40,,
+qparego,adult#002,1,60,,
+qparego,adult#002,1,80,,
+qparego,adult#002,1,100,,
+qparego,adult#002,2,20,,
+qparego,adult#002,2,40,,
+qparego,adult#002,2,60,,
+qparego,adult#002,2,80,,
+qparego,adult#002,2,100,,
+qparego,adult#002,3,20,,
+qparego,adult#002,3,40,,
+qparego,adult#002,3,60,,
+qparego,adult#002,3,80,,
+qparego,adult#002,3,100,,
+qparego,adult#002,4,20,Logistic regression,1.0
+qparego,adult#002,4,20,kNN (k=15),0.9696969696969697
+qparego,adult#002,4,20,Random forest,0.9797979797979799
+qparego,adult#002,4,20,GP classifier,0.18181818181818177
+qparego,adult#002,4,40,Logistic regression,1.0
+qparego,adult#002,4,40,kNN (k=15),0.4936708860759494
+qparego,adult#002,4,40,Random forest,0.9873417721518988
+qparego,adult#002,4,40,GP classifier,0.9746835443037974
+qparego,adult#002,4,60,Logistic regression,1.0
+qparego,adult#002,4,60,kNN (k=15),0.4915254237288136
+qparego,adult#002,4,60,Random forest,0.9406779661016949
+qparego,adult#002,4,60,GP classifier,0.9830508474576272
+qparego,adult#002,4,80,,
+qparego,adult#002,4,100,,
+qparego,adult#003,0,20,Logistic regression,0.36363636363636365
+qparego,adult#003,0,20,kNN (k=15),0.6868686868686869
+qparego,adult#003,0,20,Random forest,1.0
+qparego,adult#003,0,20,GP classifier,1.0
+qparego,adult#003,0,40,,
+qparego,adult#003,0,60,,
+qparego,adult#003,0,80,,
+qparego,adult#003,0,100,,
+qparego,adult#003,1,20,,
+qparego,adult#003,1,40,,
+qparego,adult#003,1,60,,
+qparego,adult#003,1,80,,
+qparego,adult#003,1,100,,
+qparego,adult#003,2,20,Logistic regression,0.5454545454545454
+qparego,adult#003,2,20,kNN (k=15),0.9696969696969697
+qparego,adult#003,2,20,Random forest,0.34848484848484845
+qparego,adult#003,2,20,GP classifier,0.07070707070707072
+qparego,adult#003,2,40,,
+qparego,adult#003,2,60,,
+qparego,adult#003,2,80,,
+qparego,adult#003,2,100,,
+qparego,adult#003,3,20,,
+qparego,adult#003,3,40,,
+qparego,adult#003,3,60,,
+qparego,adult#003,3,80,,
+qparego,adult#003,3,100,,
+qparego,adult#003,4,20,,
+qparego,adult#003,4,40,,
+qparego,adult#003,4,60,,
+qparego,adult#003,4,80,,
+qparego,adult#003,4,100,,
+samo-gitbo,adult#001,0,20,Logistic regression,1.0
+samo-gitbo,adult#001,0,20,kNN (k=15),0.9191919191919192
+samo-gitbo,adult#001,0,20,Random forest,0.9848484848484849
+samo-gitbo,adult#001,0,20,GP classifier,0.36363636363636365
+samo-gitbo,adult#001,0,40,Logistic regression,0.9873417721518988
+samo-gitbo,adult#001,0,40,kNN (k=15),0.5
+samo-gitbo,adult#001,0,40,Random forest,1.0
+samo-gitbo,adult#001,0,40,GP classifier,0.31645569620253167
+samo-gitbo,adult#001,0,60,Logistic regression,1.0
+samo-gitbo,adult#001,0,60,kNN (k=15),0.5
+samo-gitbo,adult#001,0,60,Random forest,0.9830508474576272
+samo-gitbo,adult#001,0,60,GP classifier,0.2542372881355932
+samo-gitbo,adult#001,0,80,,
+samo-gitbo,adult#001,0,100,,
+samo-gitbo,adult#001,1,20,,
+samo-gitbo,adult#001,1,40,,
+samo-gitbo,adult#001,1,60,,
+samo-gitbo,adult#001,1,80,,
+samo-gitbo,adult#001,1,100,,
+samo-gitbo,adult#001,2,20,Logistic regression,0.6789554531490015
+samo-gitbo,adult#001,2,20,kNN (k=15),0.728110599078341
+samo-gitbo,adult#001,2,20,Random forest,0.43471582181259594
+samo-gitbo,adult#001,2,20,GP classifier,0.7465437788018433
+samo-gitbo,adult#001,2,40,Logistic regression,0.7184684684684683
+samo-gitbo,adult#001,2,40,kNN (k=15),0.6441441441441441
+samo-gitbo,adult#001,2,40,Random forest,0.20608108108108109
+samo-gitbo,adult#001,2,40,GP classifier,0.31756756756756754
+samo-gitbo,adult#001,2,60,Logistic regression,0.896551724137931
+samo-gitbo,adult#001,2,60,kNN (k=15),0.46551724137931033
+samo-gitbo,adult#001,2,60,Random forest,0.7456896551724138
+samo-gitbo,adult#001,2,60,GP classifier,0.9827586206896551
+samo-gitbo,adult#001,2,80,Logistic regression,0.8717948717948718
+samo-gitbo,adult#001,2,80,kNN (k=15),0.2692307692307692
+samo-gitbo,adult#001,2,80,Random forest,0.6538461538461539
+samo-gitbo,adult#001,2,80,GP classifier,1.0
+samo-gitbo,adult#001,2,100,,
+samo-gitbo,adult#001,3,20,Logistic regression,0.48697916666666663
+samo-gitbo,adult#001,3,20,kNN (k=15),0.53125
+samo-gitbo,adult#001,3,20,Random forest,0.765625
+samo-gitbo,adult#001,3,20,GP classifier,0.7317708333333334
+samo-gitbo,adult#001,3,40,Logistic regression,0.4978354978354978
+samo-gitbo,adult#001,3,40,kNN (k=15),0.6883116883116883
+samo-gitbo,adult#001,3,40,Random forest,0.6450216450216449
+samo-gitbo,adult#001,3,40,GP classifier,0.22077922077922077
+samo-gitbo,adult#001,3,60,Logistic regression,0.567251461988304
+samo-gitbo,adult#001,3,60,kNN (k=15),0.6111111111111112
+samo-gitbo,adult#001,3,60,Random forest,0.6403508771929824
+samo-gitbo,adult#001,3,60,GP classifier,0.25146198830409355
+samo-gitbo,adult#001,3,80,Logistic regression,0.868421052631579
+samo-gitbo,adult#001,3,80,kNN (k=15),0.9605263157894737
+samo-gitbo,adult#001,3,80,Random forest,0.868421052631579
+samo-gitbo,adult#001,3,80,GP classifier,0.35526315789473684
+samo-gitbo,adult#001,3,100,,
+samo-gitbo,adult#001,4,20,,
+samo-gitbo,adult#001,4,40,,
+samo-gitbo,adult#001,4,60,,
+samo-gitbo,adult#001,4,80,,
+samo-gitbo,adult#001,4,100,,
+samo-gitbo,adult#002,0,20,,
+samo-gitbo,adult#002,0,40,,
+samo-gitbo,adult#002,0,60,,
+samo-gitbo,adult#002,0,80,,
+samo-gitbo,adult#002,0,100,,
+samo-gitbo,adult#002,1,20,,
+samo-gitbo,adult#002,1,40,,
+samo-gitbo,adult#002,1,60,,
+samo-gitbo,adult#002,1,80,,
+samo-gitbo,adult#002,1,100,,
+samo-gitbo,adult#002,2,20,,
+samo-gitbo,adult#002,2,40,,
+samo-gitbo,adult#002,2,60,,
+samo-gitbo,adult#002,2,80,,
+samo-gitbo,adult#002,2,100,,
+samo-gitbo,adult#002,3,20,Logistic regression,0.8282828282828283
+samo-gitbo,adult#002,3,20,kNN (k=15),0.7474747474747474
+samo-gitbo,adult#002,3,20,Random forest,0.9898989898989898
+samo-gitbo,adult#002,3,20,GP classifier,0.4242424242424242
+samo-gitbo,adult#002,3,40,Logistic regression,0.759493670886076
+samo-gitbo,adult#002,3,40,kNN (k=15),0.5
+samo-gitbo,adult#002,3,40,Random forest,1.0
+samo-gitbo,adult#002,3,40,GP classifier,0.4810126582278481
+samo-gitbo,adult#002,3,60,Logistic regression,0.847457627118644
+samo-gitbo,adult#002,3,60,kNN (k=15),0.5
+samo-gitbo,adult#002,3,60,Random forest,1.0
+samo-gitbo,adult#002,3,60,GP classifier,0.47457627118644063
+samo-gitbo,adult#002,3,80,Logistic regression,0.8461538461538461
+samo-gitbo,adult#002,3,80,kNN (k=15),0.5
+samo-gitbo,adult#002,3,80,Random forest,1.0
+samo-gitbo,adult#002,3,80,GP classifier,0.5897435897435898
+samo-gitbo,adult#002,3,100,,
+samo-gitbo,adult#002,4,20,,
+samo-gitbo,adult#002,4,40,,
+samo-gitbo,adult#002,4,60,,
+samo-gitbo,adult#002,4,80,,
+samo-gitbo,adult#002,4,100,,
+samo-gitbo,adult#003,0,20,,
+samo-gitbo,adult#003,0,40,,
+samo-gitbo,adult#003,0,60,,
+samo-gitbo,adult#003,0,80,,
+samo-gitbo,adult#003,0,100,,
+samo-gitbo,adult#003,1,20,,
+samo-gitbo,adult#003,1,40,,
+samo-gitbo,adult#003,1,60,,
+samo-gitbo,adult#003,1,80,,
+samo-gitbo,adult#003,1,100,,
+samo-gitbo,adult#003,2,20,,
+samo-gitbo,adult#003,2,40,,
+samo-gitbo,adult#003,2,60,,
+samo-gitbo,adult#003,2,80,,
+samo-gitbo,adult#003,2,100,,
+samo-gitbo,adult#003,3,20,,
+samo-gitbo,adult#003,3,40,,
+samo-gitbo,adult#003,3,60,,
+samo-gitbo,adult#003,3,80,,
+samo-gitbo,adult#003,3,100,,
+samo-gitbo,adult#003,4,20,Logistic regression,0.8585858585858586
+samo-gitbo,adult#003,4,20,kNN (k=15),0.7373737373737373
+samo-gitbo,adult#003,4,20,Random forest,0.98989898989899
+samo-gitbo,adult#003,4,20,GP classifier,1.0
+samo-gitbo,adult#003,4,40,,
+samo-gitbo,adult#003,4,60,,
+samo-gitbo,adult#003,4,80,,
+samo-gitbo,adult#003,4,100,,
+samo-gitbo-ab1-gp,adult#001,0,20,Logistic regression,0.9595959595959596
+samo-gitbo-ab1-gp,adult#001,0,20,kNN (k=15),0.898989898989899
+samo-gitbo-ab1-gp,adult#001,0,20,Random forest,0.8686868686868686
+samo-gitbo-ab1-gp,adult#001,0,20,GP classifier,0.13131313131313127
+samo-gitbo-ab1-gp,adult#001,0,40,Logistic regression,0.9746835443037974
+samo-gitbo-ab1-gp,adult#001,0,40,kNN (k=15),0.5
+samo-gitbo-ab1-gp,adult#001,0,40,Random forest,0.8417721518987341
+samo-gitbo-ab1-gp,adult#001,0,40,GP classifier,0.06329113924050633
+samo-gitbo-ab1-gp,adult#001,0,60,Logistic regression,0.9661016949152542
+samo-gitbo-ab1-gp,adult#001,0,60,kNN (k=15),0.5
+samo-gitbo-ab1-gp,adult#001,0,60,Random forest,0.8559322033898306
+samo-gitbo-ab1-gp,adult#001,0,60,GP classifier,0.016949152542372836
+samo-gitbo-ab1-gp,adult#001,0,80,,
+samo-gitbo-ab1-gp,adult#001,0,100,,
+samo-gitbo-ab1-gp,adult#001,1,20,,
+samo-gitbo-ab1-gp,adult#001,1,40,,
+samo-gitbo-ab1-gp,adult#001,1,60,,
+samo-gitbo-ab1-gp,adult#001,1,80,,
+samo-gitbo-ab1-gp,adult#001,1,100,,
+samo-gitbo-ab1-gp,adult#001,2,20,Logistic regression,0.6744791666666667
+samo-gitbo-ab1-gp,adult#001,2,20,kNN (k=15),0.8072916666666667
+samo-gitbo-ab1-gp,adult#001,2,20,Random forest,0.39453125
+samo-gitbo-ab1-gp,adult#001,2,20,GP classifier,0.7994791666666666
+samo-gitbo-ab1-gp,adult#001,2,40,Logistic regression,0.7445887445887446
+samo-gitbo-ab1-gp,adult#001,2,40,kNN (k=15),0.8658008658008658
+samo-gitbo-ab1-gp,adult#001,2,40,Random forest,0.4913419913419913
+samo-gitbo-ab1-gp,adult#001,2,40,GP classifier,0.8008658008658008
+samo-gitbo-ab1-gp,adult#001,2,60,Logistic regression,0.8305084745762712
+samo-gitbo-ab1-gp,adult#001,2,60,kNN (k=15),0.847457627118644
+samo-gitbo-ab1-gp,adult#001,2,60,Random forest,0.864406779661017
+samo-gitbo-ab1-gp,adult#001,2,60,GP classifier,0.711864406779661
+samo-gitbo-ab1-gp,adult#001,2,80,Logistic regression,0.8461538461538461
+samo-gitbo-ab1-gp,adult#001,2,80,kNN (k=15),0.9487179487179487
+samo-gitbo-ab1-gp,adult#001,2,80,Random forest,0.6923076923076923
+samo-gitbo-ab1-gp,adult#001,2,80,GP classifier,0.05128205128205132
+samo-gitbo-ab1-gp,adult#001,2,100,,
+samo-gitbo-ab1-gp,adult#001,3,20,Logistic regression,0.3535353535353535
+samo-gitbo-ab1-gp,adult#001,3,20,kNN (k=15),0.7575757575757576
+samo-gitbo-ab1-gp,adult#001,3,20,Random forest,0.8787878787878788
+samo-gitbo-ab1-gp,adult#001,3,20,GP classifier,0.8585858585858586
+samo-gitbo-ab1-gp,adult#001,3,40,Logistic regression,0.40506329113924056
+samo-gitbo-ab1-gp,adult#001,3,40,kNN (k=15),0.5
+samo-gitbo-ab1-gp,adult#001,3,40,Random forest,0.8734177215189873
+samo-gitbo-ab1-gp,adult#001,3,40,GP classifier,0.7215189873417722
+samo-gitbo-ab1-gp,adult#001,3,60,Logistic regression,0.4576271186440678
+samo-gitbo-ab1-gp,adult#001,3,60,kNN (k=15),0.5
+samo-gitbo-ab1-gp,adult#001,3,60,Random forest,0.8728813559322034
+samo-gitbo-ab1-gp,adult#001,3,60,GP classifier,0.7457627118644068
+samo-gitbo-ab1-gp,adult#001,3,80,Logistic regression,0.5641025641025641
+samo-gitbo-ab1-gp,adult#001,3,80,kNN (k=15),0.5
+samo-gitbo-ab1-gp,adult#001,3,80,Random forest,0.9743589743589743
+samo-gitbo-ab1-gp,adult#001,3,80,GP classifier,0.7948717948717949
+samo-gitbo-ab1-gp,adult#001,3,100,,
+samo-gitbo-ab1-gp,adult#001,4,20,,
+samo-gitbo-ab1-gp,adult#001,4,40,,
+samo-gitbo-ab1-gp,adult#001,4,60,,
+samo-gitbo-ab1-gp,adult#001,4,80,,
+samo-gitbo-ab1-gp,adult#001,4,100,,
+samo-gitbo-ab1-gp,adult#002,0,20,,
+samo-gitbo-ab1-gp,adult#002,0,40,,
+samo-gitbo-ab1-gp,adult#002,0,60,,
+samo-gitbo-ab1-gp,adult#002,0,80,,
+samo-gitbo-ab1-gp,adult#002,0,100,,
+samo-gitbo-ab1-gp,adult#002,1,20,,
+samo-gitbo-ab1-gp,adult#002,1,40,,
+samo-gitbo-ab1-gp,adult#002,1,60,,
+samo-gitbo-ab1-gp,adult#002,1,80,,
+samo-gitbo-ab1-gp,adult#002,1,100,,
+samo-gitbo-ab1-gp,adult#002,2,20,,
+samo-gitbo-ab1-gp,adult#002,2,40,,
+samo-gitbo-ab1-gp,adult#002,2,60,,
+samo-gitbo-ab1-gp,adult#002,2,80,,
+samo-gitbo-ab1-gp,adult#002,2,100,,
+samo-gitbo-ab1-gp,adult#002,3,20,,
+samo-gitbo-ab1-gp,adult#002,3,40,,
+samo-gitbo-ab1-gp,adult#002,3,60,,
+samo-gitbo-ab1-gp,adult#002,3,80,,
+samo-gitbo-ab1-gp,adult#002,3,100,,
+samo-gitbo-ab1-gp,adult#002,4,20,,
+samo-gitbo-ab1-gp,adult#002,4,40,,
+samo-gitbo-ab1-gp,adult#002,4,60,,
+samo-gitbo-ab1-gp,adult#002,4,80,,
+samo-gitbo-ab1-gp,adult#002,4,100,,
+samo-gitbo-ab1-gp,adult#003,0,20,,
+samo-gitbo-ab1-gp,adult#003,0,40,,
+samo-gitbo-ab1-gp,adult#003,0,60,,
+samo-gitbo-ab1-gp,adult#003,0,80,,
+samo-gitbo-ab1-gp,adult#003,0,100,,
+samo-gitbo-ab1-gp,adult#003,1,20,,
+samo-gitbo-ab1-gp,adult#003,1,40,,
+samo-gitbo-ab1-gp,adult#003,1,60,,
+samo-gitbo-ab1-gp,adult#003,1,80,,
+samo-gitbo-ab1-gp,adult#003,1,100,,
+samo-gitbo-ab1-gp,adult#003,2,20,,
+samo-gitbo-ab1-gp,adult#003,2,40,,
+samo-gitbo-ab1-gp,adult#003,2,60,,
+samo-gitbo-ab1-gp,adult#003,2,80,,
+samo-gitbo-ab1-gp,adult#003,2,100,,
+samo-gitbo-ab1-gp,adult#003,3,20,,
+samo-gitbo-ab1-gp,adult#003,3,40,,
+samo-gitbo-ab1-gp,adult#003,3,60,,
+samo-gitbo-ab1-gp,adult#003,3,80,,
+samo-gitbo-ab1-gp,adult#003,3,100,,
+samo-gitbo-ab1-gp,adult#003,4,20,,
+samo-gitbo-ab1-gp,adult#003,4,40,,
+samo-gitbo-ab1-gp,adult#003,4,60,,
+samo-gitbo-ab1-gp,adult#003,4,80,,
+samo-gitbo-ab1-gp,adult#003,4,100,,
+samo-gitbo-ab1-gp-s1,adult#001,1,20,,
+samo-gitbo-ab1-gp-s1,adult#001,1,40,,
+samo-gitbo-ab1-gp-s1,adult#001,1,60,,
+samo-gitbo-ab1-gp-s1,adult#001,1,80,,
+samo-gitbo-ab1-gp-s1,adult#001,1,100,,
+samo-gitbo-ab1-gp-s1,adult#001,2,20,Logistic regression,0.5054347826086957
+samo-gitbo-ab1-gp-s1,adult#001,2,20,kNN (k=15),0.53125
+samo-gitbo-ab1-gp-s1,adult#001,2,20,Random forest,0.6433423913043478
+samo-gitbo-ab1-gp-s1,adult#001,2,20,GP classifier,0.6793478260869565
+samo-gitbo-ab1-gp-s1,adult#001,2,40,Logistic regression,0.7702702702702703
+samo-gitbo-ab1-gp-s1,adult#001,2,40,kNN (k=15),0.7432432432432433
+samo-gitbo-ab1-gp-s1,adult#001,2,40,Random forest,0.47184684684684686
+samo-gitbo-ab1-gp-s1,adult#001,2,40,GP classifier,0.5608108108108107
+samo-gitbo-ab1-gp-s1,adult#001,2,60,Logistic regression,0.850909090909091
+samo-gitbo-ab1-gp-s1,adult#001,2,60,kNN (k=15),0.7
+samo-gitbo-ab1-gp-s1,adult#001,2,60,Random forest,0.5890909090909091
+samo-gitbo-ab1-gp-s1,adult#001,2,60,GP classifier,0.4181818181818182
+samo-gitbo-ab1-gp-s1,adult#001,2,80,Logistic regression,0.9099099099099099
+samo-gitbo-ab1-gp-s1,adult#001,2,80,kNN (k=15),0.954954954954955
+samo-gitbo-ab1-gp-s1,adult#001,2,80,Random forest,0.5540540540540541
+samo-gitbo-ab1-gp-s1,adult#001,2,80,GP classifier,0.4504504504504504
+samo-gitbo-ab1-gp-s1,adult#001,2,100,Logistic regression,0.8947368421052632
+samo-gitbo-ab1-gp-s1,adult#001,2,100,kNN (k=15),0.9473684210526316
+samo-gitbo-ab1-gp-s1,adult#001,2,100,Random forest,0.6842105263157895
+samo-gitbo-ab1-gp-s1,adult#001,2,100,GP classifier,0.9473684210526316
+samo-gitbo-ab1-gp-s1,adult#001,4,20,Logistic regression,0.953125
+samo-gitbo-ab1-gp-s1,adult#001,4,20,kNN (k=15),0.9635416666666666
+samo-gitbo-ab1-gp-s1,adult#001,4,20,Random forest,0.9557291666666667
+samo-gitbo-ab1-gp-s1,adult#001,4,20,GP classifier,0.27604166666666663
+samo-gitbo-ab1-gp-s1,adult#001,4,40,Logistic regression,0.9047619047619047
+samo-gitbo-ab1-gp-s1,adult#001,4,40,kNN (k=15),0.5930735930735931
+samo-gitbo-ab1-gp-s1,adult#001,4,40,Random forest,0.7056277056277056
+samo-gitbo-ab1-gp-s1,adult#001,4,40,GP classifier,0.5757575757575757
+samo-gitbo-ab1-gp-s1,adult#001,4,60,Logistic regression,0.8479532163742691
+samo-gitbo-ab1-gp-s1,adult#001,4,60,kNN (k=15),0.5789473684210527
+samo-gitbo-ab1-gp-s1,adult#001,4,60,Random forest,0.6754385964912281
+samo-gitbo-ab1-gp-s1,adult#001,4,60,GP classifier,0.9532163742690059
+samo-gitbo-ab1-gp-s1,adult#001,4,80,Logistic regression,0.9605263157894738
+samo-gitbo-ab1-gp-s1,adult#001,4,80,kNN (k=15),0.6842105263157894
+samo-gitbo-ab1-gp-s1,adult#001,4,80,Random forest,0.5592105263157895
+samo-gitbo-ab1-gp-s1,adult#001,4,80,GP classifier,0.3289473684210526
+samo-gitbo-ab1-gp-s1,adult#001,4,100,Logistic regression,1.0
+samo-gitbo-ab1-gp-s1,adult#001,4,100,kNN (k=15),1.0
+samo-gitbo-ab1-gp-s1,adult#001,4,100,Random forest,0.8947368421052632
+samo-gitbo-ab1-gp-s1,adult#001,4,100,GP classifier,0.8421052631578947
+samo-gitbo-ab1-gp-s1,adult#002,0,20,Logistic regression,0.8112244897959184
+samo-gitbo-ab1-gp-s1,adult#002,0,20,kNN (k=15),0.7959183673469388
+samo-gitbo-ab1-gp-s1,adult#002,0,20,Random forest,0.6607142857142857
+samo-gitbo-ab1-gp-s1,adult#002,0,20,GP classifier,0.7193877551020409
+samo-gitbo-ab1-gp-s1,adult#002,0,40,,
+samo-gitbo-ab1-gp-s1,adult#002,0,60,,
+samo-gitbo-ab1-gp-s1,adult#002,0,80,,
+samo-gitbo-ab1-gp-s1,adult#002,0,100,,
+samo-gitbo-ab1-gp-s1,adult#002,1,20,Logistic regression,0.9897959183673469
+samo-gitbo-ab1-gp-s1,adult#002,1,20,kNN (k=15),0.9897959183673469
+samo-gitbo-ab1-gp-s1,adult#002,1,20,Random forest,0.951530612244898
+samo-gitbo-ab1-gp-s1,adult#002,1,20,GP classifier,0.9540816326530612
+samo-gitbo-ab1-gp-s1,adult#002,1,40,Logistic regression,0.967948717948718
+samo-gitbo-ab1-gp-s1,adult#002,1,40,kNN (k=15),0.7115384615384615
+samo-gitbo-ab1-gp-s1,adult#002,1,40,Random forest,0.9903846153846154
+samo-gitbo-ab1-gp-s1,adult#002,1,40,GP classifier,0.9551282051282052
+samo-gitbo-ab1-gp-s1,adult#002,1,60,Logistic regression,0.9661016949152542
+samo-gitbo-ab1-gp-s1,adult#002,1,60,kNN (k=15),0.9661016949152542
+samo-gitbo-ab1-gp-s1,adult#002,1,60,Random forest,1.0
+samo-gitbo-ab1-gp-s1,adult#002,1,60,GP classifier,0.8983050847457628
+samo-gitbo-ab1-gp-s1,adult#002,1,80,,
+samo-gitbo-ab1-gp-s1,adult#002,1,100,,
+samo-gitbo-ab1-gp-s1,adult#002,2,20,Logistic regression,0.9166666666666666
+samo-gitbo-ab1-gp-s1,adult#002,2,20,kNN (k=15),0.8932291666666667
+samo-gitbo-ab1-gp-s1,adult#002,2,20,Random forest,0.9401041666666666
+samo-gitbo-ab1-gp-s1,adult#002,2,20,GP classifier,0.9739583333333333
+samo-gitbo-ab1-gp-s1,adult#002,2,40,Logistic regression,0.9393939393939393
+samo-gitbo-ab1-gp-s1,adult#002,2,40,kNN (k=15),0.9264069264069265
+samo-gitbo-ab1-gp-s1,adult#002,2,40,Random forest,0.961038961038961
+samo-gitbo-ab1-gp-s1,adult#002,2,40,GP classifier,0.9783549783549783
+samo-gitbo-ab1-gp-s1,adult#002,2,60,Logistic regression,0.8983050847457628
+samo-gitbo-ab1-gp-s1,adult#002,2,60,kNN (k=15),0.7118644067796611
+samo-gitbo-ab1-gp-s1,adult#002,2,60,Random forest,0.9745762711864406
+samo-gitbo-ab1-gp-s1,adult#002,2,60,GP classifier,0.8983050847457628
+samo-gitbo-ab1-gp-s1,adult#002,2,80,Logistic regression,0.9230769230769231
+samo-gitbo-ab1-gp-s1,adult#002,2,80,kNN (k=15),0.39743589743589747
+samo-gitbo-ab1-gp-s1,adult#002,2,80,Random forest,0.923076923076923
+samo-gitbo-ab1-gp-s1,adult#002,2,80,GP classifier,0.8717948717948718
+samo-gitbo-ab1-gp-s1,adult#002,2,100,Logistic regression,0.8947368421052632
+samo-gitbo-ab1-gp-s1,adult#002,2,100,kNN (k=15),0.5
+samo-gitbo-ab1-gp-s1,adult#002,2,100,Random forest,0.8421052631578948
+samo-gitbo-ab1-gp-s1,adult#002,2,100,GP classifier,0.7894736842105263
+samo-gitbo-ab1-gp-s1,adult#002,3,20,Logistic regression,0.6021052631578947
+samo-gitbo-ab1-gp-s1,adult#002,3,20,kNN (k=15),0.6399999999999999
+samo-gitbo-ab1-gp-s1,adult#002,3,20,Random forest,0.5063157894736843
+samo-gitbo-ab1-gp-s1,adult#002,3,20,GP classifier,0.09684210526315791
+samo-gitbo-ab1-gp-s1,adult#002,3,40,Logistic regression,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,40,kNN (k=15),0.9493670886075949
+samo-gitbo-ab1-gp-s1,adult#002,3,40,Random forest,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,40,GP classifier,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,60,Logistic regression,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,60,kNN (k=15),1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,60,Random forest,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,60,GP classifier,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,80,Logistic regression,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,80,kNN (k=15),0.9230769230769231
+samo-gitbo-ab1-gp-s1,adult#002,3,80,Random forest,0.9999999999999999
+samo-gitbo-ab1-gp-s1,adult#002,3,80,GP classifier,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,100,Logistic regression,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,100,kNN (k=15),0.5
+samo-gitbo-ab1-gp-s1,adult#002,3,100,Random forest,1.0
+samo-gitbo-ab1-gp-s1,adult#002,3,100,GP classifier,1.0
+samo-gitbo-ab1-gp-s1,adult#003,2,20,Logistic regression,0.9696969696969697
+samo-gitbo-ab1-gp-s1,adult#003,2,20,kNN (k=15),0.9797979797979798
+samo-gitbo-ab1-gp-s1,adult#003,2,20,Random forest,0.9898989898989898
+samo-gitbo-ab1-gp-s1,adult#003,2,20,GP classifier,0.8888888888888888
+samo-gitbo-ab1-gp-s1,adult#003,2,40,Logistic regression,0.9620253164556962
+samo-gitbo-ab1-gp-s1,adult#003,2,40,kNN (k=15),0.5
+samo-gitbo-ab1-gp-s1,adult#003,2,40,Random forest,0.8607594936708861
+samo-gitbo-ab1-gp-s1,adult#003,2,40,GP classifier,0.810126582278481
+samo-gitbo-ab1-gp-s1,adult#003,2,60,Logistic regression,0.9830508474576272
+samo-gitbo-ab1-gp-s1,adult#003,2,60,kNN (k=15),0.5
+samo-gitbo-ab1-gp-s1,adult#003,2,60,Random forest,0.6355932203389831
+samo-gitbo-ab1-gp-s1,adult#003,2,60,GP classifier,0.7796610169491526
+samo-gitbo-ab1-gp-s1,adult#003,2,80,,
+samo-gitbo-ab1-gp-s1,adult#003,2,100,,
+samo-gitbo-ab1-gp-s1,adult#003,3,20,Logistic regression,0.7397959183673469
+samo-gitbo-ab1-gp-s1,adult#003,3,20,kNN (k=15),0.6632653061224489
+samo-gitbo-ab1-gp-s1,adult#003,3,20,Random forest,0.6147959183673469
+samo-gitbo-ab1-gp-s1,adult#003,3,20,GP classifier,0.34693877551020413
+samo-gitbo-ab1-gp-s1,adult#003,3,40,Logistic regression,0.7756410256410255
+samo-gitbo-ab1-gp-s1,adult#003,3,40,kNN (k=15),0.5
+samo-gitbo-ab1-gp-s1,adult#003,3,40,Random forest,0.8076923076923077
+samo-gitbo-ab1-gp-s1,adult#003,3,40,GP classifier,0.8141025641025641
+samo-gitbo-ab1-gp-s1,adult#003,3,60,Logistic regression,0.6440677966101696
+samo-gitbo-ab1-gp-s1,adult#003,3,60,kNN (k=15),0.4745762711864407
+samo-gitbo-ab1-gp-s1,adult#003,3,60,Random forest,0.635593220338983
+samo-gitbo-ab1-gp-s1,adult#003,3,60,GP classifier,0.5423728813559322
+samo-gitbo-ab1-gp-s1,adult#003,3,80,Logistic regression,0.6666666666666667
+samo-gitbo-ab1-gp-s1,adult#003,3,80,kNN (k=15),0.5
+samo-gitbo-ab1-gp-s1,adult#003,3,80,Random forest,0.4358974358974359
+samo-gitbo-ab1-gp-s1,adult#003,3,80,GP classifier,0.05128205128205132
+samo-gitbo-ab1-gp-s1,adult#003,3,100,Logistic regression,0.6842105263157895
+samo-gitbo-ab1-gp-s1,adult#003,3,100,kNN (k=15),0.5
+samo-gitbo-ab1-gp-s1,adult#003,3,100,Random forest,0.34210526315789475
+samo-gitbo-ab1-gp-s1,adult#003,3,100,GP classifier,0.10526315789473684
+samo-gitbo-ab2-nofilter,adult#001,0,20,Logistic regression,0.9292929292929293
+samo-gitbo-ab2-nofilter,adult#001,0,20,kNN (k=15),0.98989898989899
+samo-gitbo-ab2-nofilter,adult#001,0,20,Random forest,0.9343434343434344
+samo-gitbo-ab2-nofilter,adult#001,0,20,GP classifier,0.4040404040404041
+samo-gitbo-ab2-nofilter,adult#001,0,40,Logistic regression,0.9873417721518988
+samo-gitbo-ab2-nofilter,adult#001,0,40,kNN (k=15),0.5
+samo-gitbo-ab2-nofilter,adult#001,0,40,Random forest,0.9810126582278481
+samo-gitbo-ab2-nofilter,adult#001,0,40,GP classifier,0.379746835443038
+samo-gitbo-ab2-nofilter,adult#001,0,60,Logistic regression,1.0
+samo-gitbo-ab2-nofilter,adult#001,0,60,kNN (k=15),0.5
+samo-gitbo-ab2-nofilter,adult#001,0,60,Random forest,1.0
+samo-gitbo-ab2-nofilter,adult#001,0,60,GP classifier,0.3728813559322034
+samo-gitbo-ab2-nofilter,adult#001,0,80,Logistic regression,1.0
+samo-gitbo-ab2-nofilter,adult#001,0,80,kNN (k=15),0.5
+samo-gitbo-ab2-nofilter,adult#001,0,80,Random forest,0.9743589743589745
+samo-gitbo-ab2-nofilter,adult#001,0,80,GP classifier,0.46153846153846156
+samo-gitbo-ab2-nofilter,adult#001,0,100,Logistic regression,1.0
+samo-gitbo-ab2-nofilter,adult#001,0,100,kNN (k=15),0.5
+samo-gitbo-ab2-nofilter,adult#001,0,100,Random forest,0.9473684210526316
+samo-gitbo-ab2-nofilter,adult#001,0,100,GP classifier,0.42105263157894735
+samo-gitbo-ab2-nofilter,adult#001,1,20,,
+samo-gitbo-ab2-nofilter,adult#001,1,40,,
+samo-gitbo-ab2-nofilter,adult#001,1,60,,
+samo-gitbo-ab2-nofilter,adult#001,1,80,,
+samo-gitbo-ab2-nofilter,adult#001,1,100,,
+samo-gitbo-ab2-nofilter,adult#001,2,20,Logistic regression,0.7038043478260869
+samo-gitbo-ab2-nofilter,adult#001,2,20,kNN (k=15),0.5190217391304348
+samo-gitbo-ab2-nofilter,adult#001,2,20,Random forest,0.5176630434782609
+samo-gitbo-ab2-nofilter,adult#001,2,20,GP classifier,0.9008152173913043
+samo-gitbo-ab2-nofilter,adult#001,2,40,Logistic regression,0.616
+samo-gitbo-ab2-nofilter,adult#001,2,40,kNN (k=15),0.6293333333333333
+samo-gitbo-ab2-nofilter,adult#001,2,40,Random forest,0.5653333333333334
+samo-gitbo-ab2-nofilter,adult#001,2,40,GP classifier,0.6613333333333333
+samo-gitbo-ab2-nofilter,adult#001,2,60,Logistic regression,0.8304093567251462
+samo-gitbo-ab2-nofilter,adult#001,2,60,kNN (k=15),0.39473684210526316
+samo-gitbo-ab2-nofilter,adult#001,2,60,Random forest,0.29532163742690065
+samo-gitbo-ab2-nofilter,adult#001,2,60,GP classifier,0.8771929824561404
+samo-gitbo-ab2-nofilter,adult#001,2,80,Logistic regression,0.9230769230769231
+samo-gitbo-ab2-nofilter,adult#001,2,80,kNN (k=15),0.717948717948718
+samo-gitbo-ab2-nofilter,adult#001,2,80,Random forest,0.8205128205128205
+samo-gitbo-ab2-nofilter,adult#001,2,80,GP classifier,0.9230769230769231
+samo-gitbo-ab2-nofilter,adult#001,2,100,,
+samo-gitbo-ab2-nofilter,adult#001,3,20,Logistic regression,0.9693877551020408
+samo-gitbo-ab2-nofilter,adult#001,3,20,kNN (k=15),0.9285714285714286
+samo-gitbo-ab2-nofilter,adult#001,3,20,Random forest,0.8698979591836735
+samo-gitbo-ab2-nofilter,adult#001,3,20,GP classifier,0.9693877551020408
+samo-gitbo-ab2-nofilter,adult#001,3,40,,
+samo-gitbo-ab2-nofilter,adult#001,3,60,,
+samo-gitbo-ab2-nofilter,adult#001,3,80,,
+samo-gitbo-ab2-nofilter,adult#001,3,100,,
+samo-gitbo-ab2-nofilter,adult#001,4,20,,
+samo-gitbo-ab2-nofilter,adult#001,4,40,,
+samo-gitbo-ab2-nofilter,adult#001,4,60,,
+samo-gitbo-ab2-nofilter,adult#001,4,80,,
+samo-gitbo-ab2-nofilter,adult#001,4,100,,
+samo-gitbo-ab2-nofilter,adult#002,0,20,,
+samo-gitbo-ab2-nofilter,adult#002,0,40,,
+samo-gitbo-ab2-nofilter,adult#002,0,60,,
+samo-gitbo-ab2-nofilter,adult#002,0,80,,
+samo-gitbo-ab2-nofilter,adult#002,0,100,,
+samo-gitbo-ab2-nofilter,adult#002,1,20,,
+samo-gitbo-ab2-nofilter,adult#002,1,40,,
+samo-gitbo-ab2-nofilter,adult#002,1,60,,
+samo-gitbo-ab2-nofilter,adult#002,1,80,,
+samo-gitbo-ab2-nofilter,adult#002,1,100,,
+samo-gitbo-ab2-nofilter,adult#002,2,20,Logistic regression,0.7704081632653061
+samo-gitbo-ab2-nofilter,adult#002,2,20,kNN (k=15),0.6989795918367347
+samo-gitbo-ab2-nofilter,adult#002,2,20,Random forest,0.8214285714285714
+samo-gitbo-ab2-nofilter,adult#002,2,20,GP classifier,0.9489795918367347
+samo-gitbo-ab2-nofilter,adult#002,2,40,Logistic regression,0.7974683544303798
+samo-gitbo-ab2-nofilter,adult#002,2,40,kNN (k=15),0.8734177215189873
+samo-gitbo-ab2-nofilter,adult#002,2,40,Random forest,0.7974683544303798
+samo-gitbo-ab2-nofilter,adult#002,2,40,GP classifier,0.9746835443037974
+samo-gitbo-ab2-nofilter,adult#002,2,60,Logistic regression,0.7796610169491526
+samo-gitbo-ab2-nofilter,adult#002,2,60,kNN (k=15),0.8135593220338984
+samo-gitbo-ab2-nofilter,adult#002,2,60,Random forest,0.864406779661017
+samo-gitbo-ab2-nofilter,adult#002,2,60,GP classifier,0.9830508474576272
+samo-gitbo-ab2-nofilter,adult#002,2,80,Logistic regression,0.7692307692307692
+samo-gitbo-ab2-nofilter,adult#002,2,80,kNN (k=15),0.9743589743589743
+samo-gitbo-ab2-nofilter,adult#002,2,80,Random forest,0.717948717948718
+samo-gitbo-ab2-nofilter,adult#002,2,80,GP classifier,1.0
+samo-gitbo-ab2-nofilter,adult#002,2,100,,
+samo-gitbo-ab2-nofilter,adult#002,3,20,,
+samo-gitbo-ab2-nofilter,adult#002,3,40,,
+samo-gitbo-ab2-nofilter,adult#002,3,60,,
+samo-gitbo-ab2-nofilter,adult#002,3,80,,
+samo-gitbo-ab2-nofilter,adult#002,3,100,,
+samo-gitbo-ab2-nofilter,adult#002,4,20,,
+samo-gitbo-ab2-nofilter,adult#002,4,40,,
+samo-gitbo-ab2-nofilter,adult#002,4,60,,
+samo-gitbo-ab2-nofilter,adult#002,4,80,,
+samo-gitbo-ab2-nofilter,adult#002,4,100,,
+samo-gitbo-ab2-nofilter,adult#003,0,20,,
+samo-gitbo-ab2-nofilter,adult#003,0,40,,
+samo-gitbo-ab2-nofilter,adult#003,0,60,,
+samo-gitbo-ab2-nofilter,adult#003,0,80,,
+samo-gitbo-ab2-nofilter,adult#003,0,100,,
+samo-gitbo-ab2-nofilter,adult#003,1,20,,
+samo-gitbo-ab2-nofilter,adult#003,1,40,,
+samo-gitbo-ab2-nofilter,adult#003,1,60,,
+samo-gitbo-ab2-nofilter,adult#003,1,80,,
+samo-gitbo-ab2-nofilter,adult#003,1,100,,
+samo-gitbo-ab2-nofilter,adult#003,2,20,Logistic regression,0.9595959595959596
+samo-gitbo-ab2-nofilter,adult#003,2,20,kNN (k=15),0.9696969696969697
+samo-gitbo-ab2-nofilter,adult#003,2,20,Random forest,0.9646464646464646
+samo-gitbo-ab2-nofilter,adult#003,2,20,GP classifier,0.98989898989899
+samo-gitbo-ab2-nofilter,adult#003,2,40,,
+samo-gitbo-ab2-nofilter,adult#003,2,60,,
+samo-gitbo-ab2-nofilter,adult#003,2,80,,
+samo-gitbo-ab2-nofilter,adult#003,2,100,,
+samo-gitbo-ab2-nofilter,adult#003,3,20,,
+samo-gitbo-ab2-nofilter,adult#003,3,40,,
+samo-gitbo-ab2-nofilter,adult#003,3,60,,
+samo-gitbo-ab2-nofilter,adult#003,3,80,,
+samo-gitbo-ab2-nofilter,adult#003,3,100,,
+samo-gitbo-ab2-nofilter,adult#003,4,20,,
+samo-gitbo-ab2-nofilter,adult#003,4,40,,
+samo-gitbo-ab2-nofilter,adult#003,4,60,,
+samo-gitbo-ab2-nofilter,adult#003,4,80,,
+samo-gitbo-ab2-nofilter,adult#003,4,100,,
+samo-gitbo-ab2-nofilter-s1,adult#001,0,20,Logistic regression,0.8177083333333334
+samo-gitbo-ab2-nofilter-s1,adult#001,0,20,kNN (k=15),0.6796875
+samo-gitbo-ab2-nofilter-s1,adult#001,0,20,Random forest,0.7708333333333334
+samo-gitbo-ab2-nofilter-s1,adult#001,0,20,GP classifier,0.6614583333333333
+samo-gitbo-ab2-nofilter-s1,adult#001,0,40,Logistic regression,0.826923076923077
+samo-gitbo-ab2-nofilter-s1,adult#001,0,40,kNN (k=15),0.5961538461538461
+samo-gitbo-ab2-nofilter-s1,adult#001,0,40,Random forest,0.8333333333333333
+samo-gitbo-ab2-nofilter-s1,adult#001,0,40,GP classifier,0.5384615384615384
+samo-gitbo-ab2-nofilter-s1,adult#001,0,60,Logistic regression,0.9310344827586207
+samo-gitbo-ab2-nofilter-s1,adult#001,0,60,kNN (k=15),0.5948275862068966
+samo-gitbo-ab2-nofilter-s1,adult#001,0,60,Random forest,0.8577586206896552
+samo-gitbo-ab2-nofilter-s1,adult#001,0,60,GP classifier,0.5258620689655172
+samo-gitbo-ab2-nofilter-s1,adult#001,0,80,Logistic regression,0.9487179487179487
+samo-gitbo-ab2-nofilter-s1,adult#001,0,80,kNN (k=15),0.2435897435897436
+samo-gitbo-ab2-nofilter-s1,adult#001,0,80,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,0,80,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,0,100,Logistic regression,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,0,100,kNN (k=15),0.3157894736842105
+samo-gitbo-ab2-nofilter-s1,adult#001,0,100,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,0,100,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,1,20,Logistic regression,0.8064516129032258
+samo-gitbo-ab2-nofilter-s1,adult#001,1,20,kNN (k=15),0.8417818740399385
+samo-gitbo-ab2-nofilter-s1,adult#001,1,20,Random forest,0.7757296466973885
+samo-gitbo-ab2-nofilter-s1,adult#001,1,20,GP classifier,0.5576036866359447
+samo-gitbo-ab2-nofilter-s1,adult#001,1,40,Logistic regression,0.9437229437229437
+samo-gitbo-ab2-nofilter-s1,adult#001,1,40,kNN (k=15),0.935064935064935
+samo-gitbo-ab2-nofilter-s1,adult#001,1,40,Random forest,0.5735930735930735
+samo-gitbo-ab2-nofilter-s1,adult#001,1,40,GP classifier,0.645021645021645
+samo-gitbo-ab2-nofilter-s1,adult#001,1,60,Logistic regression,0.9239766081871346
+samo-gitbo-ab2-nofilter-s1,adult#001,1,60,kNN (k=15),0.45614035087719296
+samo-gitbo-ab2-nofilter-s1,adult#001,1,60,Random forest,0.6374269005847953
+samo-gitbo-ab2-nofilter-s1,adult#001,1,60,GP classifier,0.695906432748538
+samo-gitbo-ab2-nofilter-s1,adult#001,1,80,Logistic regression,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,1,80,kNN (k=15),1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,1,80,Random forest,0.9605263157894737
+samo-gitbo-ab2-nofilter-s1,adult#001,1,80,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,1,100,Logistic regression,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,1,100,kNN (k=15),1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,1,100,Random forest,0.9473684210526315
+samo-gitbo-ab2-nofilter-s1,adult#001,1,100,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,2,20,Logistic regression,0.5922222222222222
+samo-gitbo-ab2-nofilter-s1,adult#001,2,20,kNN (k=15),0.5666666666666667
+samo-gitbo-ab2-nofilter-s1,adult#001,2,20,Random forest,0.6361111111111111
+samo-gitbo-ab2-nofilter-s1,adult#001,2,20,GP classifier,0.59
+samo-gitbo-ab2-nofilter-s1,adult#001,2,40,Logistic regression,0.6689189189189189
+samo-gitbo-ab2-nofilter-s1,adult#001,2,40,kNN (k=15),0.7387387387387387
+samo-gitbo-ab2-nofilter-s1,adult#001,2,40,Random forest,0.847972972972973
+samo-gitbo-ab2-nofilter-s1,adult#001,2,40,GP classifier,0.7635135135135135
+samo-gitbo-ab2-nofilter-s1,adult#001,2,60,Logistic regression,0.6419753086419753
+samo-gitbo-ab2-nofilter-s1,adult#001,2,60,kNN (k=15),0.6635802469135801
+samo-gitbo-ab2-nofilter-s1,adult#001,2,60,Random forest,0.7669753086419754
+samo-gitbo-ab2-nofilter-s1,adult#001,2,60,GP classifier,0.75
+samo-gitbo-ab2-nofilter-s1,adult#001,2,80,Logistic regression,0.07894736842105265
+samo-gitbo-ab2-nofilter-s1,adult#001,2,80,kNN (k=15),0.9473684210526315
+samo-gitbo-ab2-nofilter-s1,adult#001,2,80,Random forest,0.743421052631579
+samo-gitbo-ab2-nofilter-s1,adult#001,2,80,GP classifier,0.6710526315789473
+samo-gitbo-ab2-nofilter-s1,adult#001,2,100,Logistic regression,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,2,100,kNN (k=15),1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,2,100,Random forest,0.9473684210526316
+samo-gitbo-ab2-nofilter-s1,adult#001,2,100,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,3,20,Logistic regression,0.6168478260869565
+samo-gitbo-ab2-nofilter-s1,adult#001,3,20,kNN (k=15),0.4673913043478261
+samo-gitbo-ab2-nofilter-s1,adult#001,3,20,Random forest,0.6467391304347826
+samo-gitbo-ab2-nofilter-s1,adult#001,3,20,GP classifier,0.4592391304347826
+samo-gitbo-ab2-nofilter-s1,adult#001,3,40,Logistic regression,0.735930735930736
+samo-gitbo-ab2-nofilter-s1,adult#001,3,40,kNN (k=15),0.5670995670995671
+samo-gitbo-ab2-nofilter-s1,adult#001,3,40,Random forest,0.8246753246753247
+samo-gitbo-ab2-nofilter-s1,adult#001,3,40,GP classifier,0.8961038961038961
+samo-gitbo-ab2-nofilter-s1,adult#001,3,60,Logistic regression,0.8706896551724138
+samo-gitbo-ab2-nofilter-s1,adult#001,3,60,kNN (k=15),0.7413793103448276
+samo-gitbo-ab2-nofilter-s1,adult#001,3,60,Random forest,0.8275862068965517
+samo-gitbo-ab2-nofilter-s1,adult#001,3,60,GP classifier,0.6551724137931034
+samo-gitbo-ab2-nofilter-s1,adult#001,3,80,,
+samo-gitbo-ab2-nofilter-s1,adult#001,3,100,,
+samo-gitbo-ab2-nofilter-s1,adult#001,4,20,Logistic regression,0.9896907216494846
+samo-gitbo-ab2-nofilter-s1,adult#001,4,20,kNN (k=15),0.9862542955326461
+samo-gitbo-ab2-nofilter-s1,adult#001,4,20,Random forest,0.9965635738831615
+samo-gitbo-ab2-nofilter-s1,adult#001,4,20,GP classifier,0.6941580756013745
+samo-gitbo-ab2-nofilter-s1,adult#001,4,40,Logistic regression,0.9871794871794871
+samo-gitbo-ab2-nofilter-s1,adult#001,4,40,kNN (k=15),0.8910256410256411
+samo-gitbo-ab2-nofilter-s1,adult#001,4,40,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,40,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,60,Logistic regression,0.9152542372881356
+samo-gitbo-ab2-nofilter-s1,adult#001,4,60,kNN (k=15),0.4406779661016949
+samo-gitbo-ab2-nofilter-s1,adult#001,4,60,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,60,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,80,Logistic regression,0.9743589743589743
+samo-gitbo-ab2-nofilter-s1,adult#001,4,80,kNN (k=15),0.48717948717948717
+samo-gitbo-ab2-nofilter-s1,adult#001,4,80,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,80,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,100,Logistic regression,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,100,kNN (k=15),0.5
+samo-gitbo-ab2-nofilter-s1,adult#001,4,100,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#001,4,100,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#002,0,20,Logistic regression,0.5242105263157895
+samo-gitbo-ab2-nofilter-s1,adult#002,0,20,kNN (k=15),0.6210526315789473
+samo-gitbo-ab2-nofilter-s1,adult#002,0,20,Random forest,0.6652631578947369
+samo-gitbo-ab2-nofilter-s1,adult#002,0,20,GP classifier,0.40421052631578946
+samo-gitbo-ab2-nofilter-s1,adult#002,0,40,Logistic regression,0.8571428571428572
+samo-gitbo-ab2-nofilter-s1,adult#002,0,40,kNN (k=15),0.7727272727272726
+samo-gitbo-ab2-nofilter-s1,adult#002,0,40,Random forest,0.9025974025974025
+samo-gitbo-ab2-nofilter-s1,adult#002,0,40,GP classifier,0.6363636363636364
+samo-gitbo-ab2-nofilter-s1,adult#002,0,60,Logistic regression,0.8983050847457628
+samo-gitbo-ab2-nofilter-s1,adult#002,0,60,kNN (k=15),0.728813559322034
+samo-gitbo-ab2-nofilter-s1,adult#002,0,60,Random forest,0.9661016949152542
+samo-gitbo-ab2-nofilter-s1,adult#002,0,60,GP classifier,0.9661016949152542
+samo-gitbo-ab2-nofilter-s1,adult#002,0,80,Logistic regression,0.9487179487179487
+samo-gitbo-ab2-nofilter-s1,adult#002,0,80,kNN (k=15),0.4230769230769231
+samo-gitbo-ab2-nofilter-s1,adult#002,0,80,Random forest,0.923076923076923
+samo-gitbo-ab2-nofilter-s1,adult#002,0,80,GP classifier,0.9230769230769231
+samo-gitbo-ab2-nofilter-s1,adult#002,0,100,,
+samo-gitbo-ab2-nofilter-s1,adult#002,1,20,Logistic regression,0.6357894736842105
+samo-gitbo-ab2-nofilter-s1,adult#002,1,20,kNN (k=15),0.6968421052631579
+samo-gitbo-ab2-nofilter-s1,adult#002,1,20,Random forest,0.8052631578947369
+samo-gitbo-ab2-nofilter-s1,adult#002,1,20,GP classifier,0.8778947368421053
+samo-gitbo-ab2-nofilter-s1,adult#002,1,40,Logistic regression,0.9615384615384616
+samo-gitbo-ab2-nofilter-s1,adult#002,1,40,kNN (k=15),0.9358974358974359
+samo-gitbo-ab2-nofilter-s1,adult#002,1,40,Random forest,0.9807692307692307
+samo-gitbo-ab2-nofilter-s1,adult#002,1,40,GP classifier,0.26282051282051283
+samo-gitbo-ab2-nofilter-s1,adult#002,1,60,Logistic regression,0.9827586206896552
+samo-gitbo-ab2-nofilter-s1,adult#002,1,60,kNN (k=15),0.9827586206896551
+samo-gitbo-ab2-nofilter-s1,adult#002,1,60,Random forest,0.9741379310344828
+samo-gitbo-ab2-nofilter-s1,adult#002,1,60,GP classifier,0.6120689655172413
+samo-gitbo-ab2-nofilter-s1,adult#002,1,80,Logistic regression,0.9487179487179487
+samo-gitbo-ab2-nofilter-s1,adult#002,1,80,kNN (k=15),0.8461538461538463
+samo-gitbo-ab2-nofilter-s1,adult#002,1,80,Random forest,0.8974358974358975
+samo-gitbo-ab2-nofilter-s1,adult#002,1,80,GP classifier,0.10256410256410253
+samo-gitbo-ab2-nofilter-s1,adult#002,1,100,,
+samo-gitbo-ab2-nofilter-s1,adult#002,2,20,Logistic regression,0.7317708333333333
+samo-gitbo-ab2-nofilter-s1,adult#002,2,20,kNN (k=15),0.5442708333333334
+samo-gitbo-ab2-nofilter-s1,adult#002,2,20,Random forest,0.8307291666666667
+samo-gitbo-ab2-nofilter-s1,adult#002,2,20,GP classifier,0.9973958333333334
+samo-gitbo-ab2-nofilter-s1,adult#002,2,40,Logistic regression,0.8012820512820513
+samo-gitbo-ab2-nofilter-s1,adult#002,2,40,kNN (k=15),0.891025641025641
+samo-gitbo-ab2-nofilter-s1,adult#002,2,40,Random forest,0.5128205128205128
+samo-gitbo-ab2-nofilter-s1,adult#002,2,40,GP classifier,0.9871794871794872
+samo-gitbo-ab2-nofilter-s1,adult#002,2,60,Logistic regression,0.8305084745762712
+samo-gitbo-ab2-nofilter-s1,adult#002,2,60,kNN (k=15),0.4067796610169492
+samo-gitbo-ab2-nofilter-s1,adult#002,2,60,Random forest,0.9661016949152542
+samo-gitbo-ab2-nofilter-s1,adult#002,2,60,GP classifier,0.9830508474576272
+samo-gitbo-ab2-nofilter-s1,adult#002,2,80,,
+samo-gitbo-ab2-nofilter-s1,adult#002,2,100,,
+samo-gitbo-ab2-nofilter-s1,adult#002,3,20,Logistic regression,0.7309782608695652
+samo-gitbo-ab2-nofilter-s1,adult#002,3,20,kNN (k=15),0.78125
+samo-gitbo-ab2-nofilter-s1,adult#002,3,20,Random forest,0.7927989130434783
+samo-gitbo-ab2-nofilter-s1,adult#002,3,20,GP classifier,0.6222826086956522
+samo-gitbo-ab2-nofilter-s1,adult#002,3,40,Logistic regression,0.9307359307359307
+samo-gitbo-ab2-nofilter-s1,adult#002,3,40,kNN (k=15),0.8051948051948052
+samo-gitbo-ab2-nofilter-s1,adult#002,3,40,Random forest,0.9393939393939394
+samo-gitbo-ab2-nofilter-s1,adult#002,3,40,GP classifier,0.9783549783549783
+samo-gitbo-ab2-nofilter-s1,adult#002,3,60,Logistic regression,0.9482758620689654
+samo-gitbo-ab2-nofilter-s1,adult#002,3,60,kNN (k=15),1.0
+samo-gitbo-ab2-nofilter-s1,adult#002,3,60,Random forest,0.9913793103448276
+samo-gitbo-ab2-nofilter-s1,adult#002,3,60,GP classifier,0.9827586206896552
+samo-gitbo-ab2-nofilter-s1,adult#002,3,80,Logistic regression,0.8205128205128205
+samo-gitbo-ab2-nofilter-s1,adult#002,3,80,kNN (k=15),1.0
+samo-gitbo-ab2-nofilter-s1,adult#002,3,80,Random forest,0.8333333333333334
+samo-gitbo-ab2-nofilter-s1,adult#002,3,80,GP classifier,0.9487179487179487
+samo-gitbo-ab2-nofilter-s1,adult#002,3,100,,
+samo-gitbo-ab2-nofilter-s1,adult#002,4,20,Logistic regression,0.9795918367346939
+samo-gitbo-ab2-nofilter-s1,adult#002,4,20,kNN (k=15),0.8214285714285715
+samo-gitbo-ab2-nofilter-s1,adult#002,4,20,Random forest,0.9642857142857143
+samo-gitbo-ab2-nofilter-s1,adult#002,4,20,GP classifier,0.8163265306122449
+samo-gitbo-ab2-nofilter-s1,adult#002,4,40,Logistic regression,0.9615384615384616
+samo-gitbo-ab2-nofilter-s1,adult#002,4,40,kNN (k=15),0.4358974358974359
+samo-gitbo-ab2-nofilter-s1,adult#002,4,40,Random forest,0.9711538461538461
+samo-gitbo-ab2-nofilter-s1,adult#002,4,40,GP classifier,0.5705128205128205
+samo-gitbo-ab2-nofilter-s1,adult#002,4,60,,
+samo-gitbo-ab2-nofilter-s1,adult#002,4,80,,
+samo-gitbo-ab2-nofilter-s1,adult#002,4,100,,
+samo-gitbo-ab2-nofilter-s1,adult#003,0,20,Logistic regression,0.8556701030927836
+samo-gitbo-ab2-nofilter-s1,adult#003,0,20,kNN (k=15),0.9175257731958764
+samo-gitbo-ab2-nofilter-s1,adult#003,0,20,Random forest,0.9828178694158076
+samo-gitbo-ab2-nofilter-s1,adult#003,0,20,GP classifier,0.9037800687285223
+samo-gitbo-ab2-nofilter-s1,adult#003,0,40,Logistic regression,0.8831168831168831
+samo-gitbo-ab2-nofilter-s1,adult#003,0,40,kNN (k=15),0.5
+samo-gitbo-ab2-nofilter-s1,adult#003,0,40,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#003,0,40,GP classifier,0.9956709956709957
+samo-gitbo-ab2-nofilter-s1,adult#003,0,60,Logistic regression,0.711864406779661
+samo-gitbo-ab2-nofilter-s1,adult#003,0,60,kNN (k=15),0.3813559322033898
+samo-gitbo-ab2-nofilter-s1,adult#003,0,60,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#003,0,60,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#003,0,80,Logistic regression,0.6666666666666667
+samo-gitbo-ab2-nofilter-s1,adult#003,0,80,kNN (k=15),0.47435897435897434
+samo-gitbo-ab2-nofilter-s1,adult#003,0,80,Random forest,0.9487179487179488
+samo-gitbo-ab2-nofilter-s1,adult#003,0,80,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#003,0,100,Logistic regression,0.631578947368421
+samo-gitbo-ab2-nofilter-s1,adult#003,0,100,kNN (k=15),0.5
+samo-gitbo-ab2-nofilter-s1,adult#003,0,100,Random forest,0.9210526315789473
+samo-gitbo-ab2-nofilter-s1,adult#003,0,100,GP classifier,1.0
+samo-gitbo-ab2-nofilter-s1,adult#003,1,20,Logistic regression,0.5452631578947369
+samo-gitbo-ab2-nofilter-s1,adult#003,1,20,kNN (k=15),0.5073684210526316
+samo-gitbo-ab2-nofilter-s1,adult#003,1,20,Random forest,0.7178947368421053
+samo-gitbo-ab2-nofilter-s1,adult#003,1,20,GP classifier,0.6989473684210525
+samo-gitbo-ab2-nofilter-s1,adult#003,1,40,Logistic regression,0.2294372294372294
+samo-gitbo-ab2-nofilter-s1,adult#003,1,40,kNN (k=15),0.5173160173160173
+samo-gitbo-ab2-nofilter-s1,adult#003,1,40,Random forest,0.5627705627705628
+samo-gitbo-ab2-nofilter-s1,adult#003,1,40,GP classifier,0.7445887445887447
+samo-gitbo-ab2-nofilter-s1,adult#003,1,60,Logistic regression,0.6896551724137931
+samo-gitbo-ab2-nofilter-s1,adult#003,1,60,kNN (k=15),0.956896551724138
+samo-gitbo-ab2-nofilter-s1,adult#003,1,60,Random forest,0.8620689655172413
+samo-gitbo-ab2-nofilter-s1,adult#003,1,60,GP classifier,0.5431034482758621
+samo-gitbo-ab2-nofilter-s1,adult#003,1,80,Logistic regression,0.5526315789473684
+samo-gitbo-ab2-nofilter-s1,adult#003,1,80,kNN (k=15),0.7171052631578947
+samo-gitbo-ab2-nofilter-s1,adult#003,1,80,Random forest,0.9605263157894737
+samo-gitbo-ab2-nofilter-s1,adult#003,1,80,GP classifier,0.5789473684210527
+samo-gitbo-ab2-nofilter-s1,adult#003,1,100,Logistic regression,0.8421052631578947
+samo-gitbo-ab2-nofilter-s1,adult#003,1,100,kNN (k=15),0.9473684210526315
+samo-gitbo-ab2-nofilter-s1,adult#003,1,100,Random forest,0.7894736842105263
+samo-gitbo-ab2-nofilter-s1,adult#003,1,100,GP classifier,0.4736842105263158
+samo-gitbo-ab2-nofilter-s1,adult#003,2,20,Logistic regression,0.7936842105263158
+samo-gitbo-ab2-nofilter-s1,adult#003,2,20,kNN (k=15),0.7052631578947368
+samo-gitbo-ab2-nofilter-s1,adult#003,2,20,Random forest,0.8736842105263158
+samo-gitbo-ab2-nofilter-s1,adult#003,2,20,GP classifier,0.6610526315789473
+samo-gitbo-ab2-nofilter-s1,adult#003,2,40,Logistic regression,0.2948717948717949
+samo-gitbo-ab2-nofilter-s1,adult#003,2,40,kNN (k=15),0.5352564102564102
+samo-gitbo-ab2-nofilter-s1,adult#003,2,40,Random forest,0.9807692307692307
+samo-gitbo-ab2-nofilter-s1,adult#003,2,40,GP classifier,0.4935897435897436
+samo-gitbo-ab2-nofilter-s1,adult#003,2,60,,
+samo-gitbo-ab2-nofilter-s1,adult#003,2,80,,
+samo-gitbo-ab2-nofilter-s1,adult#003,2,100,,
+samo-gitbo-ab2-nofilter-s1,adult#003,3,20,Logistic regression,0.765625
+samo-gitbo-ab2-nofilter-s1,adult#003,3,20,kNN (k=15),0.8046875
+samo-gitbo-ab2-nofilter-s1,adult#003,3,20,Random forest,0.6419270833333334
+samo-gitbo-ab2-nofilter-s1,adult#003,3,20,GP classifier,0.4921875
+samo-gitbo-ab2-nofilter-s1,adult#003,3,40,Logistic regression,0.923076923076923
+samo-gitbo-ab2-nofilter-s1,adult#003,3,40,kNN (k=15),0.9102564102564104
+samo-gitbo-ab2-nofilter-s1,adult#003,3,40,Random forest,0.9807692307692307
+samo-gitbo-ab2-nofilter-s1,adult#003,3,40,GP classifier,0.9871794871794872
+samo-gitbo-ab2-nofilter-s1,adult#003,3,60,Logistic regression,0.896551724137931
+samo-gitbo-ab2-nofilter-s1,adult#003,3,60,kNN (k=15),0.9482758620689655
+samo-gitbo-ab2-nofilter-s1,adult#003,3,60,Random forest,1.0
+samo-gitbo-ab2-nofilter-s1,adult#003,3,60,GP classifier,0.9741379310344828
+samo-gitbo-ab2-nofilter-s1,adult#003,3,80,Logistic regression,0.8421052631578947
+samo-gitbo-ab2-nofilter-s1,adult#003,3,80,kNN (k=15),0.4868421052631579
+samo-gitbo-ab2-nofilter-s1,adult#003,3,80,Random forest,0.9934210526315789
+samo-gitbo-ab2-nofilter-s1,adult#003,3,80,GP classifier,0.9736842105263158
+samo-gitbo-ab2-nofilter-s1,adult#003,3,100,Logistic regression,0.5263157894736843
+samo-gitbo-ab2-nofilter-s1,adult#003,3,100,kNN (k=15),0.42105263157894735
+samo-gitbo-ab2-nofilter-s1,adult#003,3,100,Random forest,0.9210526315789473
+samo-gitbo-ab2-nofilter-s1,adult#003,3,100,GP classifier,0.8947368421052632
+samo-gitbo-ab2-nofilter-s1,adult#003,4,20,Logistic regression,0.6453804347826086
+samo-gitbo-ab2-nofilter-s1,adult#003,4,20,kNN (k=15),0.6657608695652174
+samo-gitbo-ab2-nofilter-s1,adult#003,4,20,Random forest,0.6134510869565217
+samo-gitbo-ab2-nofilter-s1,adult#003,4,20,GP classifier,0.7730978260869565
+samo-gitbo-ab2-nofilter-s1,adult#003,4,40,Logistic regression,0.3946666666666666
+samo-gitbo-ab2-nofilter-s1,adult#003,4,40,kNN (k=15),0.3893333333333333
+samo-gitbo-ab2-nofilter-s1,adult#003,4,40,Random forest,0.4693333333333334
+samo-gitbo-ab2-nofilter-s1,adult#003,4,40,GP classifier,0.41333333333333333
+samo-gitbo-ab2-nofilter-s1,adult#003,4,60,Logistic regression,0.22033898305084743
+samo-gitbo-ab2-nofilter-s1,adult#003,4,60,kNN (k=15),0.3728813559322034
+samo-gitbo-ab2-nofilter-s1,adult#003,4,60,Random forest,0.38983050847457623
+samo-gitbo-ab2-nofilter-s1,adult#003,4,60,GP classifier,0.7457627118644068
+samo-gitbo-ab2-nofilter-s1,adult#003,4,80,,
+samo-gitbo-ab2-nofilter-s1,adult#003,4,100,,
+samo-gitbo-s1,adult#001,0,20,Logistic regression,0.5283687943262412
+samo-gitbo-s1,adult#001,0,20,kNN (k=15),0.5921985815602837
+samo-gitbo-s1,adult#001,0,20,Random forest,0.4547872340425532
+samo-gitbo-s1,adult#001,0,20,GP classifier,0.10638297872340428
+samo-gitbo-s1,adult#001,0,40,Logistic regression,0.645021645021645
+samo-gitbo-s1,adult#001,0,40,kNN (k=15),0.9653679653679654
+samo-gitbo-s1,adult#001,0,40,Random forest,0.8203463203463204
+samo-gitbo-s1,adult#001,0,40,GP classifier,0.6147186147186147
+samo-gitbo-s1,adult#001,0,60,Logistic regression,0.7076023391812866
+samo-gitbo-s1,adult#001,0,60,kNN (k=15),0.5730994152046783
+samo-gitbo-s1,adult#001,0,60,Random forest,0.7719298245614035
+samo-gitbo-s1,adult#001,0,60,GP classifier,0.3508771929824561
+samo-gitbo-s1,adult#001,0,80,Logistic regression,0.7236842105263159
+samo-gitbo-s1,adult#001,0,80,kNN (k=15),0.6184210526315789
+samo-gitbo-s1,adult#001,0,80,Random forest,0.7631578947368421
+samo-gitbo-s1,adult#001,0,80,GP classifier,0.631578947368421
+samo-gitbo-s1,adult#001,0,100,Logistic regression,0.75
+samo-gitbo-s1,adult#001,0,100,kNN (k=15),0.3888888888888889
+samo-gitbo-s1,adult#001,0,100,Random forest,0.8194444444444444
+samo-gitbo-s1,adult#001,0,100,GP classifier,0.6111111111111112
+samo-gitbo-s1,adult#001,1,20,Logistic regression,0.6778947368421053
+samo-gitbo-s1,adult#001,1,20,kNN (k=15),0.68
+samo-gitbo-s1,adult#001,1,20,Random forest,0.6936842105263158
+samo-gitbo-s1,adult#001,1,20,GP classifier,0.5936842105263158
+samo-gitbo-s1,adult#001,1,40,Logistic regression,0.6089743589743589
+samo-gitbo-s1,adult#001,1,40,kNN (k=15),0.8782051282051282
+samo-gitbo-s1,adult#001,1,40,Random forest,0.9967948717948719
+samo-gitbo-s1,adult#001,1,40,GP classifier,0.9871794871794872
+samo-gitbo-s1,adult#001,1,60,,
+samo-gitbo-s1,adult#001,1,80,,
+samo-gitbo-s1,adult#001,1,100,,
+samo-gitbo-s1,adult#001,2,20,Logistic regression,0.5319148936170213
+samo-gitbo-s1,adult#001,2,20,kNN (k=15),0.7358156028368794
+samo-gitbo-s1,adult#001,2,20,Random forest,0.4361702127659574
+samo-gitbo-s1,adult#001,2,20,GP classifier,0.6648936170212766
+samo-gitbo-s1,adult#001,2,40,Logistic regression,0.6147186147186148
+samo-gitbo-s1,adult#001,2,40,kNN (k=15),0.7532467532467533
+samo-gitbo-s1,adult#001,2,40,Random forest,0.7965367965367964
+samo-gitbo-s1,adult#001,2,40,GP classifier,0.7229437229437229
+samo-gitbo-s1,adult#001,2,60,Logistic regression,1.0
+samo-gitbo-s1,adult#001,2,60,kNN (k=15),0.896551724137931
+samo-gitbo-s1,adult#001,2,60,Random forest,0.8793103448275862
+samo-gitbo-s1,adult#001,2,60,GP classifier,0.8879310344827587
+samo-gitbo-s1,adult#001,2,80,Logistic regression,1.0
+samo-gitbo-s1,adult#001,2,80,kNN (k=15),0.8974358974358974
+samo-gitbo-s1,adult#001,2,80,Random forest,0.9102564102564102
+samo-gitbo-s1,adult#001,2,80,GP classifier,0.8717948717948718
+samo-gitbo-s1,adult#001,2,100,Logistic regression,1.0
+samo-gitbo-s1,adult#001,2,100,kNN (k=15),0.4473684210526316
+samo-gitbo-s1,adult#001,2,100,Random forest,0.9473684210526315
+samo-gitbo-s1,adult#001,2,100,GP classifier,0.8947368421052632
+samo-gitbo-s1,adult#001,3,20,Logistic regression,0.4421052631578948
+samo-gitbo-s1,adult#001,3,20,kNN (k=15),0.5178947368421053
+samo-gitbo-s1,adult#001,3,20,Random forest,0.5568421052631579
+samo-gitbo-s1,adult#001,3,20,GP classifier,0.5073684210526316
+samo-gitbo-s1,adult#001,3,40,Logistic regression,0.9294871794871795
+samo-gitbo-s1,adult#001,3,40,kNN (k=15),0.6730769230769231
+samo-gitbo-s1,adult#001,3,40,Random forest,0.6314102564102564
+samo-gitbo-s1,adult#001,3,40,GP classifier,1.0
+samo-gitbo-s1,adult#001,3,60,Logistic regression,0.8813559322033898
+samo-gitbo-s1,adult#001,3,60,kNN (k=15),0.7796610169491526
+samo-gitbo-s1,adult#001,3,60,Random forest,0.9999999999999999
+samo-gitbo-s1,adult#001,3,60,GP classifier,1.0
+samo-gitbo-s1,adult#001,3,80,,
+samo-gitbo-s1,adult#001,3,100,,
+samo-gitbo-s1,adult#001,4,20,Logistic regression,0.9797979797979798
+samo-gitbo-s1,adult#001,4,20,kNN (k=15),0.9696969696969697
+samo-gitbo-s1,adult#001,4,20,Random forest,0.9747474747474748
+samo-gitbo-s1,adult#001,4,20,GP classifier,0.5858585858585859
+samo-gitbo-s1,adult#001,4,40,,
+samo-gitbo-s1,adult#001,4,60,,
+samo-gitbo-s1,adult#001,4,80,,
+samo-gitbo-s1,adult#001,4,100,,
+samo-gitbo-s1,adult#002,0,20,Logistic regression,0.7135416666666666
+samo-gitbo-s1,adult#002,0,20,kNN (k=15),0.8281250000000001
+samo-gitbo-s1,adult#002,0,20,Random forest,0.72265625
+samo-gitbo-s1,adult#002,0,20,GP classifier,0.7395833333333334
+samo-gitbo-s1,adult#002,0,40,Logistic regression,0.9620253164556962
+samo-gitbo-s1,adult#002,0,40,kNN (k=15),0.8734177215189873
+samo-gitbo-s1,adult#002,0,40,Random forest,1.0
+samo-gitbo-s1,adult#002,0,40,GP classifier,0.9873417721518988
+samo-gitbo-s1,adult#002,0,60,Logistic regression,0.9152542372881356
+samo-gitbo-s1,adult#002,0,60,kNN (k=15),0.9661016949152543
+samo-gitbo-s1,adult#002,0,60,Random forest,0.9915254237288136
+samo-gitbo-s1,adult#002,0,60,GP classifier,0.7796610169491526
+samo-gitbo-s1,adult#002,0,80,Logistic regression,0.8974358974358975
+samo-gitbo-s1,adult#002,0,80,kNN (k=15),0.9743589743589745
+samo-gitbo-s1,adult#002,0,80,Random forest,0.9743589743589743
+samo-gitbo-s1,adult#002,0,80,GP classifier,0.0
+samo-gitbo-s1,adult#002,0,100,,
+samo-gitbo-s1,adult#002,1,20,Logistic regression,0.7557894736842106
+samo-gitbo-s1,adult#002,1,20,kNN (k=15),0.8168421052631579
+samo-gitbo-s1,adult#002,1,20,Random forest,0.8957894736842106
+samo-gitbo-s1,adult#002,1,20,GP classifier,0.8863157894736843
+samo-gitbo-s1,adult#002,1,40,Logistic regression,0.8311688311688312
+samo-gitbo-s1,adult#002,1,40,kNN (k=15),0.4285714285714286
+samo-gitbo-s1,adult#002,1,40,Random forest,0.974025974025974
+samo-gitbo-s1,adult#002,1,40,GP classifier,0.9523809523809523
+samo-gitbo-s1,adult#002,1,60,Logistic regression,0.7672413793103449
+samo-gitbo-s1,adult#002,1,60,kNN (k=15),0.7931034482758621
+samo-gitbo-s1,adult#002,1,60,Random forest,0.9482758620689655
+samo-gitbo-s1,adult#002,1,60,GP classifier,0.8879310344827587
+samo-gitbo-s1,adult#002,1,80,Logistic regression,0.9230769230769231
+samo-gitbo-s1,adult#002,1,80,kNN (k=15),1.0
+samo-gitbo-s1,adult#002,1,80,Random forest,0.9743589743589743
+samo-gitbo-s1,adult#002,1,80,GP classifier,0.5897435897435898
+samo-gitbo-s1,adult#002,1,100,,
+samo-gitbo-s1,adult#002,2,20,Logistic regression,0.7783687943262412
+samo-gitbo-s1,adult#002,2,20,kNN (k=15),0.5797872340425532
+samo-gitbo-s1,adult#002,2,20,Random forest,0.928191489361702
+samo-gitbo-s1,adult#002,2,20,GP classifier,0.9858156028368794
+samo-gitbo-s1,adult#002,2,40,Logistic regression,0.8519736842105262
+samo-gitbo-s1,adult#002,2,40,kNN (k=15),0.7138157894736842
+samo-gitbo-s1,adult#002,2,40,Random forest,0.8898026315789473
+samo-gitbo-s1,adult#002,2,40,GP classifier,0.9769736842105263
+samo-gitbo-s1,adult#002,2,60,Logistic regression,0.9473684210526316
+samo-gitbo-s1,adult#002,2,60,kNN (k=15),1.0
+samo-gitbo-s1,adult#002,2,60,Random forest,0.9473684210526316
+samo-gitbo-s1,adult#002,2,60,GP classifier,0.7485380116959064
+samo-gitbo-s1,adult#002,2,80,Logistic regression,0.9743589743589743
+samo-gitbo-s1,adult#002,2,80,kNN (k=15),1.0
+samo-gitbo-s1,adult#002,2,80,Random forest,0.9743589743589743
+samo-gitbo-s1,adult#002,2,80,GP classifier,0.9487179487179487
+samo-gitbo-s1,adult#002,2,100,Logistic regression,0.9473684210526316
+samo-gitbo-s1,adult#002,2,100,kNN (k=15),1.0
+samo-gitbo-s1,adult#002,2,100,Random forest,0.9473684210526315
+samo-gitbo-s1,adult#002,2,100,GP classifier,1.0
+samo-gitbo-s1,adult#002,3,20,Logistic regression,0.688421052631579
+samo-gitbo-s1,adult#002,3,20,kNN (k=15),0.6968421052631579
+samo-gitbo-s1,adult#002,3,20,Random forest,0.7610526315789474
+samo-gitbo-s1,adult#002,3,20,GP classifier,0.9431578947368421
+samo-gitbo-s1,adult#002,3,40,Logistic regression,0.9493670886075949
+samo-gitbo-s1,adult#002,3,40,kNN (k=15),1.0
+samo-gitbo-s1,adult#002,3,40,Random forest,0.7278481012658229
+samo-gitbo-s1,adult#002,3,40,GP classifier,0.35443037974683544
+samo-gitbo-s1,adult#002,3,60,Logistic regression,0.9491525423728814
+samo-gitbo-s1,adult#002,3,60,kNN (k=15),1.0
+samo-gitbo-s1,adult#002,3,60,Random forest,0.5423728813559322
+samo-gitbo-s1,adult#002,3,60,GP classifier,0.3728813559322034
+samo-gitbo-s1,adult#002,3,80,,
+samo-gitbo-s1,adult#002,3,100,,
+samo-gitbo-s1,adult#002,4,20,Logistic regression,0.8797250859106529
+samo-gitbo-s1,adult#002,4,20,kNN (k=15),0.9072164948453608
+samo-gitbo-s1,adult#002,4,20,Random forest,0.8900343642611683
+samo-gitbo-s1,adult#002,4,20,GP classifier,0.7113402061855669
+samo-gitbo-s1,adult#002,4,40,Logistic regression,0.8744588744588744
+samo-gitbo-s1,adult#002,4,40,kNN (k=15),0.8203463203463203
+samo-gitbo-s1,adult#002,4,40,Random forest,0.8961038961038962
+samo-gitbo-s1,adult#002,4,40,GP classifier,0.9826839826839827
+samo-gitbo-s1,adult#002,4,60,Logistic regression,0.896551724137931
+samo-gitbo-s1,adult#002,4,60,kNN (k=15),0.9051724137931034
+samo-gitbo-s1,adult#002,4,60,Random forest,0.9741379310344828
+samo-gitbo-s1,adult#002,4,60,GP classifier,1.0
+samo-gitbo-s1,adult#002,4,80,Logistic regression,1.0
+samo-gitbo-s1,adult#002,4,80,kNN (k=15),0.8974358974358975
+samo-gitbo-s1,adult#002,4,80,Random forest,1.0
+samo-gitbo-s1,adult#002,4,80,GP classifier,1.0
+samo-gitbo-s1,adult#002,4,100,Logistic regression,1.0
+samo-gitbo-s1,adult#002,4,100,kNN (k=15),0.894736842105263
+samo-gitbo-s1,adult#002,4,100,Random forest,1.0
+samo-gitbo-s1,adult#002,4,100,GP classifier,1.0
+samo-gitbo-s1,adult#003,0,20,Logistic regression,0.8247422680412371
+samo-gitbo-s1,adult#003,0,20,kNN (k=15),0.7594501718213058
+samo-gitbo-s1,adult#003,0,20,Random forest,0.9518900343642612
+samo-gitbo-s1,adult#003,0,20,GP classifier,0.9828178694158075
+samo-gitbo-s1,adult#003,0,40,Logistic regression,0.7922077922077921
+samo-gitbo-s1,adult#003,0,40,kNN (k=15),0.474025974025974
+samo-gitbo-s1,adult#003,0,40,Random forest,0.9805194805194805
+samo-gitbo-s1,adult#003,0,40,GP classifier,1.0
+samo-gitbo-s1,adult#003,0,60,Logistic regression,0.75
+samo-gitbo-s1,adult#003,0,60,kNN (k=15),0.4698275862068966
+samo-gitbo-s1,adult#003,0,60,Random forest,1.0
+samo-gitbo-s1,adult#003,0,60,GP classifier,1.0
+samo-gitbo-s1,adult#003,0,80,Logistic regression,1.0
+samo-gitbo-s1,adult#003,0,80,kNN (k=15),0.4871794871794872
+samo-gitbo-s1,adult#003,0,80,Random forest,1.0
+samo-gitbo-s1,adult#003,0,80,GP classifier,0.9743589743589743
+samo-gitbo-s1,adult#003,0,100,,
+samo-gitbo-s1,adult#003,1,20,Logistic regression,0.796875
+samo-gitbo-s1,adult#003,1,20,kNN (k=15),0.9036458333333333
+samo-gitbo-s1,adult#003,1,20,Random forest,0.9674479166666666
+samo-gitbo-s1,adult#003,1,20,GP classifier,0.6328125
+samo-gitbo-s1,adult#003,1,40,Logistic regression,0.8860759493670887
+samo-gitbo-s1,adult#003,1,40,kNN (k=15),0.9367088607594937
+samo-gitbo-s1,adult#003,1,40,Random forest,1.0
+samo-gitbo-s1,adult#003,1,40,GP classifier,1.0
+samo-gitbo-s1,adult#003,1,60,Logistic regression,0.8983050847457628
+samo-gitbo-s1,adult#003,1,60,kNN (k=15),0.4915254237288136
+samo-gitbo-s1,adult#003,1,60,Random forest,1.0
+samo-gitbo-s1,adult#003,1,60,GP classifier,1.0
+samo-gitbo-s1,adult#003,1,80,Logistic regression,0.8717948717948718
+samo-gitbo-s1,adult#003,1,80,kNN (k=15),0.5
+samo-gitbo-s1,adult#003,1,80,Random forest,1.0
+samo-gitbo-s1,adult#003,1,80,GP classifier,1.0
+samo-gitbo-s1,adult#003,1,100,Logistic regression,0.8421052631578947
+samo-gitbo-s1,adult#003,1,100,kNN (k=15),0.5
+samo-gitbo-s1,adult#003,1,100,Random forest,1.0
+samo-gitbo-s1,adult#003,1,100,GP classifier,1.0
+samo-gitbo-s1,adult#003,2,20,Logistic regression,0.6652631578947368
+samo-gitbo-s1,adult#003,2,20,kNN (k=15),0.6736842105263158
+samo-gitbo-s1,adult#003,2,20,Random forest,0.6852631578947369
+samo-gitbo-s1,adult#003,2,20,GP classifier,0.7957894736842106
+samo-gitbo-s1,adult#003,2,40,Logistic regression,0.9620253164556962
+samo-gitbo-s1,adult#003,2,40,kNN (k=15),1.0
+samo-gitbo-s1,adult#003,2,40,Random forest,1.0
+samo-gitbo-s1,adult#003,2,40,GP classifier,1.0
+samo-gitbo-s1,adult#003,2,60,Logistic regression,0.9830508474576272
+samo-gitbo-s1,adult#003,2,60,kNN (k=15),0.9661016949152542
+samo-gitbo-s1,adult#003,2,60,Random forest,1.0
+samo-gitbo-s1,adult#003,2,60,GP classifier,1.0
+samo-gitbo-s1,adult#003,2,80,Logistic regression,0.9743589743589743
+samo-gitbo-s1,adult#003,2,80,kNN (k=15),0.5
+samo-gitbo-s1,adult#003,2,80,Random forest,1.0
+samo-gitbo-s1,adult#003,2,80,GP classifier,1.0
+samo-gitbo-s1,adult#003,2,100,,
+samo-gitbo-s1,adult#003,3,20,Logistic regression,0.7994791666666667
+samo-gitbo-s1,adult#003,3,20,kNN (k=15),0.7526041666666667
+samo-gitbo-s1,adult#003,3,20,Random forest,0.8828125000000001
+samo-gitbo-s1,adult#003,3,20,GP classifier,0.31770833333333337
+samo-gitbo-s1,adult#003,3,40,Logistic regression,0.8026315789473684
+samo-gitbo-s1,adult#003,3,40,kNN (k=15),0.4473684210526316
+samo-gitbo-s1,adult#003,3,40,Random forest,0.8930921052631579
+samo-gitbo-s1,adult#003,3,40,GP classifier,0.7467105263157895
+samo-gitbo-s1,adult#003,3,60,Logistic regression,0.9152542372881356
+samo-gitbo-s1,adult#003,3,60,kNN (k=15),0.9322033898305084
+samo-gitbo-s1,adult#003,3,60,Random forest,0.8728813559322034
+samo-gitbo-s1,adult#003,3,60,GP classifier,0.4915254237288136
+samo-gitbo-s1,adult#003,3,80,Logistic regression,0.8717948717948718
+samo-gitbo-s1,adult#003,3,80,kNN (k=15),0.9230769230769231
+samo-gitbo-s1,adult#003,3,80,Random forest,0.8205128205128205
+samo-gitbo-s1,adult#003,3,80,GP classifier,0.5641025641025641
+samo-gitbo-s1,adult#003,3,100,,
+samo-gitbo-s1,adult#003,4,20,Logistic regression,0.8189473684210526
+samo-gitbo-s1,adult#003,4,20,kNN (k=15),0.5431578947368421
+samo-gitbo-s1,adult#003,4,20,Random forest,0.8273684210526316
+samo-gitbo-s1,adult#003,4,20,GP classifier,0.8231578947368421
+samo-gitbo-s1,adult#003,4,40,Logistic regression,0.776
+samo-gitbo-s1,adult#003,4,40,kNN (k=15),0.49333333333333335
+samo-gitbo-s1,adult#003,4,40,Random forest,0.86
+samo-gitbo-s1,adult#003,4,40,GP classifier,0.8160000000000001
+samo-gitbo-s1,adult#003,4,60,Logistic regression,0.760233918128655
+samo-gitbo-s1,adult#003,4,60,kNN (k=15),0.5789473684210527
+samo-gitbo-s1,adult#003,4,60,Random forest,0.9736842105263157
+samo-gitbo-s1,adult#003,4,60,GP classifier,0.7134502923976608
+samo-gitbo-s1,adult#003,4,80,Logistic regression,0.4358974358974359
+samo-gitbo-s1,adult#003,4,80,kNN (k=15),0.34615384615384615
+samo-gitbo-s1,adult#003,4,80,Random forest,1.0
+samo-gitbo-s1,adult#003,4,80,GP classifier,0.9743589743589743
+samo-gitbo-s1,adult#003,4,100,Logistic regression,0.3157894736842105
+samo-gitbo-s1,adult#003,4,100,kNN (k=15),0.4473684210526316
+samo-gitbo-s1,adult#003,4,100,Random forest,1.0
+samo-gitbo-s1,adult#003,4,100,GP classifier,0.9473684210526316
+samo-gitbo-v1-perobj,adult#001,0,20,Logistic regression,0.9438775510204082
+samo-gitbo-v1-perobj,adult#001,0,20,kNN (k=15),0.9336734693877551
+samo-gitbo-v1-perobj,adult#001,0,20,Random forest,0.9183673469387754
+samo-gitbo-v1-perobj,adult#001,0,20,GP classifier,0.020408163265306145
+samo-gitbo-v1-perobj,adult#001,0,40,Logistic regression,0.9423076923076923
+samo-gitbo-v1-perobj,adult#001,0,40,kNN (k=15),0.5
+samo-gitbo-v1-perobj,adult#001,0,40,Random forest,0.9230769230769231
+samo-gitbo-v1-perobj,adult#001,0,40,GP classifier,0.01282051282051283
+samo-gitbo-v1-perobj,adult#001,0,60,Logistic regression,0.8983050847457628
+samo-gitbo-v1-perobj,adult#001,0,60,kNN (k=15),0.847457627118644
+samo-gitbo-v1-perobj,adult#001,0,60,Random forest,0.7796610169491526
+samo-gitbo-v1-perobj,adult#001,0,60,GP classifier,1.0
+samo-gitbo-v1-perobj,adult#001,0,80,Logistic regression,0.9230769230769231
+samo-gitbo-v1-perobj,adult#001,0,80,kNN (k=15),0.8205128205128205
+samo-gitbo-v1-perobj,adult#001,0,80,Random forest,0.7307692307692307
+samo-gitbo-v1-perobj,adult#001,0,80,GP classifier,1.0
+samo-gitbo-v1-perobj,adult#001,0,100,,
+samo-gitbo-v1-perobj,adult#001,1,20,Logistic regression,0.9191919191919192
+samo-gitbo-v1-perobj,adult#001,1,20,kNN (k=15),0.898989898989899
+samo-gitbo-v1-perobj,adult#001,1,20,Random forest,0.9393939393939394
+samo-gitbo-v1-perobj,adult#001,1,20,GP classifier,0.5454545454545454
+samo-gitbo-v1-perobj,adult#001,1,40,,
+samo-gitbo-v1-perobj,adult#001,1,60,,
+samo-gitbo-v1-perobj,adult#001,1,80,,
+samo-gitbo-v1-perobj,adult#001,1,100,,
+samo-gitbo-v1-perobj,adult#001,2,20,Logistic regression,0.8384879725085911
+samo-gitbo-v1-perobj,adult#001,2,20,kNN (k=15),0.7972508591065292
+samo-gitbo-v1-perobj,adult#001,2,20,Random forest,0.5824742268041238
+samo-gitbo-v1-perobj,adult#001,2,20,GP classifier,0.9003436426116839
+samo-gitbo-v1-perobj,adult#001,2,40,Logistic regression,0.8205128205128205
+samo-gitbo-v1-perobj,adult#001,2,40,kNN (k=15),0.7115384615384615
+samo-gitbo-v1-perobj,adult#001,2,40,Random forest,0.6378205128205129
+samo-gitbo-v1-perobj,adult#001,2,40,GP classifier,0.0641025641025641
+samo-gitbo-v1-perobj,adult#001,2,60,,
+samo-gitbo-v1-perobj,adult#001,2,80,,
+samo-gitbo-v1-perobj,adult#001,2,100,,
+samo-gitbo-v1-perobj,adult#001,3,20,Logistic regression,0.8762886597938144
+samo-gitbo-v1-perobj,adult#001,3,20,kNN (k=15),0.8075601374570447
+samo-gitbo-v1-perobj,adult#001,3,20,Random forest,0.738831615120275
+samo-gitbo-v1-perobj,adult#001,3,20,GP classifier,0.9690721649484536
+samo-gitbo-v1-perobj,adult#001,3,40,Logistic regression,0.9423076923076923
+samo-gitbo-v1-perobj,adult#001,3,40,kNN (k=15),0.8333333333333334
+samo-gitbo-v1-perobj,adult#001,3,40,Random forest,0.5897435897435896
+samo-gitbo-v1-perobj,adult#001,3,40,GP classifier,0.4230769230769231
+samo-gitbo-v1-perobj,adult#001,3,60,Logistic regression,1.0
+samo-gitbo-v1-perobj,adult#001,3,60,kNN (k=15),0.9152542372881356
+samo-gitbo-v1-perobj,adult#001,3,60,Random forest,0.8898305084745762
+samo-gitbo-v1-perobj,adult#001,3,60,GP classifier,0.23728813559322037
+samo-gitbo-v1-perobj,adult#001,3,80,Logistic regression,1.0
+samo-gitbo-v1-perobj,adult#001,3,80,kNN (k=15),0.9743589743589743
+samo-gitbo-v1-perobj,adult#001,3,80,Random forest,0.7948717948717948
+samo-gitbo-v1-perobj,adult#001,3,80,GP classifier,0.02564102564102566
+samo-gitbo-v1-perobj,adult#001,3,100,,
+samo-gitbo-v1-perobj,adult#001,4,20,Logistic regression,0.9393939393939394
+samo-gitbo-v1-perobj,adult#001,4,20,kNN (k=15),0.898989898989899
+samo-gitbo-v1-perobj,adult#001,4,20,Random forest,0.98989898989899
+samo-gitbo-v1-perobj,adult#001,4,20,GP classifier,1.0
+samo-gitbo-v1-perobj,adult#001,4,40,Logistic regression,0.9620253164556962
+samo-gitbo-v1-perobj,adult#001,4,40,kNN (k=15),0.5
+samo-gitbo-v1-perobj,adult#001,4,40,Random forest,0.9873417721518988
+samo-gitbo-v1-perobj,adult#001,4,40,GP classifier,1.0
+samo-gitbo-v1-perobj,adult#001,4,60,Logistic regression,0.9830508474576272
+samo-gitbo-v1-perobj,adult#001,4,60,kNN (k=15),0.5
+samo-gitbo-v1-perobj,adult#001,4,60,Random forest,1.0
+samo-gitbo-v1-perobj,adult#001,4,60,GP classifier,1.0
+samo-gitbo-v1-perobj,adult#001,4,80,,
+samo-gitbo-v1-perobj,adult#001,4,100,,
+samo-gitbo-v1-perobj,adult#002,0,20,Logistic regression,0.9393939393939394
+samo-gitbo-v1-perobj,adult#002,0,20,kNN (k=15),1.0
+samo-gitbo-v1-perobj,adult#002,0,20,Random forest,0.7373737373737373
+samo-gitbo-v1-perobj,adult#002,0,20,GP classifier,0.9393939393939394
+samo-gitbo-v1-perobj,adult#002,0,40,,
+samo-gitbo-v1-perobj,adult#002,0,60,,
+samo-gitbo-v1-perobj,adult#002,0,80,,
+samo-gitbo-v1-perobj,adult#002,0,100,,
+samo-gitbo-v1-perobj,adult#002,1,20,,
+samo-gitbo-v1-perobj,adult#002,1,40,,
+samo-gitbo-v1-perobj,adult#002,1,60,,
+samo-gitbo-v1-perobj,adult#002,1,80,,
+samo-gitbo-v1-perobj,adult#002,1,100,,
+samo-gitbo-v1-perobj,adult#002,2,20,,
+samo-gitbo-v1-perobj,adult#002,2,40,,
+samo-gitbo-v1-perobj,adult#002,2,60,,
+samo-gitbo-v1-perobj,adult#002,2,80,,
+samo-gitbo-v1-perobj,adult#002,2,100,,
+samo-gitbo-v1-perobj,adult#002,3,20,,
+samo-gitbo-v1-perobj,adult#002,3,40,,
+samo-gitbo-v1-perobj,adult#002,3,60,,
+samo-gitbo-v1-perobj,adult#002,3,80,,
+samo-gitbo-v1-perobj,adult#002,3,100,,
+samo-gitbo-v1-perobj,adult#002,4,20,,
+samo-gitbo-v1-perobj,adult#002,4,40,,
+samo-gitbo-v1-perobj,adult#002,4,60,,
+samo-gitbo-v1-perobj,adult#002,4,80,,
+samo-gitbo-v1-perobj,adult#002,4,100,,
+samo-gitbo-v1-perobj,adult#003,0,20,,
+samo-gitbo-v1-perobj,adult#003,0,40,,
+samo-gitbo-v1-perobj,adult#003,0,60,,
+samo-gitbo-v1-perobj,adult#003,0,80,,
+samo-gitbo-v1-perobj,adult#003,0,100,,
+samo-gitbo-v1-perobj,adult#003,1,20,,
+samo-gitbo-v1-perobj,adult#003,1,40,,
+samo-gitbo-v1-perobj,adult#003,1,60,,
+samo-gitbo-v1-perobj,adult#003,1,80,,
+samo-gitbo-v1-perobj,adult#003,1,100,,
+samo-gitbo-v1-perobj,adult#003,2,20,,
+samo-gitbo-v1-perobj,adult#003,2,40,,
+samo-gitbo-v1-perobj,adult#003,2,60,,
+samo-gitbo-v1-perobj,adult#003,2,80,,
+samo-gitbo-v1-perobj,adult#003,2,100,,
+samo-gitbo-v1-perobj,adult#003,3,20,Logistic regression,0.8484848484848485
+samo-gitbo-v1-perobj,adult#003,3,20,kNN (k=15),0.7878787878787878
+samo-gitbo-v1-perobj,adult#003,3,20,Random forest,0.696969696969697
+samo-gitbo-v1-perobj,adult#003,3,20,GP classifier,0.2525252525252525
+samo-gitbo-v1-perobj,adult#003,3,40,,
+samo-gitbo-v1-perobj,adult#003,3,60,,
+samo-gitbo-v1-perobj,adult#003,3,80,,
+samo-gitbo-v1-perobj,adult#003,3,100,,
+samo-gitbo-v1-perobj,adult#003,4,20,Logistic regression,0.8888888888888888
+samo-gitbo-v1-perobj,adult#003,4,20,kNN (k=15),0.303030303030303
+samo-gitbo-v1-perobj,adult#003,4,20,Random forest,0.8434343434343434
+samo-gitbo-v1-perobj,adult#003,4,20,GP classifier,1.0
+samo-gitbo-v1-perobj,adult#003,4,40,,
+samo-gitbo-v1-perobj,adult#003,4,60,,
+samo-gitbo-v1-perobj,adult#003,4,80,,
+samo-gitbo-v1-perobj,adult#003,4,100,,
+samo-gitbo-v1-perobj-s1,adult#001,0,20,Logistic regression,0.6588541666666666
+samo-gitbo-v1-perobj-s1,adult#001,0,20,kNN (k=15),0.7317708333333333
+samo-gitbo-v1-perobj-s1,adult#001,0,20,Random forest,0.8697916666666666
+samo-gitbo-v1-perobj-s1,adult#001,0,20,GP classifier,0.6354166666666666
+samo-gitbo-v1-perobj-s1,adult#001,0,40,Logistic regression,0.5
+samo-gitbo-v1-perobj-s1,adult#001,0,40,kNN (k=15),0.31410256410256415
+samo-gitbo-v1-perobj-s1,adult#001,0,40,Random forest,0.6602564102564102
+samo-gitbo-v1-perobj-s1,adult#001,0,40,GP classifier,0.9615384615384616
+samo-gitbo-v1-perobj-s1,adult#001,0,60,Logistic regression,0.7068965517241379
+samo-gitbo-v1-perobj-s1,adult#001,0,60,kNN (k=15),0.6551724137931034
+samo-gitbo-v1-perobj-s1,adult#001,0,60,Random forest,0.956896551724138
+samo-gitbo-v1-perobj-s1,adult#001,0,60,GP classifier,0.9568965517241379
+samo-gitbo-v1-perobj-s1,adult#001,0,80,Logistic regression,0.3076923076923077
+samo-gitbo-v1-perobj-s1,adult#001,0,80,kNN (k=15),0.3846153846153846
+samo-gitbo-v1-perobj-s1,adult#001,0,80,Random forest,0.9743589743589745
+samo-gitbo-v1-perobj-s1,adult#001,0,80,GP classifier,0.9743589743589743
+samo-gitbo-v1-perobj-s1,adult#001,0,100,Logistic regression,0.368421052631579
+samo-gitbo-v1-perobj-s1,adult#001,0,100,kNN (k=15),0.4473684210526316
+samo-gitbo-v1-perobj-s1,adult#001,0,100,Random forest,0.9473684210526315
+samo-gitbo-v1-perobj-s1,adult#001,0,100,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#001,1,20,Logistic regression,0.8021052631578947
+samo-gitbo-v1-perobj-s1,adult#001,1,20,kNN (k=15),0.64
+samo-gitbo-v1-perobj-s1,adult#001,1,20,Random forest,0.8610526315789474
+samo-gitbo-v1-perobj-s1,adult#001,1,20,GP classifier,0.7789473684210526
+samo-gitbo-v1-perobj-s1,adult#001,1,40,Logistic regression,0.606060606060606
+samo-gitbo-v1-perobj-s1,adult#001,1,40,kNN (k=15),0.7965367965367965
+samo-gitbo-v1-perobj-s1,adult#001,1,40,Random forest,0.9805194805194805
+samo-gitbo-v1-perobj-s1,adult#001,1,40,GP classifier,0.7012987012987013
+samo-gitbo-v1-perobj-s1,adult#001,1,60,Logistic regression,0.9310344827586207
+samo-gitbo-v1-perobj-s1,adult#001,1,60,kNN (k=15),0.5
+samo-gitbo-v1-perobj-s1,adult#001,1,60,Random forest,0.9741379310344828
+samo-gitbo-v1-perobj-s1,adult#001,1,60,GP classifier,0.8879310344827587
+samo-gitbo-v1-perobj-s1,adult#001,1,80,Logistic regression,0.9210526315789473
+samo-gitbo-v1-perobj-s1,adult#001,1,80,kNN (k=15),0.5
+samo-gitbo-v1-perobj-s1,adult#001,1,80,Random forest,0.9605263157894738
+samo-gitbo-v1-perobj-s1,adult#001,1,80,GP classifier,0.8552631578947368
+samo-gitbo-v1-perobj-s1,adult#001,1,100,,
+samo-gitbo-v1-perobj-s1,adult#001,2,20,Logistic regression,0.3611111111111111
+samo-gitbo-v1-perobj-s1,adult#001,2,20,kNN (k=15),0.5133333333333333
+samo-gitbo-v1-perobj-s1,adult#001,2,20,Random forest,0.5616666666666668
+samo-gitbo-v1-perobj-s1,adult#001,2,20,GP classifier,0.37444444444444447
+samo-gitbo-v1-perobj-s1,adult#001,2,40,Logistic regression,0.36533333333333334
+samo-gitbo-v1-perobj-s1,adult#001,2,40,kNN (k=15),0.4986666666666667
+samo-gitbo-v1-perobj-s1,adult#001,2,40,Random forest,0.4626666666666667
+samo-gitbo-v1-perobj-s1,adult#001,2,40,GP classifier,0.6373333333333333
+samo-gitbo-v1-perobj-s1,adult#001,2,60,Logistic regression,0.43103448275862066
+samo-gitbo-v1-perobj-s1,adult#001,2,60,kNN (k=15),0.7413793103448276
+samo-gitbo-v1-perobj-s1,adult#001,2,60,Random forest,0.6982758620689655
+samo-gitbo-v1-perobj-s1,adult#001,2,60,GP classifier,0.5258620689655172
+samo-gitbo-v1-perobj-s1,adult#001,2,80,Logistic regression,0.3076923076923077
+samo-gitbo-v1-perobj-s1,adult#001,2,80,kNN (k=15),0.8205128205128205
+samo-gitbo-v1-perobj-s1,adult#001,2,80,Random forest,0.41025641025641024
+samo-gitbo-v1-perobj-s1,adult#001,2,80,GP classifier,0.6923076923076923
+samo-gitbo-v1-perobj-s1,adult#001,2,100,,
+samo-gitbo-v1-perobj-s1,adult#001,3,20,Logistic regression,0.725177304964539
+samo-gitbo-v1-perobj-s1,adult#001,3,20,kNN (k=15),0.7127659574468086
+samo-gitbo-v1-perobj-s1,adult#001,3,20,Random forest,0.8289007092198581
+samo-gitbo-v1-perobj-s1,adult#001,3,20,GP classifier,0.8723404255319149
+samo-gitbo-v1-perobj-s1,adult#001,3,40,Logistic regression,0.5497835497835497
+samo-gitbo-v1-perobj-s1,adult#001,3,40,kNN (k=15),0.4329004329004329
+samo-gitbo-v1-perobj-s1,adult#001,3,40,Random forest,0.7099567099567099
+samo-gitbo-v1-perobj-s1,adult#001,3,40,GP classifier,0.9913419913419913
+samo-gitbo-v1-perobj-s1,adult#001,3,60,Logistic regression,0.3103448275862069
+samo-gitbo-v1-perobj-s1,adult#001,3,60,kNN (k=15),0.2586206896551724
+samo-gitbo-v1-perobj-s1,adult#001,3,60,Random forest,0.9568965517241379
+samo-gitbo-v1-perobj-s1,adult#001,3,60,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#001,3,80,Logistic regression,0.05128205128205132
+samo-gitbo-v1-perobj-s1,adult#001,3,80,kNN (k=15),0.41025641025641024
+samo-gitbo-v1-perobj-s1,adult#001,3,80,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#001,3,80,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#001,3,100,Logistic regression,0.368421052631579
+samo-gitbo-v1-perobj-s1,adult#001,3,100,kNN (k=15),0.5
+samo-gitbo-v1-perobj-s1,adult#001,3,100,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#001,3,100,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#001,4,20,Logistic regression,0.8177083333333333
+samo-gitbo-v1-perobj-s1,adult#001,4,20,kNN (k=15),0.953125
+samo-gitbo-v1-perobj-s1,adult#001,4,20,Random forest,0.8307291666666666
+samo-gitbo-v1-perobj-s1,adult#001,4,20,GP classifier,0.6744791666666667
+samo-gitbo-v1-perobj-s1,adult#001,4,40,Logistic regression,0.8658008658008658
+samo-gitbo-v1-perobj-s1,adult#001,4,40,kNN (k=15),0.7012987012987012
+samo-gitbo-v1-perobj-s1,adult#001,4,40,Random forest,0.948051948051948
+samo-gitbo-v1-perobj-s1,adult#001,4,40,GP classifier,0.4372294372294372
+samo-gitbo-v1-perobj-s1,adult#001,4,60,Logistic regression,0.9655172413793103
+samo-gitbo-v1-perobj-s1,adult#001,4,60,kNN (k=15),0.8362068965517242
+samo-gitbo-v1-perobj-s1,adult#001,4,60,Random forest,0.9741379310344828
+samo-gitbo-v1-perobj-s1,adult#001,4,60,GP classifier,0.6551724137931034
+samo-gitbo-v1-perobj-s1,adult#001,4,80,Logistic regression,0.9736842105263158
+samo-gitbo-v1-perobj-s1,adult#001,4,80,kNN (k=15),0.7171052631578948
+samo-gitbo-v1-perobj-s1,adult#001,4,80,Random forest,0.9473684210526315
+samo-gitbo-v1-perobj-s1,adult#001,4,80,GP classifier,0.631578947368421
+samo-gitbo-v1-perobj-s1,adult#001,4,100,Logistic regression,1.0
+samo-gitbo-v1-perobj-s1,adult#001,4,100,kNN (k=15),0.4736842105263158
+samo-gitbo-v1-perobj-s1,adult#001,4,100,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#001,4,100,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#002,0,20,Logistic regression,0.6979166666666667
+samo-gitbo-v1-perobj-s1,adult#002,0,20,kNN (k=15),0.6380208333333333
+samo-gitbo-v1-perobj-s1,adult#002,0,20,Random forest,0.7213541666666666
+samo-gitbo-v1-perobj-s1,adult#002,0,20,GP classifier,0.5442708333333334
+samo-gitbo-v1-perobj-s1,adult#002,0,40,Logistic regression,0.9423076923076923
+samo-gitbo-v1-perobj-s1,adult#002,0,40,kNN (k=15),0.8076923076923076
+samo-gitbo-v1-perobj-s1,adult#002,0,40,Random forest,0.6955128205128205
+samo-gitbo-v1-perobj-s1,adult#002,0,40,GP classifier,0.21794871794871795
+samo-gitbo-v1-perobj-s1,adult#002,0,60,Logistic regression,0.8983050847457628
+samo-gitbo-v1-perobj-s1,adult#002,0,60,kNN (k=15),0.423728813559322
+samo-gitbo-v1-perobj-s1,adult#002,0,60,Random forest,0.4067796610169492
+samo-gitbo-v1-perobj-s1,adult#002,0,60,GP classifier,0.288135593220339
+samo-gitbo-v1-perobj-s1,adult#002,0,80,Logistic regression,0.8717948717948718
+samo-gitbo-v1-perobj-s1,adult#002,0,80,kNN (k=15),0.44871794871794873
+samo-gitbo-v1-perobj-s1,adult#002,0,80,Random forest,0.8974358974358975
+samo-gitbo-v1-perobj-s1,adult#002,0,80,GP classifier,0.3076923076923077
+samo-gitbo-v1-perobj-s1,adult#002,0,100,Logistic regression,0.9473684210526316
+samo-gitbo-v1-perobj-s1,adult#002,0,100,kNN (k=15),0.5
+samo-gitbo-v1-perobj-s1,adult#002,0,100,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#002,0,100,GP classifier,0.631578947368421
+samo-gitbo-v1-perobj-s1,adult#002,1,20,Logistic regression,0.5841924398625429
+samo-gitbo-v1-perobj-s1,adult#002,1,20,kNN (k=15),0.7938144329896907
+samo-gitbo-v1-perobj-s1,adult#002,1,20,Random forest,0.865979381443299
+samo-gitbo-v1-perobj-s1,adult#002,1,20,GP classifier,0.8762886597938143
+samo-gitbo-v1-perobj-s1,adult#002,1,40,Logistic regression,0.9873417721518988
+samo-gitbo-v1-perobj-s1,adult#002,1,40,kNN (k=15),0.9493670886075949
+samo-gitbo-v1-perobj-s1,adult#002,1,40,Random forest,0.9873417721518988
+samo-gitbo-v1-perobj-s1,adult#002,1,40,GP classifier,0.3291139240506329
+samo-gitbo-v1-perobj-s1,adult#002,1,60,Logistic regression,0.9491525423728814
+samo-gitbo-v1-perobj-s1,adult#002,1,60,kNN (k=15),0.4830508474576271
+samo-gitbo-v1-perobj-s1,adult#002,1,60,Random forest,0.9491525423728814
+samo-gitbo-v1-perobj-s1,adult#002,1,60,GP classifier,0.35593220338983056
+samo-gitbo-v1-perobj-s1,adult#002,1,80,Logistic regression,0.9743589743589743
+samo-gitbo-v1-perobj-s1,adult#002,1,80,kNN (k=15),0.5
+samo-gitbo-v1-perobj-s1,adult#002,1,80,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#002,1,80,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#002,1,100,,
+samo-gitbo-v1-perobj-s1,adult#002,2,20,Logistic regression,0.7996453900709221
+samo-gitbo-v1-perobj-s1,adult#002,2,20,kNN (k=15),0.6719858156028369
+samo-gitbo-v1-perobj-s1,adult#002,2,20,Random forest,0.8102836879432624
+samo-gitbo-v1-perobj-s1,adult#002,2,20,GP classifier,0.9698581560283688
+samo-gitbo-v1-perobj-s1,adult#002,2,40,Logistic regression,0.8153153153153153
+samo-gitbo-v1-perobj-s1,adult#002,2,40,kNN (k=15),0.5923423423423423
+samo-gitbo-v1-perobj-s1,adult#002,2,40,Random forest,0.7533783783783784
+samo-gitbo-v1-perobj-s1,adult#002,2,40,GP classifier,0.8986486486486487
+samo-gitbo-v1-perobj-s1,adult#002,2,60,Logistic regression,0.6783625730994152
+samo-gitbo-v1-perobj-s1,adult#002,2,60,kNN (k=15),0.7543859649122806
+samo-gitbo-v1-perobj-s1,adult#002,2,60,Random forest,0.8625730994152047
+samo-gitbo-v1-perobj-s1,adult#002,2,60,GP classifier,0.9766081871345029
+samo-gitbo-v1-perobj-s1,adult#002,2,80,Logistic regression,0.4868421052631579
+samo-gitbo-v1-perobj-s1,adult#002,2,80,kNN (k=15),0.7105263157894737
+samo-gitbo-v1-perobj-s1,adult#002,2,80,Random forest,0.9605263157894737
+samo-gitbo-v1-perobj-s1,adult#002,2,80,GP classifier,0.986842105263158
+samo-gitbo-v1-perobj-s1,adult#002,2,100,Logistic regression,0.26315789473684215
+samo-gitbo-v1-perobj-s1,adult#002,2,100,kNN (k=15),0.4473684210526316
+samo-gitbo-v1-perobj-s1,adult#002,2,100,Random forest,0.7894736842105263
+samo-gitbo-v1-perobj-s1,adult#002,2,100,GP classifier,0.9473684210526316
+samo-gitbo-v1-perobj-s1,adult#002,3,20,Logistic regression,0.5665760869565218
+samo-gitbo-v1-perobj-s1,adult#002,3,20,kNN (k=15),0.53125
+samo-gitbo-v1-perobj-s1,adult#002,3,20,Random forest,0.7656249999999999
+samo-gitbo-v1-perobj-s1,adult#002,3,20,GP classifier,0.75
+samo-gitbo-v1-perobj-s1,adult#002,3,40,Logistic regression,0.6450216450216449
+samo-gitbo-v1-perobj-s1,adult#002,3,40,kNN (k=15),0.7316017316017316
+samo-gitbo-v1-perobj-s1,adult#002,3,40,Random forest,0.8852813852813852
+samo-gitbo-v1-perobj-s1,adult#002,3,40,GP classifier,0.9047619047619048
+samo-gitbo-v1-perobj-s1,adult#002,3,60,Logistic regression,0.7719298245614036
+samo-gitbo-v1-perobj-s1,adult#002,3,60,kNN (k=15),0.6842105263157895
+samo-gitbo-v1-perobj-s1,adult#002,3,60,Random forest,0.9210526315789473
+samo-gitbo-v1-perobj-s1,adult#002,3,60,GP classifier,0.9415204678362573
+samo-gitbo-v1-perobj-s1,adult#002,3,80,Logistic regression,0.9078947368421053
+samo-gitbo-v1-perobj-s1,adult#002,3,80,kNN (k=15),0.8421052631578948
+samo-gitbo-v1-perobj-s1,adult#002,3,80,Random forest,0.9671052631578948
+samo-gitbo-v1-perobj-s1,adult#002,3,80,GP classifier,0.5394736842105263
+samo-gitbo-v1-perobj-s1,adult#002,3,100,,
+samo-gitbo-v1-perobj-s1,adult#002,4,20,Logistic regression,0.9037800687285225
+samo-gitbo-v1-perobj-s1,adult#002,4,20,kNN (k=15),0.8075601374570447
+samo-gitbo-v1-perobj-s1,adult#002,4,20,Random forest,0.9175257731958764
+samo-gitbo-v1-perobj-s1,adult#002,4,20,GP classifier,0.7457044673539519
+samo-gitbo-v1-perobj-s1,adult#002,4,40,Logistic regression,0.896103896103896
+samo-gitbo-v1-perobj-s1,adult#002,4,40,kNN (k=15),0.6233766233766234
+samo-gitbo-v1-perobj-s1,adult#002,4,40,Random forest,0.9199134199134199
+samo-gitbo-v1-perobj-s1,adult#002,4,40,GP classifier,0.7878787878787878
+samo-gitbo-v1-perobj-s1,adult#002,4,60,Logistic regression,0.9005847953216375
+samo-gitbo-v1-perobj-s1,adult#002,4,60,kNN (k=15),0.49122807017543857
+samo-gitbo-v1-perobj-s1,adult#002,4,60,Random forest,0.9473684210526315
+samo-gitbo-v1-perobj-s1,adult#002,4,60,GP classifier,0.9590643274853802
+samo-gitbo-v1-perobj-s1,adult#002,4,80,Logistic regression,0.986842105263158
+samo-gitbo-v1-perobj-s1,adult#002,4,80,kNN (k=15),0.881578947368421
+samo-gitbo-v1-perobj-s1,adult#002,4,80,Random forest,0.9605263157894737
+samo-gitbo-v1-perobj-s1,adult#002,4,80,GP classifier,0.75
+samo-gitbo-v1-perobj-s1,adult#002,4,100,Logistic regression,0.9444444444444444
+samo-gitbo-v1-perobj-s1,adult#002,4,100,kNN (k=15),0.8888888888888888
+samo-gitbo-v1-perobj-s1,adult#002,4,100,Random forest,0.9305555555555556
+samo-gitbo-v1-perobj-s1,adult#002,4,100,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#003,0,20,Logistic regression,0.7474747474747474
+samo-gitbo-v1-perobj-s1,adult#003,0,20,kNN (k=15),0.8585858585858586
+samo-gitbo-v1-perobj-s1,adult#003,0,20,Random forest,0.8686868686868687
+samo-gitbo-v1-perobj-s1,adult#003,0,20,GP classifier,0.7373737373737373
+samo-gitbo-v1-perobj-s1,adult#003,0,40,Logistic regression,0.7974683544303798
+samo-gitbo-v1-perobj-s1,adult#003,0,40,kNN (k=15),0.5
+samo-gitbo-v1-perobj-s1,adult#003,0,40,Random forest,0.9873417721518988
+samo-gitbo-v1-perobj-s1,adult#003,0,40,GP classifier,0.9873417721518988
+samo-gitbo-v1-perobj-s1,adult#003,0,60,,
+samo-gitbo-v1-perobj-s1,adult#003,0,80,,
+samo-gitbo-v1-perobj-s1,adult#003,0,100,,
+samo-gitbo-v1-perobj-s1,adult#003,1,20,Logistic regression,0.5918367346938775
+samo-gitbo-v1-perobj-s1,adult#003,1,20,kNN (k=15),0.8469387755102041
+samo-gitbo-v1-perobj-s1,adult#003,1,20,Random forest,0.9693877551020408
+samo-gitbo-v1-perobj-s1,adult#003,1,20,GP classifier,0.6887755102040816
+samo-gitbo-v1-perobj-s1,adult#003,1,40,Logistic regression,0.9873417721518988
+samo-gitbo-v1-perobj-s1,adult#003,1,40,kNN (k=15),0.759493670886076
+samo-gitbo-v1-perobj-s1,adult#003,1,40,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#003,1,40,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#003,1,60,Logistic regression,0.9661016949152542
+samo-gitbo-v1-perobj-s1,adult#003,1,60,kNN (k=15),0.4661016949152542
+samo-gitbo-v1-perobj-s1,adult#003,1,60,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#003,1,60,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#003,1,80,,
+samo-gitbo-v1-perobj-s1,adult#003,1,100,,
+samo-gitbo-v1-perobj-s1,adult#003,2,20,Logistic regression,0.5189003436426117
+samo-gitbo-v1-perobj-s1,adult#003,2,20,kNN (k=15),0.6288659793814433
+samo-gitbo-v1-perobj-s1,adult#003,2,20,Random forest,0.8178694158075601
+samo-gitbo-v1-perobj-s1,adult#003,2,20,GP classifier,0.8041237113402062
+samo-gitbo-v1-perobj-s1,adult#003,2,40,,
+samo-gitbo-v1-perobj-s1,adult#003,2,60,,
+samo-gitbo-v1-perobj-s1,adult#003,2,80,,
+samo-gitbo-v1-perobj-s1,adult#003,2,100,,
+samo-gitbo-v1-perobj-s1,adult#003,3,20,Logistic regression,0.5807291666666666
+samo-gitbo-v1-perobj-s1,adult#003,3,20,kNN (k=15),0.59375
+samo-gitbo-v1-perobj-s1,adult#003,3,20,Random forest,0.703125
+samo-gitbo-v1-perobj-s1,adult#003,3,20,GP classifier,0.359375
+samo-gitbo-v1-perobj-s1,adult#003,3,40,Logistic regression,0.8397435897435899
+samo-gitbo-v1-perobj-s1,adult#003,3,40,kNN (k=15),0.7243589743589743
+samo-gitbo-v1-perobj-s1,adult#003,3,40,Random forest,0.9102564102564102
+samo-gitbo-v1-perobj-s1,adult#003,3,40,GP classifier,0.9743589743589743
+samo-gitbo-v1-perobj-s1,adult#003,3,60,Logistic regression,0.8362068965517242
+samo-gitbo-v1-perobj-s1,adult#003,3,60,kNN (k=15),0.6896551724137931
+samo-gitbo-v1-perobj-s1,adult#003,3,60,Random forest,0.9655172413793104
+samo-gitbo-v1-perobj-s1,adult#003,3,60,GP classifier,0.9655172413793104
+samo-gitbo-v1-perobj-s1,adult#003,3,80,Logistic regression,0.8974358974358975
+samo-gitbo-v1-perobj-s1,adult#003,3,80,kNN (k=15),0.4871794871794872
+samo-gitbo-v1-perobj-s1,adult#003,3,80,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#003,3,80,GP classifier,0.9230769230769231
+samo-gitbo-v1-perobj-s1,adult#003,3,100,,
+samo-gitbo-v1-perobj-s1,adult#003,4,20,Logistic regression,0.7772657450076804
+samo-gitbo-v1-perobj-s1,adult#003,4,20,kNN (k=15),0.8125960061443933
+samo-gitbo-v1-perobj-s1,adult#003,4,20,Random forest,0.782642089093702
+samo-gitbo-v1-perobj-s1,adult#003,4,20,GP classifier,0.6574500768049155
+samo-gitbo-v1-perobj-s1,adult#003,4,40,Logistic regression,0.6693333333333333
+samo-gitbo-v1-perobj-s1,adult#003,4,40,kNN (k=15),0.4933333333333334
+samo-gitbo-v1-perobj-s1,adult#003,4,40,Random forest,0.66
+samo-gitbo-v1-perobj-s1,adult#003,4,40,GP classifier,0.7866666666666666
+samo-gitbo-v1-perobj-s1,adult#003,4,60,Logistic regression,0.8135593220338984
+samo-gitbo-v1-perobj-s1,adult#003,4,60,kNN (k=15),0.6440677966101696
+samo-gitbo-v1-perobj-s1,adult#003,4,60,Random forest,0.8728813559322034
+samo-gitbo-v1-perobj-s1,adult#003,4,60,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#003,4,80,Logistic regression,0.6923076923076923
+samo-gitbo-v1-perobj-s1,adult#003,4,80,kNN (k=15),0.34615384615384615
+samo-gitbo-v1-perobj-s1,adult#003,4,80,Random forest,0.8974358974358975
+samo-gitbo-v1-perobj-s1,adult#003,4,80,GP classifier,1.0
+samo-gitbo-v1-perobj-s1,adult#003,4,100,Logistic regression,0.8421052631578947
+samo-gitbo-v1-perobj-s1,adult#003,4,100,kNN (k=15),0.368421052631579
+samo-gitbo-v1-perobj-s1,adult#003,4,100,Random forest,1.0
+samo-gitbo-v1-perobj-s1,adult#003,4,100,GP classifier,1.0
+sobol,adult#001,0,20,Logistic regression,0.738095238095238
+sobol,adult#001,0,20,kNN (k=15),0.6120689655172413
+sobol,adult#001,0,20,Random forest,0.7996715927750411
+sobol,adult#001,0,20,GP classifier,0.8156814449917897
+sobol,adult#001,0,40,Logistic regression,0.8196825396825397
+sobol,adult#001,0,40,kNN (k=15),0.7168253968253968
+sobol,adult#001,0,40,Random forest,0.8269841269841269
+sobol,adult#001,0,40,GP classifier,0.819047619047619
+sobol,adult#001,0,60,Logistic regression,0.7946127946127947
+sobol,adult#001,0,60,kNN (k=15),0.654320987654321
+sobol,adult#001,0,60,Random forest,0.8299663299663299
+sobol,adult#001,0,60,GP classifier,0.8383838383838383
+sobol,adult#001,0,80,Logistic regression,0.8070175438596492
+sobol,adult#001,0,80,kNN (k=15),0.6917293233082706
+sobol,adult#001,0,80,Random forest,0.8771929824561403
+sobol,adult#001,0,80,GP classifier,0.7719298245614035
+sobol,adult#001,0,100,Logistic regression,0.7474747474747474
+sobol,adult#001,0,100,kNN (k=15),0.6363636363636364
+sobol,adult#001,0,100,Random forest,0.7878787878787878
+sobol,adult#001,0,100,GP classifier,0.7676767676767677
+sobol,adult#001,1,20,Logistic regression,0.75
+sobol,adult#001,1,20,kNN (k=15),0.7549603174603174
+sobol,adult#001,1,20,Random forest,0.8390376984126984
+sobol,adult#001,1,20,GP classifier,0.8625992063492064
+sobol,adult#001,1,40,Logistic regression,0.8573667711598747
+sobol,adult#001,1,40,kNN (k=15),0.8244514106583072
+sobol,adult#001,1,40,Random forest,0.887539184952978
+sobol,adult#001,1,40,GP classifier,0.9036050156739812
+sobol,adult#001,1,60,Logistic regression,0.8084815321477429
+sobol,adult#001,1,60,kNN (k=15),0.7633378932968536
+sobol,adult#001,1,60,Random forest,0.8488372093023255
+sobol,adult#001,1,60,GP classifier,0.9069767441860465
+sobol,adult#001,1,80,Logistic regression,0.8181818181818181
+sobol,adult#001,1,80,kNN (k=15),0.7210031347962382
+sobol,adult#001,1,80,Random forest,0.9592476489028213
+sobol,adult#001,1,80,GP classifier,0.9090909090909091
+sobol,adult#001,1,100,Logistic regression,0.9066666666666667
+sobol,adult#001,1,100,kNN (k=15),0.8933333333333334
+sobol,adult#001,1,100,Random forest,0.9733333333333334
+sobol,adult#001,1,100,GP classifier,0.8133333333333334
+sobol,adult#001,2,20,Logistic regression,0.7129987129987131
+sobol,adult#001,2,20,kNN (k=15),0.706992706992707
+sobol,adult#001,2,20,Random forest,0.6304161304161304
+sobol,adult#001,2,20,GP classifier,0.7391677391677391
+sobol,adult#001,2,40,Logistic regression,0.7873333333333333
+sobol,adult#001,2,40,kNN (k=15),0.7366666666666667
+sobol,adult#001,2,40,Random forest,0.6813333333333333
+sobol,adult#001,2,40,GP classifier,0.7986666666666666
+sobol,adult#001,2,60,Logistic regression,0.7488425925925926
+sobol,adult#001,2,60,kNN (k=15),0.7442129629629629
+sobol,adult#001,2,60,Random forest,0.8559027777777777
+sobol,adult#001,2,60,GP classifier,0.8356481481481481
+sobol,adult#001,2,80,Logistic regression,0.8293333333333335
+sobol,adult#001,2,80,kNN (k=15),0.856
+sobol,adult#001,2,80,Random forest,0.9346666666666666
+sobol,adult#001,2,80,GP classifier,0.9146666666666666
+sobol,adult#001,2,100,Logistic regression,0.880952380952381
+sobol,adult#001,2,100,kNN (k=15),0.8571428571428572
+sobol,adult#001,2,100,Random forest,0.9285714285714286
+sobol,adult#001,2,100,GP classifier,0.9285714285714286
+sobol,adult#001,3,20,Logistic regression,0.6858333333333333
+sobol,adult#001,3,20,kNN (k=15),0.6270833333333333
+sobol,adult#001,3,20,Random forest,0.7677083333333333
+sobol,adult#001,3,20,GP classifier,0.7241666666666666
+sobol,adult#001,3,40,Logistic regression,0.8101023017902812
+sobol,adult#001,3,40,kNN (k=15),0.7794117647058824
+sobol,adult#001,3,40,Random forest,0.8676470588235293
+sobol,adult#001,3,40,GP classifier,0.8714833759590792
+sobol,adult#001,3,60,Logistic regression,0.8493303571428572
+sobol,adult#001,3,60,kNN (k=15),0.8024553571428571
+sobol,adult#001,3,60,Random forest,0.9313616071428571
+sobol,adult#001,3,60,GP classifier,0.7935267857142857
+sobol,adult#001,3,80,Logistic regression,0.93
+sobol,adult#001,3,80,kNN (k=15),0.8325
+sobol,adult#001,3,80,Random forest,0.95875
+sobol,adult#001,3,80,GP classifier,0.9175
+sobol,adult#001,3,100,Logistic regression,0.888888888888889
+sobol,adult#001,3,100,kNN (k=15),0.7676767676767677
+sobol,adult#001,3,100,Random forest,0.9595959595959596
+sobol,adult#001,3,100,GP classifier,0.9292929292929293
+sobol,adult#001,4,20,Logistic regression,0.6777504105090312
+sobol,adult#001,4,20,kNN (k=15),0.6617405582922825
+sobol,adult#001,4,20,Random forest,0.6861658456486043
+sobol,adult#001,4,20,GP classifier,0.8357963875205253
+sobol,adult#001,4,40,Logistic regression,0.8094629156010229
+sobol,adult#001,4,40,kNN (k=15),0.7666240409207162
+sobol,adult#001,4,40,Random forest,0.7567135549872124
+sobol,adult#001,4,40,GP classifier,0.8343989769820972
+sobol,adult#001,4,60,Logistic regression,0.8229665071770336
+sobol,adult#001,4,60,kNN (k=15),0.7942583732057417
+sobol,adult#001,4,60,Random forest,0.8462918660287081
+sobol,adult#001,4,60,GP classifier,0.7440191387559809
+sobol,adult#001,4,80,Logistic regression,0.8653846153846154
+sobol,adult#001,4,80,kNN (k=15),0.8104395604395604
+sobol,adult#001,4,80,Random forest,0.7774725274725275
+sobol,adult#001,4,80,GP classifier,0.7280219780219781
+sobol,adult#001,4,100,Logistic regression,0.8571428571428572
+sobol,adult#001,4,100,kNN (k=15),0.5714285714285714
+sobol,adult#001,4,100,Random forest,0.6726190476190476
+sobol,adult#001,4,100,GP classifier,0.7261904761904762
+sobol,adult#002,0,20,Logistic regression,0.5852923447860157
+sobol,adult#002,0,20,kNN (k=15),0.46413502109704635
+sobol,adult#002,0,20,Random forest,0.6072935503315251
+sobol,adult#002,0,20,GP classifier,0.860759493670886
+sobol,adult#002,0,40,Logistic regression,0.849609375
+sobol,adult#002,0,40,kNN (k=15),0.775390625
+sobol,adult#002,0,40,Random forest,0.79833984375
+sobol,adult#002,0,40,GP classifier,0.958984375
+sobol,adult#002,0,60,Logistic regression,0.861111111111111
+sobol,adult#002,0,60,kNN (k=15),0.7413194444444444
+sobol,adult#002,0,60,Random forest,0.9157986111111112
+sobol,adult#002,0,60,GP classifier,0.953125
+sobol,adult#002,0,80,Logistic regression,0.9068627450980393
+sobol,adult#002,0,80,kNN (k=15),0.8137254901960784
+sobol,adult#002,0,80,Random forest,0.9436274509803921
+sobol,adult#002,0,80,GP classifier,0.7892156862745098
+sobol,adult#002,0,100,Logistic regression,0.921875
+sobol,adult#002,0,100,kNN (k=15),0.875
+sobol,adult#002,0,100,Random forest,1.0
+sobol,adult#002,0,100,GP classifier,0.984375
+sobol,adult#002,1,20,Logistic regression,0.7323688969258589
+sobol,adult#002,1,20,kNN (k=15),0.7010247136829415
+sobol,adult#002,1,20,Random forest,0.6735985533453888
+sobol,adult#002,1,20,GP classifier,0.585895117540687
+sobol,adult#002,1,40,Logistic regression,0.8174358974358974
+sobol,adult#002,1,40,kNN (k=15),0.7907692307692308
+sobol,adult#002,1,40,Random forest,0.8107692307692307
+sobol,adult#002,1,40,GP classifier,0.9323076923076923
+sobol,adult#002,1,60,Logistic regression,0.7031539888682746
+sobol,adult#002,1,60,kNN (k=15),0.6567717996289425
+sobol,adult#002,1,60,Random forest,0.8376623376623377
+sobol,adult#002,1,60,GP classifier,0.9294990723562151
+sobol,adult#002,1,80,Logistic regression,0.7662337662337662
+sobol,adult#002,1,80,kNN (k=15),0.7748917748917749
+sobol,adult#002,1,80,Random forest,0.9047619047619048
+sobol,adult#002,1,80,GP classifier,0.9480519480519481
+sobol,adult#002,1,100,Logistic regression,1.0
+sobol,adult#002,1,100,kNN (k=15),1.0
+sobol,adult#002,1,100,Random forest,0.9999999999999999
+sobol,adult#002,1,100,GP classifier,1.0
+sobol,adult#002,2,20,Logistic regression,0.764934434191355
+sobol,adult#002,2,20,kNN (k=15),0.7557066537153958
+sobol,adult#002,2,20,Random forest,0.8644973288003885
+sobol,adult#002,2,20,GP classifier,0.8450704225352113
+sobol,adult#002,2,40,Logistic regression,0.8421818181818181
+sobol,adult#002,2,40,kNN (k=15),0.784
+sobol,adult#002,2,40,Random forest,0.9014545454545455
+sobol,adult#002,2,40,GP classifier,0.9541818181818182
+sobol,adult#002,2,60,Logistic regression,0.7632275132275131
+sobol,adult#002,2,60,kNN (k=15),0.791005291005291
+sobol,adult#002,2,60,Random forest,0.8148148148148149
+sobol,adult#002,2,60,GP classifier,0.9153439153439153
+sobol,adult#002,2,80,Logistic regression,0.8490028490028491
+sobol,adult#002,2,80,kNN (k=15),0.7435897435897436
+sobol,adult#002,2,80,Random forest,0.7535612535612536
+sobol,adult#002,2,80,GP classifier,0.9116809116809117
+sobol,adult#002,2,100,Logistic regression,0.9166666666666667
+sobol,adult#002,2,100,kNN (k=15),0.8452380952380952
+sobol,adult#002,2,100,Random forest,0.8571428571428571
+sobol,adult#002,2,100,GP classifier,0.8690476190476191
+sobol,adult#002,3,20,Logistic regression,0.7499999999999999
+sobol,adult#002,3,20,kNN (k=15),0.7166666666666667
+sobol,adult#002,3,20,Random forest,0.850952380952381
+sobol,adult#002,3,20,GP classifier,0.87
+sobol,adult#002,3,40,Logistic regression,0.7292143401983219
+sobol,adult#002,3,40,kNN (k=15),0.6971777269260107
+sobol,adult#002,3,40,Random forest,0.889397406559878
+sobol,adult#002,3,40,GP classifier,0.8977879481311976
+sobol,adult#002,3,60,Logistic regression,0.7911931818181819
+sobol,adult#002,3,60,kNN (k=15),0.7173295454545454
+sobol,adult#002,3,60,Random forest,0.9389204545454546
+sobol,adult#002,3,60,GP classifier,0.8650568181818182
+sobol,adult#002,3,80,Logistic regression,0.7619047619047619
+sobol,adult#002,3,80,kNN (k=15),0.625
+sobol,adult#002,3,80,Random forest,0.9672619047619048
+sobol,adult#002,3,80,GP classifier,0.9404761904761905
+sobol,adult#002,3,100,Logistic regression,0.7857142857142857
+sobol,adult#002,3,100,kNN (k=15),0.8095238095238095
+sobol,adult#002,3,100,Random forest,1.0
+sobol,adult#002,3,100,GP classifier,1.0
+sobol,adult#002,4,20,Logistic regression,0.7940131912734653
+sobol,adult#002,4,20,kNN (k=15),0.776255707762557
+sobol,adult#002,4,20,Random forest,0.7425164890918315
+sobol,adult#002,4,20,GP classifier,0.8985286656519533
+sobol,adult#002,4,40,Logistic regression,0.8981191222570533
+sobol,adult#002,4,40,kNN (k=15),0.7852664576802508
+sobol,adult#002,4,40,Random forest,0.8475705329153604
+sobol,adult#002,4,40,GP classifier,0.8910658307210031
+sobol,adult#002,4,60,Logistic regression,0.8002645502645502
+sobol,adult#002,4,60,kNN (k=15),0.712962962962963
+sobol,adult#002,4,60,Random forest,0.796957671957672
+sobol,adult#002,4,60,GP classifier,0.9007936507936508
+sobol,adult#002,4,80,Logistic regression,0.8683385579937304
+sobol,adult#002,4,80,kNN (k=15),0.8181818181818181
+sobol,adult#002,4,80,Random forest,0.9294670846394985
+sobol,adult#002,4,80,GP classifier,0.9059561128526646
+sobol,adult#002,4,100,Logistic regression,0.8571428571428572
+sobol,adult#002,4,100,kNN (k=15),0.7261904761904762
+sobol,adult#002,4,100,Random forest,0.9583333333333334
+sobol,adult#002,4,100,GP classifier,0.9047619047619048
+sobol,adult#003,0,20,Logistic regression,0.7247596153846153
+sobol,adult#003,0,20,kNN (k=15),0.5548878205128205
+sobol,adult#003,0,20,Random forest,0.5622996794871795
+sobol,adult#003,0,20,GP classifier,0.4619391025641026
+sobol,adult#003,0,40,Logistic regression,0.7998749218261414
+sobol,adult#003,0,40,kNN (k=15),0.7048155096935584
+sobol,adult#003,0,40,Random forest,0.8373983739837398
+sobol,adult#003,0,40,GP classifier,0.8392745465916197
+sobol,adult#003,0,60,Logistic regression,0.8431590656284761
+sobol,adult#003,0,60,kNN (k=15),0.6674082313681869
+sobol,adult#003,0,60,Random forest,0.8259176863181312
+sobol,adult#003,0,60,GP classifier,0.867630700778643
+sobol,adult#003,0,80,Logistic regression,0.88
+sobol,adult#003,0,80,kNN (k=15),0.75
+sobol,adult#003,0,80,Random forest,0.92625
+sobol,adult#003,0,80,GP classifier,0.8525
+sobol,adult#003,0,100,Logistic regression,0.97
+sobol,adult#003,0,100,kNN (k=15),0.8400000000000001
+sobol,adult#003,0,100,Random forest,0.885
+sobol,adult#003,0,100,GP classifier,0.99
+sobol,adult#003,1,20,Logistic regression,0.7423510466988728
+sobol,adult#003,1,20,kNN (k=15),0.7403381642512078
+sobol,adult#003,1,20,Random forest,0.7964975845410628
+sobol,adult#003,1,20,GP classifier,0.7423510466988728
+sobol,adult#003,1,40,Logistic regression,0.7333333333333334
+sobol,adult#003,1,40,kNN (k=15),0.666031746031746
+sobol,adult#003,1,40,Random forest,0.8860317460317461
+sobol,adult#003,1,40,GP classifier,0.84
+sobol,adult#003,1,60,Logistic regression,0.7263626251390434
+sobol,adult#003,1,60,kNN (k=15),0.6807563959955506
+sobol,adult#003,1,60,Random forest,0.8926585094549501
+sobol,adult#003,1,60,GP classifier,0.8064516129032258
+sobol,adult#003,1,80,Logistic regression,0.6919191919191919
+sobol,adult#003,1,80,kNN (k=15),0.643939393939394
+sobol,adult#003,1,80,Random forest,0.8737373737373737
+sobol,adult#003,1,80,GP classifier,0.8661616161616161
+sobol,adult#003,1,100,Logistic regression,0.8901098901098902
+sobol,adult#003,1,100,kNN (k=15),0.7032967032967032
+sobol,adult#003,1,100,Random forest,0.9450549450549451
+sobol,adult#003,1,100,GP classifier,0.8901098901098901
+sobol,adult#003,2,20,Logistic regression,0.703926282051282
+sobol,adult#003,2,20,kNN (k=15),0.7003205128205129
+sobol,adult#003,2,20,Random forest,0.6917067307692308
+sobol,adult#003,2,20,GP classifier,0.6999198717948718
+sobol,adult#003,2,40,Logistic regression,0.7975000000000001
+sobol,adult#003,2,40,kNN (k=15),0.778125
+sobol,adult#003,2,40,Random forest,0.8350000000000001
+sobol,adult#003,2,40,GP classifier,0.85375
+sobol,adult#003,2,60,Logistic regression,0.8431590656284761
+sobol,adult#003,2,60,kNN (k=15),0.8231368186874305
+sobol,adult#003,2,60,Random forest,0.82146829810901
+sobol,adult#003,2,60,GP classifier,0.8598442714126807
+sobol,adult#003,2,80,Logistic regression,0.8721804511278196
+sobol,adult#003,2,80,kNN (k=15),0.8696741854636592
+sobol,adult#003,2,80,Random forest,0.8721804511278195
+sobol,adult#003,2,80,GP classifier,0.9072681704260652
+sobol,adult#003,2,100,Logistic regression,0.8900000000000001
+sobol,adult#003,2,100,kNN (k=15),0.89
+sobol,adult#003,2,100,Random forest,0.895
+sobol,adult#003,2,100,GP classifier,0.8500000000000001
+sobol,adult#003,3,20,Logistic regression,0.5925331192292252
+sobol,adult#003,3,20,kNN (k=15),0.55800883179446
+sobol,adult#003,3,20,Random forest,0.7452830188679246
+sobol,adult#003,3,20,GP classifier,0.8334002408671217
+sobol,adult#003,3,40,Logistic regression,0.7089880578252671
+sobol,adult#003,3,40,kNN (k=15),0.6882463859208046
+sobol,adult#003,3,40,Random forest,0.8777498428661219
+sobol,adult#003,3,40,GP classifier,0.8950345694531741
+sobol,adult#003,3,60,Logistic regression,0.7957351290684624
+sobol,adult#003,3,60,kNN (k=15),0.7575757575757576
+sobol,adult#003,3,60,Random forest,0.8709315375982043
+sobol,adult#003,3,60,GP classifier,0.8125701459034793
+sobol,adult#003,3,80,Logistic regression,0.8471177944862156
+sobol,adult#003,3,80,kNN (k=15),0.8195488721804511
+sobol,adult#003,3,80,Random forest,0.9423558897243107
+sobol,adult#003,3,80,GP classifier,0.8295739348370927
+sobol,adult#003,3,100,Logistic regression,0.77
+sobol,adult#003,3,100,kNN (k=15),0.7800000000000001
+sobol,adult#003,3,100,Random forest,0.99
+sobol,adult#003,3,100,GP classifier,0.97
+sobol,adult#003,4,20,Logistic regression,0.630268968285829
+sobol,adult#003,4,20,kNN (k=15),0.6611802488960257
+sobol,adult#003,4,20,Random forest,0.718586912886391
+sobol,adult#003,4,20,GP classifier,0.5483741469289443
+sobol,adult#003,4,40,Logistic regression,0.6829573934837092
+sobol,adult#003,4,40,kNN (k=15),0.6760651629072681
+sobol,adult#003,4,40,Random forest,0.8289473684210527
+sobol,adult#003,4,40,GP classifier,0.856516290726817
+sobol,adult#003,4,60,Logistic regression,0.6975446428571429
+sobol,adult#003,4,60,kNN (k=15),0.7689732142857143
+sobol,adult#003,4,60,Random forest,0.8431919642857143
+sobol,adult#003,4,60,GP classifier,0.7991071428571428
+sobol,adult#003,4,80,Logistic regression,0.6992481203007519
+sobol,adult#003,4,80,kNN (k=15),0.731829573934837
+sobol,adult#003,4,80,Random forest,0.8959899749373433
+sobol,adult#003,4,80,GP classifier,0.8621553884711779
+sobol,adult#003,4,100,Logistic regression,0.6262626262626263
+sobol,adult#003,4,100,kNN (k=15),0.4949494949494949
+sobol,adult#003,4,100,Random forest,0.8737373737373737
+sobol,adult#003,4,100,GP classifier,0.7777777777777778

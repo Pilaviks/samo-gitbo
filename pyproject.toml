@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitbo-safe"
+version = "0.1.0"
+description = "Safety-Aware Multi-Objective GIT-BO (SAMO-GIT-BO) — constrained multi-objective Bayesian optimisation with a tabular-foundation-model surrogate, evaluated on insulin protocol optimisation in simglucose."
+requires-python = "==3.11.*"
+authors = [
+    { name = "Aidos Taiyr" },
+    { name = "Ramazan Nabidolla" },
+]
+
+# Runtime pins live in requirements.txt, which is the single source of truth for the environment
+# (SPEC §9). They are deliberately not duplicated here: two lists of versions drift, and the one
+# that drifts silently is the one nobody installs from.
+dependencies = []
+
+[tool.setuptools]
+# Explicit, not auto-discovered. Flat-layout auto-discovery would otherwise trip over the sibling
+# top-level directories (docs/, experiments/, planning/, log/, results/, figures/) and fail the
+# build with a multiple-top-level-packages error on a clean checkout.
+packages = ["gitbo"]
+
+[tool.pytest.ini_options]
+# experiments/timing_test.py is a timing script, not a test: pytest collects it by its name, runs
+# the simulator and rewrites the tracked results/adult#001.csv.
+addopts = "--ignore=experiments/timing_test.py"

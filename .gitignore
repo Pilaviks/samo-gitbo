@@ -1,0 +1,32 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Regenerable run artefacts — these are derived, and they are large
+results/cache/
+results/checkpoints/
+# lock and half-written temp files of the results writer (gitbo/results.py)
+results/**/.*.lock
+results/**/.*.tmp
+# launcher logs (experiments/launch_e2.py); the run files are the record
+results/logs/
+
+# The execution plan is deliberately never committed. This repository becomes public at
+# submission (decision 5), and the plan is internal: schedules, fallbacks, and the private
+# reasoning behind them. Keeping it untracked is simpler and safer than remembering to delete it
+# from the history on the day of release.
+planning/
+
+# ---------------------------------------------------------------------------------------------
+# results/*.parquet IS THE EXPERIMENT. It is committed. Never ignore it.
+# ---------------------------------------------------------------------------------------------
+# A blanket `results/` line here would silently exclude the single file the whole project
+# produces, and nothing would fail — the repo would just quietly stop containing the results.
+# Only the two derived subdirectories above are ignored. The negation below is a guard: it makes
+# the intent explicit and re-includes the parquet files if a blanket rule is ever added by hand.
+!results/*.parquet
+
+# build output from pip install -e . — regenerates on every machine
+*.egg-info/
